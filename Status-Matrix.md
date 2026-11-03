@@ -16,9 +16,9 @@ Per system: research notes; ADRs in force (accepted, implemented or amended), su
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 8 | 29 | 0 | 0 | 8 | 160 | 104 |
 | [Heroes](Decisions-by-System#heroes) | 6 | 19 | 0 | 0 | 5 | 45 | 29 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 0 | 0 | 4 | 146 | 104 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 65 | 0 | 0 | 11 | 274 | 80 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 65 | 0 | 0 | 11 | 273 | 80 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 15 | 0 | 0 | 4 | 267 | 25 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 27 | 18 | 0 | 1 | 36 | 743 | 91 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 27 | 18 | 0 | 1 | 36 | 742 | 91 |
 | [Audio](Decisions-by-System#audio) | 8 | 1 | 0 | 0 | 4 | 243 | 65 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 22 | 0 | 0 | 10 | 118 | 22 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 26 | 52 | 0 | 0 | 23 | 435 | 114 |
