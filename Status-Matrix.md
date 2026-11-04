@@ -6,22 +6,22 @@ Per system: research notes; ADRs in force (accepted, implemented or amended), su
 
 | System | Notes | ADRs in force | Superseded | Proposed | Open questions | Function records | Built |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 15 | 41 | 0 | 0 | 2 | 74 | 18 |
-| [Navigation](Decisions-by-System#navigation) | 22 | 45 | 1 | 0 | 10 | 136 | 82 |
-| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 42 | 108 | 3 | 1 | 10 | 196 | 107 |
-| [Creatures](Decisions-by-System#creatures) | 53 | 161 | 0 | 0 | 33 | 392 | 251 |
-| [Rooms](Decisions-by-System#rooms) | 46 | 109 | 1 | 0 | 16 | 522 | 264 |
+| [Simulation core](Decisions-by-System#simulation-core) | 16 | 42 | 0 | 0 | 4 | 75 | 19 |
+| [Navigation](Decisions-by-System#navigation) | 22 | 46 | 1 | 0 | 9 | 136 | 82 |
+| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 42 | 108 | 3 | 1 | 11 | 196 | 107 |
+| [Creatures](Decisions-by-System#creatures) | 53 | 162 | 0 | 0 | 33 | 392 | 251 |
+| [Rooms](Decisions-by-System#rooms) | 46 | 113 | 1 | 0 | 17 | 523 | 267 |
 | [Combat](Decisions-by-System#combat) | 24 | 83 | 0 | 0 | 29 | 208 | 111 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 22 | 43 | 0 | 0 | 22 | 349 | 161 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 22 | 43 | 0 | 0 | 23 | 349 | 161 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 8 | 29 | 0 | 0 | 8 | 160 | 104 |
-| [Heroes](Decisions-by-System#heroes) | 6 | 19 | 0 | 0 | 5 | 45 | 29 |
+| [Heroes](Decisions-by-System#heroes) | 6 | 20 | 0 | 0 | 4 | 45 | 30 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 0 | 0 | 4 | 146 | 104 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 65 | 0 | 0 | 11 | 273 | 80 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 15 | 0 | 0 | 4 | 267 | 25 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 66 | 0 | 0 | 10 | 273 | 81 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 15 | 0 | 0 | 5 | 267 | 25 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 27 | 18 | 0 | 1 | 36 | 742 | 91 |
 | [Audio](Decisions-by-System#audio) | 8 | 1 | 0 | 0 | 4 | 243 | 65 |
-| [Data formats](Decisions-by-System#data-formats) | 16 | 22 | 0 | 0 | 10 | 118 | 22 |
-| [Art and assets](Decisions-by-System#art-and-assets) | 26 | 52 | 0 | 0 | 23 | 435 | 114 |
+| [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 0 | 0 | 10 | 119 | 22 |
+| [Art and assets](Decisions-by-System#art-and-assets) | 26 | 52 | 0 | 0 | 23 | 435 | 115 |
 | [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 35 | 0 | 0 | 7 | 331 | 51 |
-| [Tooling and process](Decisions-by-System#tooling-and-process) | 21 | 58 | 0 | 0 | 8 | 60 | 19 |
+| [Tooling and process](Decisions-by-System#tooling-and-process) | 21 | 58 | 0 | 0 | 7 | 60 | 19 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 0 | 0 | 0 | 0 | 0 |
