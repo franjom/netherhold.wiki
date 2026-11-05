@@ -1,5 +1,5 @@
 {
-  "files": 435,
+  "files": 436,
   "methods": 2958,
   "columns": [
     "Tiles",
@@ -20209,6 +20209,8 @@
     "DK2.Simulation.Commands.DismissFollowersCommand": "Commands in",
     "DK2.Simulation.Commands.DropCommand": "Commands in",
     "DK2.Simulation.Commands.GrantCreatureLevelCommand": "Commands in",
+    "DK2.Simulation.Commands.GuiButtonCommand": "Commands in",
+    "DK2.Simulation.Commands.GuiButtonTarget": "Commands in",
     "DK2.Simulation.Commands.HypnotiseCommand": "Commands in",
     "DK2.Simulation.Commands.LeavePossessionCommand": "Commands in",
     "DK2.Simulation.Commands.LockDoorCommand": "Commands in",

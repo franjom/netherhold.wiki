@@ -18,9 +18,9 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 8 | 30 | 11 | 0 | 0 | 8 | 161 | 102 | 18 |
 | [Heroes](Decisions-by-System#heroes) | 6 | 21 | 10 | 0 | 0 | 4 | 45 | 30 | 1 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 15 | 0 | 0 | 4 | 146 | 105 | 7 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 66 | 33 | 0 | 0 | 10 | 273 | 105 | 42 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 67 | 34 | 0 | 0 | 10 | 274 | 106 | 42 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 15 | 7 | 0 | 0 | 5 | 267 | 42 | 42 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 28 | 21 | 9 | 0 | 1 | 37 | 756 | 166 | 102 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 28 | 22 | 10 | 0 | 1 | 37 | 756 | 167 | 102 |
 | [Audio](Decisions-by-System#audio) | 8 | 1 | 1 | 0 | 0 | 4 | 243 | 85 | 41 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 10 | 0 | 0 | 10 | 119 | 27 | 13 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 27 | 53 | 18 | 0 | 0 | 23 | 446 | 130 | 54 |
