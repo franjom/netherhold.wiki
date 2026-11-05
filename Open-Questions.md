@@ -131,7 +131,7 @@ Room building, selling, capture, and what each room does for its occupants. Syst
 | Q675 | **Thunderbolt captive stun and zero-duration effect?** | PARTLY BUILT |
 | Q708 | **Does a hero with no bed stay making a home after being dropped in a Lair?** | OPEN |
 | Q715 | **When do the surviving Heart Arches/Steps disappear after death?** | OPEN |
-| Q750 | **How high does a build's floating sum start, and why are the digits gold?** | OPEN |
+| Q750 | **How high does a build's floating sum start, and what lights the digits?** | OPEN |
 
 ## Combat
 
@@ -307,7 +307,7 @@ The in-game panels, minimap, messages and cursors, and the front-end menus. Syst
 | Q700 | **Can a keeper build a room at availability 4 while owning one?** | OPEN |
 | Q701 | **When do the build panel's page arrows dim?** | OPEN |
 | Q717 | **Does the startup tab correction remove the reported latch clicks?** | OPEN |
-| Q750 | **How high does a build's floating sum start, and why are the digits gold?** | OPEN |
+| Q750 | **How high does a build's floating sum start, and what lights the digits?** | OPEN |
 
 ## Audio
 
@@ -366,7 +366,7 @@ Models, textures, animations, effects and the asset pipeline. System id `art-ass
 | Q691 | **Does a nearly dead creature burn from a Fireball, and for how long?** | OPEN |
 | Q692 | **When does Inferno shake the camera?** | OPEN |
 | Q693 | **Which tint wins on a burning creature?** | OPEN |
-| Q750 | **How high does a build's floating sum start, and why are the digits gold?** | OPEN |
+| Q750 | **How high does a build's floating sum start, and what lights the digits?** | OPEN |
 
 ## Unity presentation
 

@@ -12,18 +12,18 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Navigation](Decisions-by-System#navigation) | 22 | 46 | 26 | 1 | 0 | 9 | 136 | 82 | 3 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 42 | 110 | 67 | 3 | 1 | 10 | 196 | 107 | 19 |
 | [Creatures](Decisions-by-System#creatures) | 53 | 163 | 116 | 0 | 0 | 33 | 394 | 252 | 22 |
-| [Rooms](Decisions-by-System#rooms) | 47 | 116 | 68 | 1 | 0 | 17 | 533 | 269 | 53 |
-| [Combat](Decisions-by-System#combat) | 24 | 83 | 36 | 0 | 0 | 29 | 208 | 111 | 35 |
+| [Rooms](Decisions-by-System#rooms) | 47 | 117 | 68 | 1 | 0 | 17 | 533 | 269 | 56 |
+| [Combat](Decisions-by-System#combat) | 24 | 83 | 36 | 0 | 0 | 29 | 208 | 111 | 36 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 22 | 43 | 25 | 0 | 0 | 23 | 349 | 161 | 52 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 8 | 30 | 11 | 0 | 0 | 8 | 161 | 105 | 15 |
 | [Heroes](Decisions-by-System#heroes) | 6 | 21 | 10 | 0 | 0 | 4 | 45 | 30 | 1 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 15 | 0 | 0 | 4 | 146 | 104 | 10 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 66 | 33 | 0 | 0 | 10 | 273 | 81 | 69 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 15 | 7 | 0 | 0 | 5 | 267 | 25 | 59 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 28 | 18 | 8 | 0 | 1 | 37 | 752 | 95 | 169 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 28 | 19 | 8 | 0 | 1 | 37 | 753 | 95 | 172 |
 | [Audio](Decisions-by-System#audio) | 8 | 1 | 1 | 0 | 0 | 4 | 243 | 65 | 64 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 10 | 0 | 0 | 10 | 119 | 22 | 19 |
-| [Art and assets](Decisions-by-System#art-and-assets) | 27 | 52 | 18 | 0 | 0 | 24 | 443 | 119 | 62 |
+| [Art and assets](Decisions-by-System#art-and-assets) | 27 | 52 | 18 | 0 | 0 | 24 | 443 | 119 | 65 |
 | [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 35 | 17 | 0 | 0 | 7 | 331 | 51 | 60 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 21 | 59 | 30 | 0 | 0 | 7 | 60 | 19 | 9 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
