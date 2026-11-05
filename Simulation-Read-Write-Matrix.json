@@ -1,6 +1,6 @@
 {
   "files": 444,
-  "methods": 2991,
+  "methods": 2995,
   "columns": [
     "Tiles",
     "Creatures",
@@ -2188,7 +2188,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 324,
+        "methods": 328,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -2253,7 +2253,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -2372,7 +2372,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 244,
+        "methods": 248,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -2437,7 +2437,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -2784,7 +2784,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 945,
+        "methods": 949,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -2952,7 +2952,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -3849,7 +3849,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 438,
+        "methods": 442,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -3909,7 +3909,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.DoorId",
@@ -4296,7 +4296,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 991,
+        "methods": 995,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -4436,7 +4436,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -4909,7 +4909,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 436,
+        "methods": 440,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -4969,7 +4969,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -5230,7 +5230,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 509,
+        "methods": 513,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -5290,7 +5290,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -5548,7 +5548,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 548,
+        "methods": 552,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -5608,7 +5608,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -5874,7 +5874,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 782,
+        "methods": 786,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6048,7 +6048,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -6432,7 +6432,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 953,
+        "methods": 957,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6614,7 +6614,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -7054,7 +7054,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 366,
+        "methods": 370,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -7118,7 +7118,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.Open",
@@ -7320,7 +7320,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 374,
+        "methods": 378,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -7384,7 +7384,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -7604,7 +7604,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 393,
+        "methods": 397,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -7668,7 +7668,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -7885,7 +7885,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 425,
+        "methods": 429,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -7949,7 +7949,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -8265,7 +8265,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 857,
+        "methods": 861,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -8433,7 +8433,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "CreatureAnger.Company",
@@ -8920,7 +8920,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1253,
+        "methods": 1257,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -9072,7 +9072,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -9503,7 +9503,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 913,
+        "methods": 917,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9687,7 +9687,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -10101,7 +10101,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 779,
+        "methods": 783,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -10161,7 +10161,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.DoorId",
@@ -10407,7 +10407,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 186,
+        "methods": 190,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -10473,7 +10473,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.LockMode",
@@ -10903,7 +10903,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 720,
+        "methods": 724,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -11066,7 +11066,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -11426,7 +11426,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 760,
+        "methods": 764,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -11611,7 +11611,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -11813,7 +11813,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 276,
+        "methods": 280,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -11878,7 +11878,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.DoorId",
@@ -12278,7 +12278,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 479,
+        "methods": 483,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12342,7 +12342,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.LockMode",
@@ -12767,7 +12767,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 188,
+        "methods": 192,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -12833,7 +12833,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -13312,7 +13312,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 373,
+        "methods": 377,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -13376,7 +13376,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -13573,7 +13573,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 346,
+        "methods": 350,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -13633,7 +13633,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -13739,7 +13739,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 211,
+        "methods": 215,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -13804,7 +13804,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.LockMode",
@@ -14601,7 +14601,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 339,
+        "methods": 343,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -14665,7 +14665,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -18148,7 +18148,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 744,
+        "methods": 748,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -18306,7 +18306,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -18760,7 +18760,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 394,
+        "methods": 398,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -18824,7 +18824,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -19029,7 +19029,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 379,
+        "methods": 383,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -19093,7 +19093,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -19282,7 +19282,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 326,
+        "methods": 330,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -19346,7 +19346,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorRegistry._doors",
@@ -19632,7 +19632,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 719,
+        "methods": 723,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -19776,7 +19776,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -20178,7 +20178,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 475,
+        "methods": 479,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -20242,7 +20242,7 @@
           "WorldSteering._ruinedSnapshot",
           "WorldSteering._scratch",
           "WorldSteering._structures",
-          "WorldSteering._tileSnapshot"
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "DoorState.LockMode",
@@ -20290,7 +20290,7 @@
     },
     {
       "name": "WorldSteering.Refresh",
-      "methods": 159,
+      "methods": 163,
       "rows": [
         14,
         15,
