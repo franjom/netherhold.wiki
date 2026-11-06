@@ -8,7 +8,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 17 | 43 | 29 | 0 | 0 | 4 | 83 | 27 | 10 |
+| [Simulation core](Decisions-by-System#simulation-core) | 17 | 44 | 30 | 0 | 0 | 4 | 83 | 27 | 10 |
 | [Navigation](Decisions-by-System#navigation) | 22 | 46 | 26 | 1 | 0 | 9 | 135 | 80 | 3 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 42 | 112 | 69 | 3 | 1 | 10 | 197 | 113 | 17 |
 | [Creatures](Decisions-by-System#creatures) | 55 | 177 | 127 | 0 | 0 | 34 | 406 | 256 | 22 |
@@ -19,11 +19,11 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Heroes](Decisions-by-System#heroes) | 7 | 22 | 11 | 0 | 0 | 4 | 47 | 31 | 1 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 15 | 0 | 0 | 4 | 145 | 104 | 7 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 21 | 67 | 34 | 0 | 0 | 10 | 271 | 103 | 42 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 16 | 7 | 0 | 0 | 5 | 272 | 46 | 43 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 17 | 8 | 0 | 0 | 5 | 272 | 46 | 43 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 28 | 22 | 10 | 0 | 1 | 37 | 756 | 164 | 103 |
-| [Audio](Decisions-by-System#audio) | 8 | 2 | 1 | 0 | 0 | 4 | 244 | 84 | 41 |
+| [Audio](Decisions-by-System#audio) | 8 | 2 | 2 | 0 | 0 | 4 | 244 | 84 | 41 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 10 | 0 | 0 | 10 | 119 | 27 | 13 |
-| [Art and assets](Decisions-by-System#art-and-assets) | 27 | 54 | 19 | 0 | 0 | 23 | 446 | 126 | 58 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 36 | 16 | 0 | 0 | 6 | 333 | 65 | 47 |
+| [Art and assets](Decisions-by-System#art-and-assets) | 27 | 55 | 20 | 0 | 0 | 23 | 446 | 126 | 58 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 39 | 20 | 0 | 0 | 6 | 333 | 65 | 47 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 21 | 59 | 30 | 0 | 0 | 7 | 60 | 21 | 5 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
