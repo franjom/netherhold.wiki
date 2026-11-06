@@ -8,7 +8,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 17 | 44 | 30 | 0 | 0 | 4 | 83 | 27 | 10 |
+| [Simulation core](Decisions-by-System#simulation-core) | 17 | 46 | 32 | 0 | 0 | 4 | 83 | 27 | 10 |
 | [Navigation](Decisions-by-System#navigation) | 22 | 46 | 26 | 1 | 0 | 9 | 135 | 80 | 3 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 42 | 112 | 69 | 3 | 1 | 10 | 197 | 113 | 17 |
 | [Creatures](Decisions-by-System#creatures) | 55 | 177 | 127 | 0 | 0 | 34 | 406 | 256 | 22 |
@@ -24,6 +24,6 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Audio](Decisions-by-System#audio) | 8 | 2 | 2 | 0 | 0 | 4 | 244 | 84 | 41 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 10 | 0 | 0 | 10 | 119 | 27 | 13 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 27 | 55 | 20 | 0 | 0 | 23 | 446 | 126 | 58 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 39 | 20 | 0 | 0 | 6 | 333 | 65 | 47 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 44 | 22 | 0 | 0 | 6 | 333 | 65 | 47 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 21 | 59 | 30 | 0 | 0 | 7 | 60 | 21 | 5 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
