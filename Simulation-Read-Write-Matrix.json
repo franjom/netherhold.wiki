@@ -1,6 +1,6 @@
 {
-  "files": 451,
-  "methods": 3015,
+  "files": 453,
+  "methods": 3020,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 722,
+        "methods": 723,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -176,6 +176,7 @@
           "NavMesh._locateCache",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -358,6 +359,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
           "WorldState.Triggers",
@@ -377,7 +379,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1042,
+        "methods": 1043,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -904,7 +906,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 265,
+        "methods": 266,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -951,6 +953,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -1047,6 +1050,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSellWaveSlots",
           "WorldState.RoomSweepCache",
@@ -1060,7 +1064,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 265,
+        "methods": 266,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -1093,7 +1097,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 279,
+        "methods": 280,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1141,6 +1145,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -1253,6 +1258,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomBuildWaveSlots",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
@@ -1268,7 +1274,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 279,
+        "methods": 280,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1454,7 +1460,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 490,
+        "methods": 491,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -1571,6 +1577,7 @@
           "MeshRouter._stamp",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
+          "ObjectState.ChickenScale",
           "ObjectState.LinkWorld",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -1721,6 +1728,7 @@
           "WorldState.CreatureSlots",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Width",
           "WorldState._doors",
@@ -1737,7 +1745,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 880,
+        "methods": 881,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3151,7 +3159,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 956,
+        "methods": 957,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3228,6 +3236,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
           "PlayerLevelStatistics.AtVerdict",
@@ -3387,6 +3396,7 @@
           "WorldState.CreatureSlots",
           "WorldState.GameMode",
           "WorldState.HeroSlotArray",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
@@ -3537,7 +3547,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 462,
+        "methods": 463,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -3609,6 +3619,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -3827,6 +3838,7 @@
           "WorldState.Height",
           "WorldState.HeroSlotArray",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -4134,7 +4146,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 873,
+        "methods": 874,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -4212,6 +4224,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -4386,6 +4399,7 @@
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.GameMode",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
@@ -4714,7 +4728,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 733,
+        "methods": 734,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4825,6 +4839,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -5061,6 +5076,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -5084,7 +5100,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1017,
+        "methods": 1018,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -5801,7 +5817,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 420,
+        "methods": 421,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -5896,6 +5912,7 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.ChickenScale",
           "ObjectState.CreatureId",
           "ObjectState.LinkWorld",
           "ObjectState.TileLink",
@@ -6006,6 +6023,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
           "WorldState.Triggers",
@@ -6032,7 +6050,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 520,
+        "methods": 521,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -6690,7 +6708,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 793,
+        "methods": 794,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6774,6 +6792,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
@@ -6943,6 +6962,7 @@
           "TriggerTree._conditions",
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.GameMode",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.TileHighlights",
@@ -7263,7 +7283,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 964,
+        "methods": 965,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7344,6 +7364,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -7518,6 +7539,7 @@
           "WorldState.CreatureSlots",
           "WorldState.GameMode",
           "WorldState.HeroSlotArray",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
@@ -9140,7 +9162,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 870,
+        "methods": 871,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9219,6 +9241,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -9391,6 +9414,7 @@
           "WorldState.CurrentTick",
           "WorldState.GameMode",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.TileHighlights",
@@ -9420,7 +9444,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 956,
+        "methods": 957,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -9571,6 +9595,7 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.ChickenScale",
           "ObjectState.Heading",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
@@ -9778,6 +9803,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
           "WorldState.Triggers",
@@ -9807,7 +9833,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1273,
+        "methods": 1274,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -10411,7 +10437,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 925,
+        "methods": 926,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -10491,6 +10517,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -10672,6 +10699,7 @@
           "WorldState.GameMode",
           "WorldState.HeroSlotArray",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
@@ -10701,7 +10729,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 703,
+        "methods": 704,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -10806,6 +10834,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -10989,6 +11018,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -11013,7 +11043,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 799,
+        "methods": 800,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11575,7 +11605,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 380,
+        "methods": 381,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -11682,6 +11712,7 @@
           "Dk2Lcg.Seed",
           "DoorState.Health",
           "ObjectState.Cell",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
@@ -11834,6 +11865,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.TremorSlots",
           "WorldState.Triggers",
@@ -11851,7 +11883,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 734,
+        "methods": 735,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12396,7 +12428,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 774,
+        "methods": 775,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12481,6 +12513,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
@@ -12652,6 +12685,7 @@
           "WorldState.CreatureSlots",
           "WorldState.GameMode",
           "WorldState.HeroSlotArray",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
@@ -12677,7 +12711,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 202,
+        "methods": 203,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12700,6 +12734,7 @@
           "Dk2Lcg.Seed",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenReactionTicks",
+          "ObjectState.ChickenScale",
           "ObjectState.ChickenScared",
           "ObjectState.DrawPitch",
           "ObjectState.DrawRoll",
@@ -12785,6 +12820,7 @@
           "TrapState.Y",
           "ViewEffectRequest.Amount",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Width",
           "WorldState._creatures",
@@ -12798,7 +12834,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 328,
+        "methods": 329,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12896,7 +12932,7 @@
         "HatcherySystem.Execute"
       ],
       "core": {
-        "methods": 120,
+        "methods": 121,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12917,6 +12953,7 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "ObjectState.ChickenScale",
           "ObjectState.DrawPitch",
           "ObjectState.DrawRoll",
           "ObjectState.DrawYaw",
@@ -12973,6 +13010,7 @@
           "TileState.TerrainId",
           "ViewEffectRequest.Amount",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Width",
           "WorldState._tiles"
@@ -12983,7 +13021,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 120,
+        "methods": 121,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -13394,7 +13432,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 448,
+        "methods": 449,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -13466,6 +13504,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -13690,6 +13729,7 @@
           "WorldState.Height",
           "WorldState.HeroSlotArray",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -14969,7 +15009,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 354,
+        "methods": 355,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -15011,6 +15051,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -15116,6 +15157,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -15130,7 +15172,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 354,
+        "methods": 355,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -15163,7 +15205,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 159,
+        "methods": 160,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -15189,6 +15231,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -15259,6 +15302,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -15269,7 +15313,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 159,
+        "methods": 160,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -15385,7 +15429,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 88,
+        "methods": 89,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15407,6 +15451,7 @@
         "writes": [
           "Dk2Lcg.Seed",
           "ObjectState.Cell",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.TileLink",
@@ -15442,6 +15487,7 @@
           "TileState.SlabOrder",
           "TileState.TerrainId",
           "ViewEffectRequest.Amount",
+          "WorldState.ObjectCreationRandom",
           "WorldState.Width",
           "WorldState._tiles"
         ],
@@ -15451,7 +15497,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 88,
+        "methods": 89,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15864,7 +15910,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 125,
+        "methods": 126,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -15896,6 +15942,7 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.TileLink",
@@ -15938,6 +15985,7 @@
           "TileState.TerrainId",
           "ViewEffectRequest.Amount",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -15950,7 +15998,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 125,
+        "methods": 126,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -16138,7 +16186,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 62,
+        "methods": 64,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -16159,6 +16207,7 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "ObjectState.ChickenScale",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -16198,13 +16247,14 @@
           "TileState.SlabOrder",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.Width",
           "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 62,
+        "methods": 64,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -16523,7 +16573,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 210,
+        "methods": 211,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -16549,6 +16599,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -16632,6 +16683,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -16647,7 +16699,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 210,
+        "methods": 211,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -16704,7 +16756,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 448,
+        "methods": 449,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -16776,6 +16828,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -16999,6 +17052,7 @@
           "WorldState.Height",
           "WorldState.HeroSlotArray",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -17025,7 +17079,7 @@
         "ManaRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 150,
+        "methods": 151,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -17103,6 +17157,7 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.PosX",
@@ -17171,6 +17226,7 @@
           "WorldState.CreatureSlots",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.Width",
           "WorldState._players",
           "WorldState._tiles"
@@ -17178,7 +17234,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 506,
+        "methods": 507,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -17414,7 +17470,7 @@
         "RatSpawnSystem.Execute"
       ],
       "core": {
-        "methods": 58,
+        "methods": 60,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -17435,6 +17491,7 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "ObjectState.ChickenScale",
           "ObjectState.PosZ",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -17475,6 +17532,7 @@
           "TileState.OwnerPlayerId",
           "TileState.TerrainId",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Width",
           "WorldState._players",
@@ -17483,7 +17541,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 58,
+        "methods": 60,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -17808,7 +17866,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 623,
+        "methods": 624,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -17928,6 +17986,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -18111,6 +18170,7 @@
           "WorldState.CreatureSlots",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomBuildWaveSlots",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
@@ -18130,7 +18190,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 924,
+        "methods": 925,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -18360,7 +18420,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 268,
+        "methods": 269,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -18407,6 +18467,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -18498,6 +18559,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSellWaveSlots",
           "WorldState.RoomSweepCache",
@@ -18511,7 +18573,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 268,
+        "methods": 269,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -18772,7 +18834,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 289,
+        "methods": 290,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -18869,6 +18931,7 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "GraveyardState.DecomposeValue",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.PosX",
@@ -18969,6 +19032,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -18979,7 +19043,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 561,
+        "methods": 562,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -19176,7 +19240,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 379,
+        "methods": 380,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19297,6 +19361,7 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.PosX",
@@ -19404,6 +19469,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -19419,7 +19485,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 755,
+        "methods": 756,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -20698,7 +20764,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 379,
+        "methods": 385,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20792,6 +20858,7 @@
           "MeshRouter._stamp",
           "NavMesh._locateCache",
           "ObjectState.Cell",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
@@ -20814,6 +20881,7 @@
           "PlayerState.EntranceInfo",
           "PlayerState.GraveyardWantedPosted",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.KeeperRefresh",
           "PlayerState.LastSackedCreatureTypeId",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -20908,6 +20976,7 @@
           "PlayerState.GoldMined",
           "PlayerState.HeartDiedTick",
           "PlayerState.ItemsManufactured",
+          "PlayerState.KeeperFrameAfterDefeat",
           "PlayerState.KilledByPlayerId",
           "PlayerState.Mana",
           "PlayerState.PlayerId",
@@ -20934,6 +21003,7 @@
           "WorldState.GameMode",
           "WorldState.Height",
           "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -20951,7 +21021,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 730,
+        "methods": 735,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21266,7 +21336,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 402,
+        "methods": 403,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21351,6 +21421,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
@@ -21493,6 +21564,7 @@
           "WorldSight._world",
           "WorldState.CurrentTick",
           "WorldState.Height",
+          "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
@@ -21512,7 +21584,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 506,
+        "methods": 507,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21599,7 +21671,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 453,
+      "methods": 454,
       "rows": [
         1,
         8,
@@ -21752,6 +21824,7 @@
     "DK2.Simulation.HudFlashRequest": "Level script",
     "DK2.Simulation.ISimulationEventSink": "Events out",
     "DK2.Simulation.InputFrame": "Commands in",
+    "DK2.Simulation.KeeperRefreshClock": "Players",
     "DK2.Simulation.LevelCounters": "Players",
     "DK2.Simulation.ListEventSink": "Events out",
     "DK2.Simulation.ManaPressureState": "Players",
