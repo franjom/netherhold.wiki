@@ -1,6 +1,6 @@
 {
-  "files": 450,
-  "methods": 3010,
+  "files": 451,
+  "methods": 3015,
   "columns": [
     "Tiles",
     "Creatures",
@@ -4714,7 +4714,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 718,
+        "methods": 733,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4734,6 +4734,8 @@
         ],
         "hubs": [],
         "writes": [
+          "AutoFurnitureRules.s_roomTiles",
+          "AutoFurnitureRules.s_slots",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -5082,7 +5084,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1002,
+        "methods": 1017,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6127,7 +6129,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 461,
+        "methods": 465,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -6355,7 +6357,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 559,
+        "methods": 563,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -9418,7 +9420,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 952,
+        "methods": 956,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -9805,7 +9807,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1269,
+        "methods": 1273,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -10699,7 +10701,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 693,
+        "methods": 703,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -10719,6 +10721,8 @@
         ],
         "hubs": [],
         "writes": [
+          "AutoFurnitureRules.s_roomTiles",
+          "AutoFurnitureRules.s_slots",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -11009,7 +11013,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 789,
+        "methods": 799,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -14965,7 +14969,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 339,
+        "methods": 354,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -14985,6 +14989,8 @@
         ],
         "hubs": [],
         "writes": [
+          "AutoFurnitureRules.s_roomTiles",
+          "AutoFurnitureRules.s_slots",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.ExperiencePoints",
@@ -15124,7 +15130,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 339,
+        "methods": 354,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21260,7 +21266,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 387,
+        "methods": 402,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21280,6 +21286,8 @@
         ],
         "hubs": [],
         "writes": [
+          "AutoFurnitureRules.s_roomTiles",
+          "AutoFurnitureRules.s_slots",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -21504,7 +21512,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 491,
+        "methods": 506,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21829,7 +21837,11 @@
       "column": "Caches & scratch",
       "writers": [
         8,
-        76
+        21,
+        39,
+        58,
+        76,
+        89
       ]
     },
     {
@@ -21837,7 +21849,11 @@
       "column": "Caches & scratch",
       "writers": [
         8,
-        76
+        21,
+        39,
+        58,
+        76,
+        89
       ]
     },
     {
