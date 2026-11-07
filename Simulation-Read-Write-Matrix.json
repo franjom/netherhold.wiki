@@ -1100,7 +1100,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 284,
+        "methods": 285,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1277,7 +1277,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 284,
+        "methods": 285,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1310,7 +1310,7 @@
         "BlueprintSystem.Execute"
       ],
       "core": {
-        "methods": 138,
+        "methods": 139,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -1431,7 +1431,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 138,
+        "methods": 139,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -3698,7 +3698,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 609,
+        "methods": 610,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -5471,7 +5471,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 43,
+        "methods": 44,
         "delegateCalls": 0,
         "cells": [
           "",
@@ -5526,7 +5526,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 43,
+        "methods": 44,
         "delegateCalls": 0,
         "cells": [
           "",
@@ -5866,7 +5866,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 424,
+        "methods": 436,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -5976,6 +5976,7 @@
           "RoomIndex.Cache._database",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
           "SteeringBody.PathFlags",
@@ -6101,7 +6102,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 524,
+        "methods": 536,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -6525,7 +6526,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 422,
+        "methods": 423,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6763,7 +6764,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 798,
+        "methods": 799,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7815,7 +7816,7 @@
         "FinaleSystem.EndTurn"
       ],
       "core": {
-        "methods": 268,
+        "methods": 269,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -7983,7 +7984,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 384,
+        "methods": 385,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8081,7 +8082,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 277,
+        "methods": 278,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -8241,6 +8242,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "TileState.OwnerPlayerId",
           "TileState.RoomRuined",
@@ -8263,7 +8265,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 393,
+        "methods": 394,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -8369,7 +8371,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 293,
+        "methods": 294,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8560,7 +8562,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 410,
+        "methods": 411,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8666,7 +8668,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 321,
+        "methods": 322,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8850,7 +8852,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 440,
+        "methods": 441,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8956,7 +8958,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 498,
+        "methods": 499,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -9207,6 +9209,7 @@
           "ShotState.VelY",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "StructureBlocks._blocked",
@@ -9237,7 +9240,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 877,
+        "methods": 878,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9851,6 +9854,7 @@
           "SimRandom._algorithm",
           "SimulationContext.AngryChooserRanThisTick",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "SimulationContext.UpdateStartStateId",
@@ -10232,7 +10236,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 541,
+        "methods": 546,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10467,6 +10471,7 @@
           "RoomInstance._centre",
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "SimulationContext.UpdateStartStateId",
@@ -10519,7 +10524,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 939,
+        "methods": 944,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -11091,6 +11096,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "StructureBlocks._blocked",
@@ -13522,7 +13528,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 456,
+        "methods": 457,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -14563,7 +14569,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 253,
+        "methods": 254,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -14734,7 +14740,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 360,
+        "methods": 361,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -16875,7 +16881,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 456,
+        "methods": 457,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -17198,7 +17204,7 @@
         "ManaRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 153,
+        "methods": 154,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -17353,7 +17359,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 512,
+        "methods": 513,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -17693,7 +17699,7 @@
         "ManaSystem.Execute"
       ],
       "core": {
-        "methods": 187,
+        "methods": 188,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -17837,7 +17843,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 187,
+        "methods": 188,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -19361,7 +19367,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 383,
+        "methods": 384,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19608,7 +19614,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 761,
+        "methods": 762,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -19868,7 +19874,7 @@
         "TortureSystem.Execute"
       ],
       "core": {
-        "methods": 200,
+        "methods": 201,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -20014,7 +20020,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 200,
+        "methods": 201,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -20047,7 +20053,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 302,
+        "methods": 303,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20241,7 +20247,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 412,
+        "methods": 413,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20340,7 +20346,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 282,
+        "methods": 283,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -20523,7 +20529,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 398,
+        "methods": 399,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -20622,7 +20628,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 224,
+        "methods": 225,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20790,7 +20796,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 343,
+        "methods": 344,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20893,7 +20899,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 389,
+        "methods": 390,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21152,7 +21158,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 739,
+        "methods": 740,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21467,7 +21473,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 407,
+        "methods": 408,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21717,7 +21723,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 511,
+        "methods": 512,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21804,7 +21810,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 461,
+      "methods": 462,
       "rows": [
         1,
         8,
