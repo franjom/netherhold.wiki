@@ -1,6 +1,6 @@
 {
   "files": 456,
-  "methods": 3045,
+  "methods": 3048,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 731,
+        "methods": 733,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -232,6 +232,7 @@
           "TempleSacrificeState._entries",
           "TileState.GoldHeld",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TunnelRecord.Digging",
           "WorldSight._doorAt",
           "WorldSight._doorTiles",
@@ -384,7 +385,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1052,
+        "methods": 1054,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -911,7 +912,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 268,
+        "methods": 270,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -994,6 +995,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -1069,7 +1071,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 268,
+        "methods": 270,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -1102,7 +1104,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 285,
+        "methods": 287,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1201,6 +1203,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -1279,7 +1282,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 285,
+        "methods": 287,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1374,6 +1377,7 @@
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
           "TileState.GoldHeld",
+          "TileState.StoreGoldLinkOrder",
           "TrapRegistry.NextId",
           "TrapRegistry._traps",
           "TrapState.GuardRoomTile",
@@ -1755,7 +1759,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 887,
+        "methods": 889,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -1888,6 +1892,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -3173,7 +3178,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 973,
+        "methods": 975,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3298,6 +3303,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -3519,7 +3525,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 404,
+        "methods": 406,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -3622,6 +3628,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -3713,7 +3720,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 620,
+        "methods": 622,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -4205,7 +4212,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 883,
+        "methods": 885,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -4341,6 +4348,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -4792,7 +4800,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 746,
+        "methods": 748,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4993,6 +5001,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -5172,7 +5181,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1031,
+        "methods": 1033,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -5993,6 +6002,7 @@
           "NavMesh._locateCache",
           "ObjectState.ChickenScale",
           "ObjectState.CreatureId",
+          "ObjectState.Heading",
           "ObjectState.LinkWorld",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -6067,7 +6077,6 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
-          "ObjectState.Heading",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.PosX",
@@ -6358,6 +6367,7 @@
           "StructureBlocks.Cache.Seeds",
           "TileState.GoldHeld",
           "TileState.PitFightSeenTick",
+          "TileState.StoreGoldLinkOrder",
           "TunnelRecord.Digging",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
@@ -6798,7 +6808,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 800,
+        "methods": 802,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6929,6 +6939,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -7379,7 +7390,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 973,
+        "methods": 975,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7515,6 +7526,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -8827,6 +8839,7 @@
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
           "TileState.GoldHeld",
+          "TileState.StoreGoldLinkOrder",
           "TunnelRecord.Digging",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
@@ -9152,6 +9165,7 @@
           "TileState.Health",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TunnelRecord.Action",
@@ -9287,7 +9301,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 879,
+        "methods": 881,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9806,6 +9820,7 @@
           "TileState.CasinoPartyStartTick",
           "TileState.GoldHeld",
           "TileState.PitFightSeenTick",
+          "TileState.StoreGoldLinkOrder",
           "TunnelRecord.Digging",
           "WorldSight._doorAt",
           "WorldSight._doorTiles",
@@ -9964,7 +9979,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1284,
+        "methods": 1286,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -10285,7 +10300,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 547,
+        "methods": 548,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10424,6 +10439,7 @@
           "WorldState._nextTileLinkOrder",
           "WorldSteering._objectObstacles",
           "WorldSteering._physicalPillarTiles",
+          "WorldSteering._physicalStorePileTiles",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
           "Xoshiro256StarStar._s2",
@@ -10529,10 +10545,12 @@
           "SteeringBody.IgnoreBlocker",
           "SteeringBody.IsBlocker",
           "StructureBlocks.HeartCentres",
+          "TileState.GoldHeld",
           "TileState.OwnerPlayerId",
           "TileState.RoomListPosition",
           "TileState.RoomRuined",
           "TileState.SlabOrder",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TerrainId",
           "TrapRegistry._traps",
           "TrapState.Hidden",
@@ -10575,7 +10593,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 945,
+        "methods": 948,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -10713,6 +10731,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -10867,7 +10886,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 720,
+        "methods": 722,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -11044,6 +11063,7 @@
           "TileState.SecretDoorTasks",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -11191,7 +11211,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 816,
+        "methods": 818,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11753,7 +11773,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 385,
+        "methods": 387,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -11934,6 +11954,7 @@
           "SteeringBody.Vel",
           "TileState.GoldHeld",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TrapState.Health",
           "TunnelRecord.Digging",
           "WorldState.HeartHealthChanged",
@@ -12035,7 +12056,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 740,
+        "methods": 742,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12584,7 +12605,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 781,
+        "methods": 783,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12721,6 +12742,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -13592,7 +13614,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 457,
+        "methods": 459,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -13738,6 +13760,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -15177,7 +15200,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 358,
+        "methods": 360,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -15262,6 +15285,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -15341,7 +15365,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 358,
+        "methods": 360,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -15374,7 +15398,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 178,
+        "methods": 180,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -15440,6 +15464,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -15493,7 +15518,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 178,
+        "methods": 180,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -15609,7 +15634,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 89,
+        "methods": 91,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15638,6 +15663,7 @@
           "ObjectState._tileIndex",
           "TileState.GoldHeld",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "WorldState.ObjectMade",
           "WorldState.ObjectRemoving",
           "WorldState._nextObjectId",
@@ -15677,7 +15703,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 89,
+        "methods": 91,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -16135,6 +16161,7 @@
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
           "TileState.GoldHeld",
+          "TileState.StoreGoldLinkOrder",
           "WorldState.ObjectMade",
           "WorldState.ObjectRemoving",
           "WorldState._nextObjectId",
@@ -16757,7 +16784,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 230,
+        "methods": 232,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -16831,6 +16858,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -16894,7 +16922,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 230,
+        "methods": 232,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -16951,7 +16979,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 457,
+        "methods": 459,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -17097,6 +17125,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -17429,7 +17458,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 513,
+        "methods": 515,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -17530,6 +17559,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -18061,7 +18091,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 629,
+        "methods": 631,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18236,6 +18266,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -18389,7 +18420,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 933,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -18619,7 +18650,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 271,
+        "methods": 273,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -18702,6 +18733,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -18772,7 +18804,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 271,
+        "methods": 273,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -19242,7 +19274,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 567,
+        "methods": 569,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -19322,6 +19354,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -19688,7 +19721,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 763,
+        "methods": 765,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -19806,6 +19839,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -20979,7 +21013,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 391,
+        "methods": 393,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21133,6 +21167,7 @@
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TunnelRecord.Digging",
@@ -21240,7 +21275,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 741,
+        "methods": 743,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21555,7 +21590,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 409,
+        "methods": 411,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21693,6 +21728,7 @@
           "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
           "TileState.WorkshopLavaBubblingTimer",
@@ -21807,7 +21843,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 513,
+        "methods": 515,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21894,7 +21930,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 462,
+      "methods": 464,
       "rows": [
         1,
         8,
