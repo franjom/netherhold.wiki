@@ -1,6 +1,6 @@
 {
-  "files": 455,
-  "methods": 3035,
+  "files": 456,
+  "methods": 3045,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 730,
+        "methods": 731,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -77,6 +77,7 @@
           "CreatureState.CarriedCreatureId",
           "CreatureState.CarriedObjectId",
           "CreatureState.CasinoBigWinnerSlappedCount",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
@@ -252,6 +253,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.CasinoBigWinnerTicks",
@@ -382,7 +384,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1051,
+        "methods": 1052,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -1464,7 +1466,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 495,
+        "methods": 496,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -1505,6 +1507,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyOwnerPlayerId",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
@@ -1628,6 +1631,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.CasinoBigWinnerTicks",
@@ -1751,7 +1755,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 886,
+        "methods": 887,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -2847,7 +2851,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 621,
+        "methods": 622,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -2896,6 +2900,7 @@
           "CreatureState.CarriedObjectId",
           "CreatureState.ChainOrder",
           "CreatureState.ChainTileIndex",
+          "CreatureState.ClaimAction",
           "CreatureState.ClaimActionTile",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
@@ -3044,6 +3049,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.BodyOwnerPlayerId",
@@ -3167,7 +3173,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 972,
+        "methods": 973,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3513,7 +3519,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 394,
+        "methods": 404,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -3535,12 +3541,14 @@
         "writes": [
           "AutoFurnitureRules.s_roomTiles",
           "AutoFurnitureRules.s_slots",
+          "ClaimActionState.AnimationComplete",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
           "CreatureState.ActionArtSlot",
           "CreatureState.ActionCount",
           "CreatureState.ActionHandlerDone",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.ExperiencePoints",
@@ -3583,6 +3591,8 @@
           "RoomIndex.Cache._database",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SimulationContext.ClaimActionsAdvancedThisTick",
+          "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.IdleActionsAdvancedThisTick",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.PossessedExcavationsAdvancedThisTick",
@@ -3634,6 +3644,9 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
+          "ClaimActionState.OwnsClip",
+          "ClaimActionState.Target",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
           "CreatureState.DroppedTask",
@@ -3647,6 +3660,8 @@
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
+          "CreatureState.TargetTileIndex",
+          "CreatureState.TargetWork",
           "CreatureState.UtilityNewState",
           "CreatureState.WorkFasterTicks",
           "CreatureState.WorkSlot",
@@ -3698,7 +3713,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 610,
+        "methods": 620,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -3907,7 +3922,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 497,
+        "methods": 498,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3950,6 +3965,7 @@
           "CreatureState.BurningOwnerTag",
           "CreatureState.BurningTicks",
           "CreatureState.ChickenTicks",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
@@ -4070,6 +4086,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.CreatureTypeId",
@@ -4188,7 +4205,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 882,
+        "methods": 883,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -4471,7 +4488,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 352,
+        "methods": 355,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -4503,6 +4520,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -4593,6 +4611,8 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CarriedCreatureId",
           "CreatureState.CarriedObjectId",
@@ -4681,7 +4701,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 457,
+        "methods": 460,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -4772,7 +4792,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 738,
+        "methods": 746,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4794,6 +4814,7 @@
         "writes": [
           "AutoFurnitureRules.s_roomTiles",
           "AutoFurnitureRules.s_slots",
+          "ClaimActionState.AnimationComplete",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -4813,6 +4834,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.AvoidRetreatersCounter",
           "CreatureState.ChaseTicks",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentFear",
@@ -4930,6 +4952,7 @@
           "ShotState._posX",
           "ShotState._posY",
           "ShotState._viewHeading",
+          "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.ReinforcementActionsPolledThisTick",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
@@ -4999,6 +5022,9 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
+          "ClaimActionState.OwnsClip",
+          "ClaimActionState.Target",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
@@ -5146,7 +5172,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1023,
+        "methods": 1031,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -5562,7 +5588,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 346,
+        "methods": 347,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5601,6 +5627,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -5690,6 +5717,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
@@ -5769,7 +5797,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 450,
+        "methods": 451,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -5866,7 +5894,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 436,
+        "methods": 437,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -5905,6 +5933,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -6009,6 +6038,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
@@ -6102,7 +6132,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 536,
+        "methods": 537,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -6199,7 +6229,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 468,
+        "methods": 469,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -6238,6 +6268,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -6335,6 +6366,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
@@ -6429,7 +6461,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 566,
+        "methods": 567,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -6526,7 +6558,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 423,
+        "methods": 424,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6566,6 +6598,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -6673,6 +6706,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
@@ -6764,7 +6798,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 799,
+        "methods": 800,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7048,7 +7082,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 585,
+        "methods": 586,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -7093,6 +7127,7 @@
           "CreatureState.BodyTargetId",
           "CreatureState.CelebrationTicks",
           "CreatureState.ChaseTicks",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -7216,6 +7251,8 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.BodyOwnerPlayerId",
@@ -7342,7 +7379,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 972,
+        "methods": 973,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7627,7 +7664,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 57,
+        "methods": 58,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -7655,6 +7692,7 @@
           "CreatureState.ActionHandlerDone",
           "CreatureState.ActionUntilTick",
           "CreatureState.ArrivalHeightActive",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.HookCountdown",
@@ -7681,6 +7719,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.CreatureTypeId",
           "CreatureState.Id",
           "CreatureState.Possessed",
@@ -7695,7 +7734,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 57,
+        "methods": 58,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -8082,7 +8121,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 278,
+        "methods": 279,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -8121,6 +8160,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -8200,6 +8240,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
@@ -8265,7 +8306,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 394,
+        "methods": 395,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -8371,7 +8412,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 294,
+        "methods": 295,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8403,6 +8444,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.DeathShotFired",
           "CreatureState.Dk2StateId",
@@ -8494,6 +8536,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.CombatPitFighter",
@@ -8562,7 +8605,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 411,
+        "methods": 412,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8668,7 +8711,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 322,
+        "methods": 323,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8708,6 +8751,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -8791,6 +8835,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
@@ -8852,7 +8897,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 441,
+        "methods": 442,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8958,7 +9003,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 499,
+        "methods": 500,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8992,6 +9037,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -9144,6 +9190,7 @@
           "ActionPointState.StartX",
           "ActionPointState.StartY",
           "ActionPointState.WaitTimerTicks",
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
@@ -9240,7 +9287,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 878,
+        "methods": 879,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9522,7 +9569,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 965,
+        "methods": 966,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -9569,6 +9616,7 @@
           "CreatureState.CasinoGamblingDuration",
           "CreatureState.CasinoGamblingFearless",
           "CreatureState.CasinoObjectId",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -9781,6 +9829,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
@@ -9915,7 +9964,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1283,
+        "methods": 1284,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -10236,7 +10285,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 546,
+        "methods": 547,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10274,6 +10323,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -10381,6 +10431,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
@@ -10524,7 +10575,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 944,
+        "methods": 945,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -10816,7 +10867,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 708,
+        "methods": 720,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -10838,6 +10889,7 @@
         "writes": [
           "AutoFurnitureRules.s_roomTiles",
           "AutoFurnitureRules.s_slots",
+          "ClaimActionState.AnimationComplete",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -10850,6 +10902,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.DroppedOnARoom",
@@ -10942,6 +10995,7 @@
           "RoomIndex.Cache._database",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.ReinforcementActionsPolledThisTick",
           "SimulationContext.WorkerPreludeClaimedThisTick",
           "SimulationContext.WorkerPreludeProcessedThisTick",
@@ -11014,6 +11068,9 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
+          "ClaimActionState.OwnsClip",
+          "ClaimActionState.Target",
           "CreatureAnger.Company",
           "CreatureAnger.Hunger",
           "CreatureAnger.Lair",
@@ -11083,6 +11140,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PlayerState.Status",
+          "PossessedExcavationState.Kind",
           "PossessedExcavationState.OwnsClip",
           "ReinforcementActionState.Active",
           "ReinforcementActionState.Target",
@@ -11133,7 +11191,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 804,
+        "methods": 816,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11695,7 +11753,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 384,
+        "methods": 385,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -11733,6 +11791,7 @@
           "CreatureState.BurningOwnerTag",
           "CreatureState.BurningTicks",
           "CreatureState.ChickenTicks",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -11895,6 +11954,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.ChainOrder",
           "CreatureState.CombatPitFighter",
@@ -11975,7 +12035,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 739,
+        "methods": 740,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12235,7 +12295,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 400,
+        "methods": 401,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12269,6 +12329,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.ChainOrder",
           "CreatureState.ChainTileIndex",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -12414,6 +12475,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
@@ -12522,7 +12584,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 780,
+        "methods": 781,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -13148,7 +13210,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 379,
+        "methods": 380,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -13182,6 +13244,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.ChainOrder",
           "CreatureState.ChainTileIndex",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -13305,6 +13368,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.AlarmX",
           "CreatureState.AlarmY",
           "CreatureState.Body",
@@ -13408,7 +13472,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 492,
+        "methods": 493,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -14277,7 +14341,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 275,
+        "methods": 276,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -14310,6 +14374,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -14396,6 +14461,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CommandIndex._all",
           "CommandIndex._byType",
           "CreatureState.Body",
@@ -14470,7 +14536,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 390,
+        "methods": 391,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -14569,7 +14635,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 254,
+        "methods": 255,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -14601,6 +14667,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -14678,6 +14745,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
@@ -14740,7 +14808,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 361,
+        "methods": 362,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -15646,7 +15714,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 236,
+        "methods": 237,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -15678,6 +15746,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -15750,6 +15819,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
@@ -15821,7 +15891,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 355,
+        "methods": 356,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -17991,7 +18061,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 628,
+        "methods": 629,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18032,6 +18102,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyOwnerPlayerId",
+          "CreatureState.ClaimAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
@@ -18192,6 +18263,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
           "CreatureState.CasinoBigWinnerTicks",
@@ -18317,7 +18389,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 930,
+        "methods": 931,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -19367,7 +19439,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 384,
+        "methods": 385,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19412,6 +19484,7 @@
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.CarriedCreatureId",
           "CreatureState.CarriedObjectId",
+          "CreatureState.ClaimAction",
           "CreatureState.ClaimActionTile",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
@@ -19547,6 +19620,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
@@ -19614,7 +19688,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 762,
+        "methods": 763,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -20053,7 +20127,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 303,
+        "methods": 304,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20092,6 +20166,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.ContactTileIndex",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
@@ -20180,6 +20255,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
@@ -20247,7 +20323,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 413,
+        "methods": 414,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20346,7 +20422,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 283,
+        "methods": 284,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -20385,6 +20461,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -20465,6 +20542,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
@@ -20529,7 +20607,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 399,
+        "methods": 400,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -20628,7 +20706,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 225,
+        "methods": 226,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20660,6 +20738,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -20737,6 +20816,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
@@ -20796,7 +20876,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 344,
+        "methods": 345,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20899,7 +20979,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 390,
+        "methods": 391,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20932,6 +21012,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -21072,6 +21153,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
@@ -21158,7 +21240,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 740,
+        "methods": 741,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21473,7 +21555,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 408,
+        "methods": 409,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21509,6 +21591,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.ChainOrder",
           "CreatureState.ChainTileIndex",
+          "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -21636,6 +21719,7 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
@@ -21723,7 +21807,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 512,
+        "methods": 513,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21902,6 +21986,7 @@
     "DK2.Simulation.BlueprintRef": "Players",
     "DK2.Simulation.CallToArmsState": "Players",
     "DK2.Simulation.CampaignCarry": "Players",
+    "DK2.Simulation.ClaimActionState": "Caches & scratch",
     "DK2.Simulation.Combat.DropCombatRules": "Caches & scratch",
     "DK2.Simulation.Combat.HeartSites": "Caches & scratch",
     "DK2.Simulation.Combat.HeartSites.Site": "Caches & scratch",
