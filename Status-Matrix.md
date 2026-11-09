@@ -18,7 +18,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 9 | 35 | 12 | 0 | 0 | 8 | 171 | 99 | 29 |
 | [Heroes](Decisions-by-System#heroes) | 7 | 22 | 11 | 0 | 0 | 4 | 47 | 29 | 3 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 33 | 15 | 0 | 0 | 4 | 145 | 102 | 9 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 22 | 68 | 34 | 0 | 0 | 11 | 272 | 100 | 46 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 22 | 68 | 34 | 0 | 0 | 12 | 272 | 100 | 46 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 17 | 8 | 0 | 0 | 5 | 272 | 45 | 44 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 29 | 22 | 10 | 0 | 1 | 37 | 758 | 163 | 104 |
 | [Audio](Decisions-by-System#audio) | 9 | 2 | 2 | 0 | 0 | 4 | 246 | 79 | 46 |
