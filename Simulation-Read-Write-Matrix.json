@@ -1,6 +1,6 @@
 {
   "files": 465,
-  "methods": 3070,
+  "methods": 3072,
   "columns": [
     "Tiles",
     "Creatures",
@@ -6782,7 +6782,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 589,
+        "methods": 591,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -6865,6 +6865,7 @@
           "CreatureState.RouteOptions",
           "CreatureState.RouteRefreshCountdown",
           "CreatureState.SpeedMode",
+          "CreatureState.SpeedSetTick",
           "CreatureState.SpellStamps",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
@@ -7084,7 +7085,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 978,
+        "methods": 980,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -10782,6 +10783,7 @@
           "CreatureState.SneakingAs",
           "CreatureState.SpeedEffectTicks",
           "CreatureState.SpeedPercent",
+          "CreatureState.SpeedSetTick",
           "CreatureState.SpellStamps",
           "CreatureState.TortureVoluntary",
           "CreatureState.TurncoatPlayerId",

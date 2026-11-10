@@ -8,16 +8,16 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 48 | 81 | 44 | 0 | 0 | 6 | 167 | 74 | 42 |
+| [Simulation core](Decisions-by-System#simulation-core) | 49 | 82 | 45 | 0 | 0 | 6 | 170 | 73 | 43 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 56 | 26 | 1 | 0 | 10 | 167 | 99 | 21 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 116 | 69 | 3 | 1 | 10 | 208 | 113 | 32 |
-| [Creatures](Decisions-by-System#creatures) | 84 | 210 | 133 | 0 | 0 | 34 | 461 | 280 | 53 |
-| [Rooms](Decisions-by-System#rooms) | 63 | 139 | 77 | 1 | 0 | 19 | 555 | 271 | 78 |
-| [Combat](Decisions-by-System#combat) | 37 | 97 | 40 | 0 | 0 | 28 | 240 | 124 | 49 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 24 | 43 | 23 | 0 | 0 | 23 | 349 | 161 | 54 |
+| [Creatures](Decisions-by-System#creatures) | 85 | 212 | 134 | 0 | 0 | 34 | 466 | 279 | 54 |
+| [Rooms](Decisions-by-System#rooms) | 63 | 139 | 77 | 1 | 0 | 19 | 555 | 270 | 79 |
+| [Combat](Decisions-by-System#combat) | 38 | 99 | 41 | 0 | 0 | 28 | 244 | 123 | 50 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 24 | 44 | 23 | 0 | 0 | 22 | 351 | 161 | 54 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 9 | 35 | 12 | 0 | 0 | 8 | 174 | 99 | 31 |
 | [Heroes](Decisions-by-System#heroes) | 7 | 22 | 11 | 0 | 0 | 4 | 47 | 29 | 3 |
-| [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 35 | 17 | 0 | 0 | 4 | 153 | 111 | 9 |
+| [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 36 | 17 | 0 | 0 | 4 | 153 | 111 | 9 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 22 | 68 | 34 | 0 | 0 | 12 | 272 | 100 | 46 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 14 | 17 | 8 | 0 | 0 | 5 | 272 | 45 | 44 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 29 | 22 | 10 | 0 | 1 | 37 | 761 | 163 | 106 |
