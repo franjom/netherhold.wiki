@@ -1,6 +1,6 @@
 {
-  "files": 462,
-  "methods": 3048,
+  "files": 463,
+  "methods": 3058,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 733,
+        "methods": 739,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -108,6 +108,8 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.JustDropped",
+          "CreatureState.LandingDropperPlayerId",
+          "CreatureState.LandingPending",
           "CreatureState.LastPosZ",
           "CreatureState.LastSlapTick",
           "CreatureState.LastTaskKind",
@@ -122,22 +124,25 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
           "CreatureState.SkipNextPayment",
           "CreatureState.SleepTicks",
           "CreatureState.SneakingAs",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateDeadlineTick",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetObjectId",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
@@ -326,6 +331,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -382,10 +388,12 @@
           "WorldSteering._waypoints",
           "WorldSteering._world"
         ],
-        "systemOwnedWrites": []
+        "systemOwnedWrites": [
+          "HandSystem._landing"
+        ]
       },
       "throughHubs": {
-        "methods": 1054,
+        "methods": 1060,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -912,7 +920,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 270,
+        "methods": 269,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -1071,7 +1079,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 270,
+        "methods": 269,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -1104,7 +1112,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 287,
+        "methods": 286,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1282,7 +1290,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 287,
+        "methods": 286,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -1470,7 +1478,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 496,
+        "methods": 500,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -1545,17 +1553,20 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateDeadlineTick",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TileLink",
@@ -1651,6 +1662,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
@@ -1709,6 +1721,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -1759,7 +1772,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 889,
+        "methods": 893,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -2448,7 +2461,7 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 200,
+        "methods": 199,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2561,7 +2574,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 336,
+        "methods": 335,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -2859,7 +2872,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 622,
+        "methods": 626,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -2947,16 +2960,17 @@
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
           "CreatureState.PossessedTargetTick",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SneakingAs",
           "CreatureState.SniperMode",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.SpellStamps",
           "CreatureState.StateBeforeUtilityState",
@@ -3073,6 +3087,7 @@
           "CreatureState.Id",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.PrisonOwnerPlayerId",
@@ -3121,6 +3136,7 @@
           "PlayerState.PlayerId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "PossessedSlot.Value",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
@@ -3134,6 +3150,7 @@
           "RoomInstance._tileIndices",
           "ShotState.Id",
           "ShotState.OwnerPlayerId",
+          "ShotState.PosZ",
           "ShotState.TileLink",
           "ShotState._posX",
           "ShotState._posY",
@@ -3182,7 +3199,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 975,
+        "methods": 979,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3476,6 +3493,7 @@
           "CreatureState.Dk2StateId",
           "CreatureState.Heading",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.UtilityNewState",
@@ -3529,8 +3547,8 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 406,
-        "delegateCalls": 7,
+        "methods": 478,
+        "delegateCalls": 8,
         "cells": [
           "W",
           "R",
@@ -3561,6 +3579,7 @@
           "CreatureState.ClaimAction",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
+          "CreatureState.DyingTicks",
           "CreatureState.ExperiencePoints",
           "CreatureState.GoldHeld",
           "CreatureState.GraveyardSlot",
@@ -3573,9 +3592,14 @@
           "CreatureState.Level",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
+          "CreatureState.StunTicks",
+          "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "Dk2Lcg.Seed",
           "DoorState.Health",
           "ObjectState.AutoPlaced",
@@ -3588,25 +3612,35 @@
           "ObjectState.OwnerPlayerId",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.RoomExtraPoints",
           "PlayerLevelStatistics.RoomsTakenOver",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.GoldMined",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.HeartDiedTick",
+          "PlayerState.HeartHealth",
+          "PlayerState.HeartLastAttackerPlayerId",
+          "PlayerState.KilledByPlayerId",
+          "PlayerState.Statistics",
           "PossessedExcavationState.AnimationComplete",
+          "PossessedMeleeState.AnimationComplete",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
           "RoomIndex.Cache._count",
           "RoomIndex.Cache._database",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "ShotState.Health",
           "SimulationContext.ClaimActionsAdvancedThisTick",
           "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.IdleActionsAdvancedThisTick",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.PossessedExcavationsAdvancedThisTick",
           "SimulationContext.PossessedExcavationsPolledThisTick",
+          "SimulationContext.PossessedMeleeAdvancedThisTick",
+          "SimulationContext.PossessedMeleePolledThisTick",
           "SimulationContext.UpdateStartStateId",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -3640,6 +3674,7 @@
           "TileState.WorkshopSmokeTimer",
           "TileState.WorkshopSteamTimer",
           "TrapState.Health",
+          "WorldState.HeartHealthChanged",
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState.ObjectMade",
@@ -3658,19 +3693,26 @@
           "ClaimActionState.Kind",
           "ClaimActionState.OwnsClip",
           "ClaimActionState.Target",
+          "CreatureState.ArmourTicks",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
+          "CreatureState.CurrentJob",
           "CreatureState.DroppedTask",
           "CreatureState.DroppedToDoJob",
+          "CreatureState.EngagedMelee",
+          "CreatureState.EngagedRanged",
           "CreatureState.FrozenTicks",
           "CreatureState.Heading",
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
           "CreatureState.InfluencedByPossessed",
+          "CreatureState.InvulnerableTicks",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
+          "CreatureState.SwingStartTick",
+          "CreatureState.SwingTargetPlayerId",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.UtilityNewState",
@@ -3680,17 +3722,22 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "DoorRegistry._doors",
+          "DoorState.DoorId",
+          "DoorState.Id",
           "DoorState.TileLink",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
-          "PlayerState.Statistics",
+          "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.Kind",
           "PossessedExcavationState.OwnsClip",
           "PossessedExcavationState.Target",
+          "PossessedMeleeState.Active",
+          "PossessedMeleeState.OwnsClip",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
@@ -3699,11 +3746,14 @@
           "RoomInstance.OwnerPlayerId",
           "RoomInstance.TileIndices",
           "RoomInstance._tileIndices",
+          "ShotState.Id",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
           "TileState.Flags",
           "TrapRegistry._traps",
+          "TrapState.Id",
           "TrapState.TileLink",
+          "TrapState.TrapId",
           "TriggerState._worldOptions",
           "ViewEffectRequest.Amount",
           "WorldState.CurrentTick",
@@ -3718,14 +3768,15 @@
           "WorldState._creatures",
           "WorldState._doors",
           "WorldState._players",
+          "WorldState._shots",
           "WorldState._tiles",
           "WorldState._traps"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 622,
-        "delegateCalls": 19,
+        "methods": 682,
+        "delegateCalls": 20,
         "cells": [
           "W",
           "W",
@@ -3857,10 +3908,8 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.Body",
-          "CreatureState.CurrentJob",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState._carriedByCreatureId",
-          "DoorState.DoorId",
           "DoorState.PlayerId",
           "DoorState.UnderConstruction",
           "GraveyardState.AnchorTileIndex",
@@ -3882,18 +3931,14 @@
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
           "PlayerLevelStatistics.CreaturesConverted",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
-          "PlayerState.KilledByPlayerId",
           "PlayerState.Mana",
-          "PlayerState.PossessedCreatureId",
           "PlayerState.SlapCount",
           "TrapState.PlayerId",
-          "TrapState.TrapId",
           "TrapState.UnderConstruction",
           "TriggerExecutor.EffectRequested",
           "TriggerExecutor.SoundRequested",
@@ -3936,7 +3981,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 498,
+        "methods": 501,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -4018,6 +4063,7 @@
           "CreatureState.PoisonTicks",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
@@ -4025,14 +4071,16 @@
           "CreatureState.ReaperTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateDeadlineTick",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -4112,6 +4160,7 @@
           "CreatureState.HeldPlace",
           "CreatureState.Id",
           "CreatureState.InfluencedByPossessed",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PoisonAmount",
@@ -4169,6 +4218,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -4219,7 +4269,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 885,
+        "methods": 888,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -4506,7 +4556,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 355,
+        "methods": 356,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -4555,6 +4605,7 @@
           "CreatureState.LastTaskTileIndex",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -4565,6 +4616,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TimerTicks",
@@ -4643,6 +4696,7 @@
           "CreatureState.Id",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.Level",
@@ -4684,6 +4738,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -4719,7 +4774,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 460,
+        "methods": 461,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -4810,7 +4865,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 748,
+        "methods": 754,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4882,16 +4937,19 @@
           "CreatureState.OldFightTileY",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RetreatingCreature",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
           "CreatureState.SwingKind",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TempFear",
           "CreatureState.ThreatThingId",
           "CreatureState.ThreatThingKind",
@@ -4943,6 +5001,7 @@
           "PlayerState.HeartLastAttackerPlayerId",
           "PlayerState.KilledByPlayerId",
           "PlayerState.Statistics",
+          "PossessedMeleeState.AnimationComplete",
           "ReinforcementActionState.AnimationComplete",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -4955,6 +5014,7 @@
           "ShotState.Data2",
           "ShotState.HasLaunchHeading",
           "ShotState.Health",
+          "ShotState.PosZ",
           "ShotState.PreviousViewPosition",
           "ShotState.Sniper",
           "ShotState.TargetId",
@@ -4966,11 +5026,13 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
           "ShotState._viewHeading",
           "SimulationContext.ClaimActionsPolledThisTick",
+          "SimulationContext.PossessedMeleePolledThisTick",
           "SimulationContext.ReinforcementActionsPolledThisTick",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
@@ -5063,6 +5125,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.LastFightScanTileIndex",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
@@ -5080,8 +5143,6 @@
           "CreatureState.SwingPointY",
           "CreatureState.SwingSpellSlot",
           "CreatureState.SwingStartTick",
-          "CreatureState.SwingTargetId",
-          "CreatureState.SwingTargetKind",
           "CreatureState.SwingTargetPlayerId",
           "CreatureState.TortureVoluntary",
           "CreatureState.TurncoatPlayerId",
@@ -5132,6 +5193,8 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.Active",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "ReinforcementActionState.Target",
           "RoomInstance.Definition",
@@ -5191,7 +5254,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1033,
+        "methods": 1039,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -5470,6 +5533,7 @@
           "CreatureState.FightTargetKind",
           "CreatureState.Heading",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
@@ -5563,6 +5627,7 @@
           "CreatureState.Dk2StateId",
           "CreatureState.Health",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
@@ -5610,7 +5675,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 347,
+        "methods": 348,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5671,12 +5736,15 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetObjectId",
           "CreatureState.TortureTargetTile",
           "CreatureState.TrainingActionHitDone",
@@ -5748,6 +5816,7 @@
           "CreatureState.FollowLeaderId",
           "CreatureState.HeedingCallToArms",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PickupTick",
@@ -5781,6 +5850,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -5819,7 +5889,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 451,
+        "methods": 452,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -5916,7 +5986,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 437,
+        "methods": 438,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -5975,6 +6045,7 @@
           "CreatureState.NextSleepTryTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -5983,6 +6054,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TimerTicks",
           "CreatureState.TortureTargetTile",
@@ -6071,6 +6144,7 @@
           "CreatureState.Health",
           "CreatureState.HeedingCallToArms",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
@@ -6104,6 +6178,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -6154,7 +6229,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 537,
+        "methods": 538,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -6251,7 +6326,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 469,
+        "methods": 470,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -6314,6 +6389,7 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -6321,6 +6397,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TortureTargetTile",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -6401,6 +6479,7 @@
           "CreatureState.HeedingCallToArms",
           "CreatureState.HeldPlace",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PartyId",
@@ -6441,6 +6520,7 @@
           "PlayerState.ResearchTarget",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -6484,7 +6564,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 567,
+        "methods": 568,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -6581,7 +6661,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 424,
+        "methods": 425,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6646,6 +6726,7 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RebelActive",
           "CreatureState.RebelAgainstPlayerId",
@@ -6655,6 +6736,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TimerTicks",
           "CreatureState.TrainingActionHitDone",
@@ -6739,6 +6822,7 @@
           "CreatureState.HungerNeed",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
@@ -6769,6 +6853,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -6821,7 +6906,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 802,
+        "methods": 803,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7109,7 +7194,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 586,
+        "methods": 589,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -7183,13 +7268,14 @@
           "CreatureState.OverThreatCounter",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
           "CreatureState.RetreatingCreature",
           "CreatureState.RouteOptions",
           "CreatureState.RouteRefreshCountdown",
-          "CreatureState.Running",
+          "CreatureState.SpeedMode",
           "CreatureState.SpellStamps",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
@@ -7297,6 +7383,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
@@ -7350,6 +7437,8 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.Active",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -7406,7 +7495,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 975,
+        "methods": 978,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7695,7 +7784,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 58,
+        "methods": 59,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -7731,6 +7820,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperHidden",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -7738,6 +7828,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -7753,19 +7845,21 @@
           "ClaimActionState.OwnsClip",
           "CreatureState.CreatureTypeId",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Possessed",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "SimulationContext.Tick"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 58,
+        "methods": 59,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -8152,7 +8246,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 279,
+        "methods": 280,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -8209,12 +8303,15 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -8278,6 +8375,7 @@
           "CreatureState.DieInstantly",
           "CreatureState.Health",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
@@ -8302,6 +8400,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -8337,7 +8436,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 395,
+        "methods": 396,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -8443,7 +8542,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 295,
+        "methods": 296,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8493,6 +8592,7 @@
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -8500,6 +8600,8 @@
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -8580,6 +8682,7 @@
           "CreatureState.HeartTargetPlayerId",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PartyId",
@@ -8601,6 +8704,7 @@
           "NavMesh._v",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -8636,7 +8740,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 412,
+        "methods": 413,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8742,7 +8846,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 323,
+        "methods": 324,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8803,12 +8907,15 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -8873,6 +8980,7 @@
           "CreatureState.DieInstantly",
           "CreatureState.Health",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
@@ -8895,6 +9003,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -8929,7 +9038,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 442,
+        "methods": 443,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -9035,7 +9144,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 500,
+        "methods": 501,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -9100,6 +9209,7 @@
           "CreatureState.OldFightTileY",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -9107,6 +9217,8 @@
           "CreatureState.StateDeadlineTick",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -9237,6 +9349,7 @@
           "CreatureState.Health",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.Level",
@@ -9270,6 +9383,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -9320,7 +9434,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 881,
+        "methods": 882,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9605,7 +9719,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 966,
+        "methods": 971,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -9706,15 +9820,16 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RebelActive",
           "CreatureState.RebelCountdownTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SpectatorPosX",
           "CreatureState.SpectatorPosY",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.SpellStamps",
           "CreatureState.StateBeforeUtilityState",
@@ -9723,6 +9838,8 @@
           "CreatureState.StateTargetX",
           "CreatureState.StateTargetY",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TimerTicks",
           "CreatureState.TortureTargetTile",
@@ -9799,6 +9916,7 @@
           "ShotState.Data2",
           "ShotState.HasLaunchHeading",
           "ShotState.Health",
+          "ShotState.PosZ",
           "ShotState.PreviousViewPosition",
           "ShotState.TargetId",
           "ShotState.TargetKind",
@@ -9809,6 +9927,7 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
@@ -9877,6 +9996,7 @@
           "CreatureState.HeldPlaceStamp",
           "CreatureState.Id",
           "CreatureState.InfluencedByPossessed",
+          "CreatureState.LandingPending",
           "CreatureState.LastSlapTick",
           "CreatureState.OriginTileIndex",
           "CreatureState.OwnerPlayerId",
@@ -9922,6 +10042,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -10001,7 +10122,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1286,
+        "methods": 1291,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -10272,6 +10393,7 @@
           "CreatureState.Dk2StateId",
           "CreatureState.Heading",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
@@ -10323,7 +10445,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 548,
+        "methods": 552,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10387,13 +10509,16 @@
           "CreatureState.PhysicalVelocityY",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TileLink",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -10488,6 +10613,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
@@ -10550,6 +10676,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -10616,7 +10743,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 948,
+        "methods": 952,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -10912,7 +11039,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 722,
+        "methods": 725,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -10975,17 +11102,20 @@
           "CreatureState.Level",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.SpellStamps",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TimerTicks",
@@ -11139,6 +11269,7 @@
           "CreatureState.Id",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.OwnerPlayerId",
@@ -11148,7 +11279,6 @@
           "CreatureState.StateDeadlineTick",
           "CreatureState.SwingKind",
           "CreatureState.SwingStartTick",
-          "CreatureState.SwingTargetKind",
           "CreatureState.TimeLastUsedMelee",
           "CreatureState.WorkFasterTicks",
           "CreatureState._inHand",
@@ -11188,6 +11318,8 @@
           "PlayerState.Status",
           "PossessedExcavationState.Kind",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.Active",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "ReinforcementActionState.Target",
           "RoomInstance.Definition",
@@ -11237,7 +11369,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 818,
+        "methods": 821,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11657,7 +11789,7 @@
         "TrainingActionSystem.Execute"
       ],
       "core": {
-        "methods": 131,
+        "methods": 135,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -11698,6 +11830,7 @@
           "ShotState.Data2",
           "ShotState.HasLaunchHeading",
           "ShotState.Health",
+          "ShotState.PosZ",
           "ShotState.PreviousViewPosition",
           "ShotState.TargetId",
           "ShotState.TargetKind",
@@ -11708,6 +11841,7 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
@@ -11766,7 +11900,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 131,
+        "methods": 135,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -11799,7 +11933,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 387,
+        "methods": 390,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -11875,20 +12009,23 @@
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReaperTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
           "CreatureState.SpeedEffectTicks",
+          "CreatureState.SpeedMode",
           "CreatureState.SpeedPercent",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TileLink",
@@ -11949,6 +12086,7 @@
           "ShotState.ForcedCollision",
           "ShotState.Health",
           "ShotState.LinkWorld",
+          "ShotState.PosZ",
           "ShotState.PreviousViewPosition",
           "ShotState.TargetId",
           "ShotState.TargetKind",
@@ -11959,6 +12097,7 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
@@ -12007,6 +12146,7 @@
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PrisonOwnerPlayerId",
@@ -12030,6 +12170,7 @@
           "PlayerState.PlayerId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -12082,7 +12223,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 742,
+        "methods": 745,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12343,7 +12484,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 401,
+        "methods": 404,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12395,15 +12536,18 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TempFear",
@@ -12478,6 +12622,7 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
@@ -12532,6 +12677,7 @@
           "CreatureState.Flags",
           "CreatureState.FrozenTicks",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PrisonOwnerPlayerId",
@@ -12575,6 +12721,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -12587,6 +12734,7 @@
           "ShotState.Id",
           "ShotState.LinkWorld",
           "ShotState.OwnerPlayerId",
+          "ShotState.PosZ",
           "ShotState.ShotTypeId",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
@@ -12632,7 +12780,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 783,
+        "methods": 786,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -13260,7 +13408,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 380,
+        "methods": 384,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -13311,14 +13459,17 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TempFear",
           "CreatureState.ThreatThingId",
           "CreatureState.ThreatThingKind",
@@ -13375,6 +13526,7 @@
           "ShotState.TileLink",
           "ShotState.VelX",
           "ShotState.VelY",
+          "ShotState.VelZ",
           "ShotState.ViewHeight",
           "ShotState._posX",
           "ShotState._posY",
@@ -13433,6 +13585,7 @@
           "CreatureState.HeldPlace",
           "CreatureState.Id",
           "CreatureState.InvisibleTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PrisonOwnerPlayerId",
@@ -13466,6 +13619,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -13478,6 +13632,7 @@
           "ShotState.Id",
           "ShotState.LinkWorld",
           "ShotState.OwnerPlayerId",
+          "ShotState.PosZ",
           "ShotState.ShotTypeId",
           "SimulationContext.Tick",
           "TileState.OwnerPlayerId",
@@ -13522,7 +13677,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 493,
+        "methods": 497,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -14395,7 +14550,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 276,
+        "methods": 277,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -14443,12 +14598,15 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -14525,6 +14683,7 @@
           "CreatureState.Health",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
@@ -14553,6 +14712,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -14590,7 +14750,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 391,
+        "methods": 392,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -14689,7 +14849,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 255,
+        "methods": 256,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -14736,12 +14896,15 @@
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -14808,6 +14971,7 @@
           "CreatureState.Health",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PartyId",
           "CreatureState.PositionInParty",
@@ -14829,6 +14993,7 @@
           "NavMesh._v",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -14862,7 +15027,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 362,
+        "methods": 363,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -15172,6 +15337,7 @@
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.UtilityNewState",
@@ -15771,7 +15937,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 237,
+        "methods": 240,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -15820,14 +15986,17 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -15889,6 +16058,7 @@
           "CreatureState.HeedingCallToArms",
           "CreatureState.Id",
           "CreatureState.InvisibleTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PrisonOwnerPlayerId",
@@ -15913,6 +16083,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -15948,7 +16119,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 356,
+        "methods": 359,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -16643,7 +16814,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 81,
+        "methods": 82,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -16699,7 +16870,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 81,
+        "methods": 82,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -17470,6 +17641,7 @@
           "CreatureState.FrozenTicks",
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
@@ -17943,6 +18115,7 @@
           "CreatureState.HornyTick",
           "CreatureState.Id",
           "CreatureState.IsOneShotReaper",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.UtilityNewState",
@@ -18127,7 +18300,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 631,
+        "methods": 635,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18203,17 +18376,20 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateDeadlineTick",
           "CreatureState.StateEnteredTick",
           "CreatureState.StunTicks",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TileLink",
@@ -18348,6 +18524,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
@@ -18407,6 +18584,7 @@
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -18456,7 +18634,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 933,
+        "methods": 937,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -18689,7 +18867,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 273,
+        "methods": 272,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -18843,7 +19021,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 273,
+        "methods": 272,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -19269,6 +19447,7 @@
           "CreatureState.FrozenTicks",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.SleepDebtTicks",
@@ -19512,7 +19691,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 385,
+        "methods": 386,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19592,6 +19771,7 @@
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -19602,6 +19782,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetObjectId",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
@@ -19703,6 +19885,7 @@
           "CreatureState.FrozenTicks",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
           "CreatureState._inHand",
           "HeroSlot.CreatureId",
@@ -19724,6 +19907,7 @@
           "PlayerState.PlayerId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -19762,7 +19946,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 765,
+        "methods": 766,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -20023,7 +20207,7 @@
         "TortureSystem.Execute"
       ],
       "core": {
-        "methods": 201,
+        "methods": 202,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -20126,6 +20310,7 @@
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceStamp",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.Possessed",
@@ -20169,7 +20354,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 201,
+        "methods": 202,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -20202,7 +20387,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 304,
+        "methods": 305,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20259,6 +20444,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -20268,6 +20454,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TortureTargetTile",
@@ -20338,6 +20526,7 @@
           "CreatureState.Health",
           "CreatureState.HeldPlace",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState._inHand",
@@ -20362,6 +20551,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -20398,7 +20588,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 414,
+        "methods": 415,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20497,7 +20687,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 284,
+        "methods": 285,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -20555,12 +20745,15 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetObjectId",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -20624,6 +20817,7 @@
           "CreatureState.DieInstantly",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
@@ -20651,6 +20845,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -20682,7 +20877,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 400,
+        "methods": 401,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -20781,7 +20976,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 226,
+        "methods": 227,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20827,6 +21022,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -20835,6 +21031,8 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TrainingActionHitDone",
@@ -20901,6 +21099,7 @@
           "CreatureState.HeldPlaceStamp",
           "CreatureState.Id",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState.TargetObjectId",
@@ -20920,6 +21119,7 @@
           "NavMesh._v",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.InteriorTileIndices",
@@ -20951,7 +21151,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 345,
+        "methods": 346,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -21054,7 +21254,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 393,
+        "methods": 396,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21113,14 +21313,17 @@
           "CreatureState.NativeSlotTag",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
-          "CreatureState.Running",
           "CreatureState.SecretDoorTask",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.TileLink",
@@ -21237,6 +21440,7 @@
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
+          "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PrisonOwnerPlayerId",
@@ -21277,6 +21481,7 @@
           "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -21316,7 +21521,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 743,
+        "methods": 746,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21634,7 +21839,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 411,
+        "methods": 412,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21688,12 +21893,15 @@
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -21812,6 +22020,7 @@
           "CreatureState.Id",
           "CreatureState.InvisibleTicks",
           "CreatureState.JobTileIndex",
+          "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PartyId",
           "CreatureState.PositionInParty",
@@ -21845,6 +22054,7 @@
           "ObjectState._inHand",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -21887,7 +22097,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 515,
+        "methods": 516,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -22149,6 +22359,7 @@
     "DK2.Simulation.PlayerMessageQueue": "Players",
     "DK2.Simulation.PlayerState": "Players",
     "DK2.Simulation.PossessedExcavationState": "Caches & scratch",
+    "DK2.Simulation.PossessedMeleeState": "Caches & scratch",
     "DK2.Simulation.PossessedSlot": "Commands in",
     "DK2.Simulation.PossessionAim": "Commands in",
     "DK2.Simulation.PossessionPose": "Commands in",
@@ -22533,6 +22744,12 @@
         25,
         27,
         36
+      ]
+    },
+    {
+      "field": "HandSystem._landing",
+      "writers": [
+        1
       ]
     },
     {
