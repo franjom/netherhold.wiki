@@ -1,6 +1,6 @@
 {
   "files": 465,
-  "methods": 3073,
+  "methods": 3075,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 752,
+        "methods": 754,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -395,7 +395,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1073,
+        "methods": 1075,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -1480,7 +1480,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 500,
+        "methods": 502,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -1774,7 +1774,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 893,
+        "methods": 895,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -3778,7 +3778,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 682,
+        "methods": 684,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -3824,6 +3824,7 @@
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
           "CreatureState.RouteOptions",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TileLink",
           "CreatureState.TriggerId",
@@ -6494,7 +6495,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 803,
+        "methods": 805,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -6544,6 +6545,7 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerId",
           "CreatureState.TriggerRepeat",
@@ -9590,7 +9592,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 882,
+        "methods": 884,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -9635,6 +9637,7 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerId",
           "CreatureState.TriggerRepeat",
@@ -9875,7 +9878,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 971,
+        "methods": 973,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -10278,7 +10281,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1291,
+        "methods": 1293,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -11979,7 +11982,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 540,
+        "methods": 542,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -12016,6 +12019,7 @@
           "CreatureState.PartySpeedRaw",
           "CreatureState.PortalEntranceTile",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
@@ -13254,7 +13258,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 540,
+        "methods": 542,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -13291,6 +13295,7 @@
           "CreatureState.PartySpeedRaw",
           "CreatureState.PortalEntranceTile",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
@@ -14953,7 +14958,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 540,
+        "methods": 542,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -14990,6 +14995,7 @@
           "CreatureState.PartySpeedRaw",
           "CreatureState.PortalEntranceTile",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
@@ -15183,7 +15189,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 459,
+        "methods": 461,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -15241,6 +15247,7 @@
           "CreatureState.ReaperHidden",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RouteOptions",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.StatusFlowerUntilTurn",
@@ -18568,7 +18575,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 459,
+        "methods": 461,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -18626,6 +18633,7 @@
           "CreatureState.ReaperHidden",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RouteOptions",
+          "CreatureState.SpeedMode",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "CreatureState.StatusFlowerUntilTurn",
@@ -19052,7 +19060,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 515,
+        "methods": 517,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -19097,6 +19105,7 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerId",
           "CreatureState.TriggerRepeat",
@@ -19687,7 +19696,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 635,
+        "methods": 637,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20021,7 +20030,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 937,
+        "methods": 939,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -20882,7 +20891,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 576,
+        "methods": 578,
         "delegateCalls": 19,
         "cells": [
           "W",
@@ -20916,6 +20925,7 @@
           "CreatureState.PartySpeedRaw",
           "CreatureState.PortalEntranceTile",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
@@ -21335,7 +21345,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 766,
+        "methods": 768,
         "delegateCalls": 21,
         "cells": [
           "W",
@@ -21378,6 +21388,7 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerId",
           "CreatureState.TriggerRepeat",
@@ -21596,7 +21607,7 @@
         "TortureSystem.Execute"
       ],
       "core": {
-        "methods": 202,
+        "methods": 204,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -21744,17 +21755,17 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 202,
-        "delegateCalls": 2,
+        "methods": 517,
+        "delegateCalls": 19,
         "cells": [
           "W",
           "W",
           "W",
+          "W",
+          "W",
           "R",
-          "R",
-          "",
-          "",
-          "R",
+          "W",
+          "W",
           "W",
           "W",
           "R",
@@ -21762,9 +21773,210 @@
           "",
           "W"
         ],
-        "hubs": [],
-        "writes": [],
-        "reads": [],
+        "hubs": [
+          "TriggerExecutor"
+        ],
+        "writes": [
+          "CreatureSlotPool._free",
+          "CreatureState.BloodGroupIndex",
+          "CreatureState.CameThroughPortal",
+          "CreatureState.CarriedObjectId",
+          "CreatureState.DestroysRooms",
+          "CreatureState.DieInstantly",
+          "CreatureState.Flags",
+          "CreatureState.GemCarrier",
+          "CreatureState.GoldHeld",
+          "CreatureState.GoodJob",
+          "CreatureState.GoodJobActionPointId",
+          "CreatureState.GoodJobPlayerId",
+          "CreatureState.GraveyardSlot",
+          "CreatureState.HeldPlaceStamp",
+          "CreatureState.IsMercenary",
+          "CreatureState.IsTool",
+          "CreatureState.LastPosX",
+          "CreatureState.LastPosY",
+          "CreatureState.LeaderId",
+          "CreatureState.Level",
+          "CreatureState.NameIndex",
+          "CreatureState.PartyId",
+          "CreatureState.PartySpeedRaw",
+          "CreatureState.PortalEntranceTile",
+          "CreatureState.PositionInParty",
+          "CreatureState.ReaperHidden",
+          "CreatureState.SpeedMode",
+          "CreatureState.StatusFlowerUntilTurn",
+          "CreatureState.TriggerId",
+          "CreatureState.TriggerRepeat",
+          "CreatureState.WanderRadius",
+          "HeroPartyState.SpawnCount",
+          "ObjectState.AutoPlaced",
+          "ObjectState.Cell",
+          "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
+          "ObjectState.GoldHeld",
+          "ObjectState.HatcheryRoomAnchorTileIndex",
+          "ObjectState.LinkWorld",
+          "ObjectState.OwnerPlayerId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
+          "ObjectState.PosZ",
+          "ObjectState.TileLink",
+          "ObjectState._carriedByCreatureId",
+          "ObjectState._tileIndex",
+          "PlayerLevelStatistics.AtVerdict",
+          "PlayerLevelStatistics.CreatureTraining",
+          "PlayerLevelStatistics.CreaturesCommanded",
+          "PlayerLevelStatistics.EndTurn",
+          "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.LandOwned",
+          "PlayerLevelStatistics.LevelWon",
+          "PlayerLevelStatistics.ManaStored",
+          "PlayerLevelStatistics.Sampled",
+          "PlayerLevelStatistics.SpecialsFound",
+          "PlayerState.AlliedWith",
+          "PlayerState.Availabilities",
+          "PlayerState.CameraPathEndTick",
+          "PlayerState.HeroesDestroyed",
+          "PlayerState.PortalsClosed",
+          "PlayerState.Status",
+          "PlayerState.StatusTick",
+          "TileHighlightState._slots",
+          "TileState.BurnTicksRemaining",
+          "TileState.CasinoParty",
+          "TileState.CasinoPartyStartTick",
+          "TileState.ChickensGenerated",
+          "TileState.EntranceCreaturesGenerated",
+          "TileState.ExploredBy",
+          "TileState.Flags",
+          "TileState.GoldHeld",
+          "TileState.HatcheryLastGeneratedTick",
+          "TileState.HatcheryStartupIntervalTicks",
+          "TileState.Health",
+          "TileState.KeptManaGain",
+          "TileState.OwnerPlayerId",
+          "TileState.PrisonDoor",
+          "TileState.PrisonDoorAnimationTick",
+          "TileState.RoomHealthLost",
+          "TileState.RoomKickedTick",
+          "TileState.RoomListPosition",
+          "TileState.RoomRuined",
+          "TileState.RoomSizeChangedTick",
+          "TileState.SlabOrder",
+          "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
+          "TileState.TaggedBy",
+          "TileState.TerrainId",
+          "TileState.WorkshopLavaBubblingTimer",
+          "TileState.WorkshopLavaSpillTimer",
+          "TileState.WorkshopSmokeTimer",
+          "TileState.WorkshopSteamTimer",
+          "TriggerRun.Assumed",
+          "TriggerRun.Blocked",
+          "TriggerRun.CreatureActions",
+          "TriggerRun.Reached",
+          "TriggerRun.Rooms",
+          "TriggerRun.Unhandled",
+          "TriggerRun.Unsatisfied",
+          "TriggerState.LevelTimeLimit",
+          "TriggerState.MaximumSlaps",
+          "TriggerState.SpecialInfoNextRoomTypeId",
+          "TriggerState.SpecialInfoPlayerId",
+          "TriggerState.SpecialValue",
+          "TriggerState.SpecialValueWritten",
+          "TriggerState._flags",
+          "TriggerState._records",
+          "TriggerState._timers",
+          "TriggerState._worldOptions",
+          "WorldState.GameEnded",
+          "WorldState.NextRoomListPosition",
+          "WorldState.NextSlabOrder",
+          "WorldState.ObjectMade",
+          "WorldState.ObjectRemoving",
+          "WorldState._creatures",
+          "WorldState._graveyards",
+          "WorldState._nextCreatureId",
+          "WorldState._nextObjectId",
+          "WorldState._objects"
+        ],
+        "reads": [
+          "ActionPointState.EndX",
+          "ActionPointState.EndY",
+          "ActionPointState.Id",
+          "ActionPointState.StartX",
+          "ActionPointState.StartY",
+          "CreatureState.HeldPlaceSerial",
+          "DoorRegistry._doors",
+          "DoorState.DoorId",
+          "DoorState.PlayerId",
+          "DoorState.UnderConstruction",
+          "GraveyardState.AnchorTileIndex",
+          "GraveyardState.OwnerPlayerId",
+          "HeroPartyMemberState.CreatureId",
+          "HeroPartyMemberState.Flags",
+          "HeroPartyMemberState.Flags2",
+          "HeroPartyMemberState.GoldHeld",
+          "HeroPartyMemberState.InitialHealth",
+          "HeroPartyMemberState.Level",
+          "HeroPartyMemberState.Objective",
+          "HeroPartyMemberState.ObjectiveTargetActionPointId",
+          "HeroPartyMemberState.ObjectiveTargetPlayerId",
+          "HeroPartyMemberState.PartyId",
+          "HeroPartyMemberState.TriggerId",
+          "HeroPartyMemberState.WanderRadius",
+          "HeroPartyState.Members",
+          "HeroPartyState.PartyId",
+          "HeroPartyState.TriggerId",
+          "HeroSlot.CreatureId",
+          "ObjectState.Id",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.MoneySpent",
+          "PlayerLevelStatistics.OwnCreaturesKilled",
+          "PlayerLevelStatistics.RoomExtraPoints",
+          "PlayerLevelStatistics.RoomsTakenOver",
+          "PlayerLevelStatistics.ThingsResearched",
+          "PlayerState.GoldMined",
+          "PlayerState.IntroducedCreatureTypes",
+          "PlayerState.ItemsManufactured",
+          "PlayerState.KilledByPlayerId",
+          "PlayerState.Mana",
+          "PlayerState.SlapCount",
+          "TrapRegistry._traps",
+          "TrapState.PlayerId",
+          "TrapState.TrapId",
+          "TrapState.UnderConstruction",
+          "TriggerExecutor.EffectRequested",
+          "TriggerExecutor.SoundRequested",
+          "TriggerExecutor.ViewRequested",
+          "TriggerExecutor._database",
+          "TriggerExecutor._rng",
+          "TriggerExecutor._state",
+          "TriggerExecutor._tree",
+          "TriggerExecutor._world",
+          "TriggerRun.Area",
+          "TriggerRun.Creature",
+          "TriggerRun.CurrentTick",
+          "TriggerRun.Partial",
+          "TriggerRun.Player",
+          "TriggerTree.FirstAction",
+          "TriggerTree.FirstCondition",
+          "TriggerTree.Parties",
+          "TriggerTree._actions",
+          "TriggerTree._conditions",
+          "ViewEffectRequest.Amount",
+          "WorldState.ActivePlayerOrderSlots",
+          "WorldState.CreatureSlots",
+          "WorldState.GameMode",
+          "WorldState.HeroSlotArray",
+          "WorldState.ObjectCreationRandom",
+          "WorldState.RoomConstructionRandom",
+          "WorldState.RoomTilesChanged",
+          "WorldState.TileHighlights",
+          "WorldState._actionPoints",
+          "WorldState._creatureIdentityRandom",
+          "WorldState._doors",
+          "WorldState._heroParties",
+          "WorldState._traps"
+        ],
         "systemOwnedWrites": []
       }
     },
@@ -23574,7 +23786,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 464,
+      "methods": 466,
       "rows": [
         1,
         8,
@@ -23598,6 +23810,7 @@
         80,
         85,
         86,
+        87,
         91
       ]
     },
