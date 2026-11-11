@@ -1,6 +1,6 @@
 {
   "files": 465,
-  "methods": 3072,
+  "methods": 3073,
   "columns": [
     "Tiles",
     "Creatures",
@@ -17323,7 +17323,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 240,
+        "methods": 241,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -17501,11 +17501,12 @@
         "systemOwnedWrites": [
           "HeartDefenceSystem._dispatches",
           "HeartDefenceSystem._gathering",
-          "HeartDefenceSystem._reporting"
+          "HeartDefenceSystem._reporting",
+          "HeartDefenceSystem._routeScratch"
         ]
       },
       "throughHubs": {
-        "methods": 359,
+        "methods": 360,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -24195,6 +24196,12 @@
     },
     {
       "field": "HeartDefenceSystem._reporting",
+      "writers": [
+        66
+      ]
+    },
+    {
+      "field": "HeartDefenceSystem._routeScratch",
       "writers": [
         66
       ]
