@@ -5892,7 +5892,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 355,
+        "methods": 400,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5906,7 +5906,7 @@
           "W",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
@@ -5942,8 +5942,8 @@
           "CreatureState.FightTargetKind",
           "CreatureState.FightTargetPlayerId",
           "CreatureState.FightTargetTileIndex",
-          "CreatureState.FoodAttemptTicks",
           "CreatureState.FoodOwedAfterMeal",
+          "CreatureState.Heading",
           "CreatureState.Health",
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.HookCountdown",
@@ -5951,7 +5951,9 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastAteTick",
+          "CreatureState.LastFoodAttemptTick",
           "CreatureState.LastPosZ",
+          "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -5973,6 +5975,7 @@
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
           "CreatureState.WhipTurnsLeft",
+          "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -5989,7 +5992,11 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.ChickenScale",
+          "ObjectState.ChickenScared",
           "ObjectState.LinkWorld",
+          "ObjectState.ProcessAgeTicks",
+          "ObjectState.ProcessState",
           "ObjectState.TileLink",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -6024,6 +6031,10 @@
           "TunnelRecord.Digging",
           "WorldState.ObjectRemoving",
           "WorldState._objects",
+          "Xoshiro256StarStar._s0",
+          "Xoshiro256StarStar._s1",
+          "Xoshiro256StarStar._s2",
+          "Xoshiro256StarStar._s3",
           "events"
         ],
         "reads": [
@@ -6033,13 +6044,16 @@
           "CreatureState.CreatureTypeId",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedOnARoom",
+          "CreatureState.Flags",
           "CreatureState.FollowLeaderId",
           "CreatureState.HeedingCallToArms",
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PickupTick",
+          "CreatureState.PositionInParty",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState._inHand",
@@ -6081,6 +6095,7 @@
           "RoomInstance.OwnerPlayerId",
           "RoomInstance.TileIndices",
           "RoomInstance._tileIndices",
+          "SimRandom._algorithm",
           "SimulationContext.Tick",
           "StructureBlocks._blocked",
           "TileState.ChickensGenerated",
@@ -6109,7 +6124,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 459,
+        "methods": 500,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -6123,7 +6138,7 @@
           "W",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
@@ -15037,7 +15052,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 203,
+        "methods": 204,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15160,7 +15175,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 329,
+        "methods": 330,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -23898,13 +23913,13 @@
           "CreatureState.FightTargetKind",
           "CreatureState.FightTargetPlayerId",
           "CreatureState.FightTargetTileIndex",
-          "CreatureState.FoodAttemptTicks",
           "CreatureState.Health",
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.HookCountdown",
           "CreatureState.HungerNeed",
           "CreatureState.IdleAction",
           "CreatureState.LastAteTick",
+          "CreatureState.LastFoodAttemptTick",
           "CreatureState.LastPosZ",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
