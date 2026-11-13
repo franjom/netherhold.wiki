@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 813,
+        "methods": 815,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -148,6 +148,8 @@
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState.ReaperCanAcquireFight",
+          "CreatureState.ReaperIsAttackable",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -320,7 +322,6 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
-          "CreatureState.ReaperCanAcquireFight",
           "CreatureState.RetreatingCreature",
           "CreatureState.SpellStamps",
           "CreatureState.TortureVoluntary",
@@ -430,7 +431,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1158,
+        "methods": 1160,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -3418,7 +3419,9 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.DeathEffectCleared",
           "ObjectState.GoldHeld",
+          "ObjectState.Health",
           "ObjectState.LinkWorld",
           "ObjectState.PosX",
           "ObjectState.PosY",
@@ -5959,8 +5962,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 409,
-        "delegateCalls": 3,
+        "methods": 408,
+        "delegateCalls": 2,
         "cells": [
           "R",
           "R",
@@ -6061,10 +6064,10 @@
           "NavMesh._locateCache",
           "ObjectState.ChickenScale",
           "ObjectState.ChickenScared",
-          "ObjectState.LinkWorld",
+          "ObjectState.DeathEffectCleared",
+          "ObjectState.Health",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
-          "ObjectState.TileLink",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.GraveyardWantedPosted",
@@ -6096,8 +6099,6 @@
           "StructureBlocks.Cache.Scratch",
           "StructureBlocks.Cache.Seeds",
           "TunnelRecord.Digging",
-          "WorldState.ObjectRemoving",
-          "WorldState._objects",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
           "Xoshiro256StarStar._s2",
@@ -6141,6 +6142,7 @@
           "ObjectState.ObjectTypeId",
           "ObjectState.PosX",
           "ObjectState.PosY",
+          "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "ObjectState._tileIndex",
@@ -6181,6 +6183,7 @@
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
+          "WorldState._objects",
           "WorldState._players",
           "WorldState._tiles",
           "WorldSteering.Profiler",
@@ -6192,8 +6195,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 509,
-        "delegateCalls": 5,
+        "methods": 508,
+        "delegateCalls": 4,
         "cells": [
           "R",
           "R",
@@ -15219,6 +15222,7 @@
           "DoorRegistry._doors",
           "DoorState.X",
           "DoorState.Y",
+          "ObjectState.DeathEffectCleared",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
