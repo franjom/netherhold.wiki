@@ -1,6 +1,6 @@
 {
   "files": 470,
-  "methods": 3144,
+  "methods": 3151,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 815,
+        "methods": 816,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -86,6 +86,7 @@
           "CreatureState.CombatPitFighter",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
           "CreatureState.DroppedOnARoom",
@@ -431,7 +432,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1160,
+        "methods": 1161,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -782,6 +783,7 @@
           "CreatureState.CombatPitFighter",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
@@ -1876,7 +1878,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 496,
+        "methods": 497,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2042,6 +2044,7 @@
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.FearlessUntilTick",
@@ -2165,7 +2168,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 925,
+        "methods": 926,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -3268,7 +3271,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 639,
+        "methods": 642,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -3323,6 +3326,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatStateEnteredTick",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
@@ -3604,7 +3608,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1009,
+        "methods": 1012,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -3955,7 +3959,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 826,
+        "methods": 827,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -4127,6 +4131,7 @@
           "ShotState.Health",
           "SimulationContext.ClaimActionsAdvancedThisTick",
           "SimulationContext.ClaimActionsPolledThisTick",
+          "SimulationContext.CreaturesUpdatedThisTick",
           "SimulationContext.IdleActionsAdvancedThisTick",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.LandingDueThisTick",
@@ -4219,6 +4224,7 @@
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.FearlessUntilTick",
@@ -4352,7 +4358,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1104,
+        "methods": 1105,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -5072,7 +5078,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 768,
+        "methods": 769,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -5323,6 +5329,7 @@
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.DroppedToDoJob",
@@ -5468,7 +5475,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1056,
+        "methods": 1057,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -7723,7 +7730,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 607,
+        "methods": 608,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -7907,6 +7914,7 @@
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.CurrentFear",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
@@ -8033,7 +8041,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1017,
+        "methods": 1018,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -8325,7 +8333,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 471,
+        "methods": 472,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -8484,6 +8492,7 @@
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.FearlessUntilTick",
@@ -8604,7 +8613,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 897,
+        "methods": 898,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -10853,7 +10862,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 991,
+        "methods": 993,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -11199,6 +11208,7 @@
           "ShotState.ShotTypeId",
           "SimRandom._algorithm",
           "SimulationContext.AngryChooserRanThisTick",
+          "SimulationContext.CreaturesUpdatedThisTick",
           "SimulationContext.IdledByCombatHandlerThisTick",
           "SimulationContext.IdledByEatHandlerThisTick",
           "SimulationContext.IdledByLairHandlerThisTick",
@@ -11263,7 +11273,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1331,
+        "methods": 1333,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -11590,7 +11600,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 576,
+        "methods": 577,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -11749,6 +11759,7 @@
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.DroppedToDoJob",
@@ -11892,7 +11903,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 996,
+        "methods": 997,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -12821,6 +12832,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -13582,6 +13594,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
@@ -14161,6 +14174,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -15904,6 +15918,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -16866,6 +16881,7 @@
           "CreatureState.CarriedObjectId",
           "CreatureState.ClaimActionTile",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -19390,7 +19406,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 237,
+        "methods": 240,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19505,7 +19521,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 237,
+        "methods": 240,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -20490,6 +20506,7 @@
           "CreatureState.CarriedObjectId",
           "CreatureState.ClaimActionTile",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -20993,6 +21010,7 @@
           "CreatureState.ClaimActionTile",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
           "CreatureState.EngagedRanged",
@@ -21243,7 +21261,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 631,
+        "methods": 632,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21447,6 +21465,7 @@
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
+          "CreatureState.Creeping",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.FearlessUntilTick",
@@ -21572,7 +21591,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 965,
+        "methods": 966,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -22241,6 +22260,7 @@
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -22750,6 +22770,7 @@
           "CreatureState.ClaimActionTile",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.Creeping",
           "CreatureState.Dk2StateId",
           "CreatureState.DyingTicks",
           "CreatureState.EngagedMelee",
@@ -25566,6 +25587,7 @@
     "DK2.Simulation.Commands.RevealMapCommand": "Commands in",
     "DK2.Simulation.Commands.SellRoomCommand": "Commands in",
     "DK2.Simulation.Commands.SetAllianceCommand": "Commands in",
+    "DK2.Simulation.Commands.SetCreepingCommand": "Commands in",
     "DK2.Simulation.Commands.SetRescuePriorityCommand": "Commands in",
     "DK2.Simulation.Commands.SetSniperModeCommand": "Commands in",
     "DK2.Simulation.Commands.SkipCameraPathCommand": "Commands in",
