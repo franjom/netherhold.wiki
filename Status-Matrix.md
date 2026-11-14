@@ -8,14 +8,14 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 52 | 86 | 46 | 0 | 0 | 6 | 180 | 84 | 53 |
-| [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 11 | 169 | 99 | 23 |
+| [Simulation core](Decisions-by-System#simulation-core) | 52 | 88 | 46 | 0 | 0 | 6 | 180 | 84 | 53 |
+| [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 11 | 169 | 98 | 24 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 50 | 120 | 70 | 3 | 1 | 10 | 243 | 127 | 46 |
-| [Creatures](Decisions-by-System#creatures) | 90 | 247 | 148 | 0 | 0 | 34 | 503 | 294 | 72 |
-| [Rooms](Decisions-by-System#rooms) | 67 | 148 | 81 | 1 | 0 | 21 | 592 | 284 | 93 |
-| [Combat](Decisions-by-System#combat) | 39 | 117 | 49 | 0 | 0 | 29 | 261 | 137 | 54 |
+| [Creatures](Decisions-by-System#creatures) | 90 | 253 | 148 | 0 | 0 | 34 | 503 | 294 | 72 |
+| [Rooms](Decisions-by-System#rooms) | 67 | 152 | 81 | 1 | 0 | 21 | 592 | 284 | 93 |
+| [Combat](Decisions-by-System#combat) | 39 | 117 | 49 | 0 | 0 | 30 | 261 | 136 | 55 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 26 | 47 | 25 | 0 | 0 | 21 | 382 | 171 | 66 |
-| [Doors and traps](Decisions-by-System#doors-and-traps) | 9 | 35 | 12 | 0 | 0 | 8 | 174 | 99 | 31 |
+| [Doors and traps](Decisions-by-System#doors-and-traps) | 9 | 35 | 12 | 0 | 0 | 6 | 174 | 97 | 33 |
 | [Heroes](Decisions-by-System#heroes) | 8 | 24 | 11 | 0 | 0 | 6 | 51 | 30 | 5 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 38 | 17 | 0 | 0 | 4 | 155 | 112 | 9 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 24 | 76 | 40 | 0 | 0 | 11 | 305 | 113 | 57 |

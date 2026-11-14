@@ -1,6 +1,6 @@
 {
   "files": 470,
-  "methods": 3141,
+  "methods": 3142,
   "columns": [
     "Tiles",
     "Creatures",
@@ -2175,7 +2175,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 935,
+        "methods": 936,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -3606,7 +3606,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1008,
+        "methods": 1009,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -4354,7 +4354,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1104,
+        "methods": 1105,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -5470,7 +5470,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1055,
+        "methods": 1056,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -5962,7 +5962,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 408,
+        "methods": 409,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -6032,6 +6032,8 @@
           "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
+          "CreatureState.StateTargetX",
+          "CreatureState.StateTargetY",
           "CreatureState.SwingInProgress",
           "CreatureState.SwingTargetId",
           "CreatureState.SwingTargetKind",
@@ -6077,6 +6079,7 @@
           "RoomIndex.Cache._database",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SimulationContext.IdledByEatHandlerThisTick",
           "SteeringBody.IgnoreBlocker",
           "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
@@ -6195,7 +6198,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 508,
+        "methods": 509,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6874,7 +6877,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 881,
+        "methods": 882,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -7427,7 +7430,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 843,
+        "methods": 844,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -8031,7 +8034,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1016,
+        "methods": 1017,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -8602,7 +8605,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 896,
+        "methods": 897,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -9528,6 +9531,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByEatHandlerThisTick",
           "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "TileState.OwnerPlayerId",
@@ -10528,6 +10532,7 @@
           "ShotState.VelY",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByEatHandlerThisTick",
           "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
@@ -10559,7 +10564,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 916,
+        "methods": 917,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -11196,6 +11201,7 @@
           "SimRandom._algorithm",
           "SimulationContext.AngryChooserRanThisTick",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByEatHandlerThisTick",
           "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
@@ -11258,7 +11264,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1327,
+        "methods": 1328,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12486,6 +12492,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.IdledByCombatHandlerThisTick",
+          "SimulationContext.IdledByEatHandlerThisTick",
           "SimulationContext.IdledByLairHandlerThisTick",
           "SimulationContext.Tick",
           "SimulationContext.TremorRecoveryCompletedThisTick",
@@ -14852,7 +14859,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 817,
+        "methods": 818,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -15141,7 +15148,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 214,
+        "methods": 215,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15189,8 +15196,10 @@
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessCount",
           "ObjectState.ProcessDeadline",
+          "ObjectState.ProcessEnding",
           "ObjectState.ProcessState",
           "ObjectState.TileLink",
+          "ObjectState.TimerTicks",
           "ObjectState._tileIndex",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -15266,7 +15275,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 339,
+        "methods": 340,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -16318,7 +16327,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 493,
+        "methods": 494,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -16981,7 +16990,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 541,
+        "methods": 542,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -19382,7 +19391,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 216,
+        "methods": 237,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19475,6 +19484,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
+          "TileState.Flags",
           "TileState.GoldHeld",
           "TileState.OwnerPlayerId",
           "TileState.TerrainId",
@@ -19496,7 +19506,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 216,
+        "methods": 237,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -20115,7 +20125,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 493,
+        "methods": 494,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -20605,7 +20615,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 549,
+        "methods": 550,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -21573,7 +21583,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 975,
+        "methods": 976,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -22125,10 +22135,10 @@
         "ObjectReactionSystem.Execute"
       ],
       "core": {
-        "methods": 66,
+        "methods": 13,
         "delegateCalls": 0,
         "cells": [
-          "R",
+          "",
           "",
           "",
           "",
@@ -22139,51 +22149,29 @@
           "",
           "",
           "R",
-          "W",
           "",
-          "W"
+          "",
+          ""
         ],
         "hubs": [],
         "writes": [
-          "Dk2Lcg.Seed",
-          "ObjectState.Heading",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessCount",
           "ObjectState.ProcessDeadline",
-          "ObjectState.ProcessEnding",
-          "ObjectState.ProcessState",
-          "ObjectState.TimerTicks",
-          "Xoshiro256StarStar._s0",
-          "Xoshiro256StarStar._s1",
-          "Xoshiro256StarStar._s2",
-          "Xoshiro256StarStar._s3",
-          "events"
+          "ObjectState.ProcessState"
         ],
         "reads": [
-          "ObjectState.Id",
           "ObjectState.ObjectTypeId",
-          "ObjectState.PosX",
-          "ObjectState.PosY",
-          "ObjectState._carriedByCreatureId",
-          "ObjectState._inHand",
-          "ObjectState._tileIndex",
-          "SimRandom._algorithm",
           "SimulationContext.Tick",
-          "TileState.Flags",
-          "TileState.OwnerPlayerId",
-          "TileState.TerrainId",
-          "WorldState.Height",
-          "WorldState.Width",
-          "WorldState._objects",
-          "WorldState._tiles"
+          "WorldState._objects"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 66,
+        "methods": 13,
         "delegateCalls": 0,
         "cells": [
-          "R",
+          "",
           "",
           "",
           "",
@@ -22194,9 +22182,9 @@
           "",
           "",
           "R",
-          "W",
           "",
-          "W"
+          "",
+          ""
         ],
         "hubs": [],
         "writes": [],
@@ -22973,7 +22961,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 802,
+        "methods": 803,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -23396,7 +23384,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 565,
+        "methods": 566,
         "delegateCalls": 20,
         "cells": [
           "W",
@@ -24777,7 +24765,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 770,
+        "methods": 771,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -25443,7 +25431,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 498,
+      "methods": 499,
       "rows": [
         1,
         3,
