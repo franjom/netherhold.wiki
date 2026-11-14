@@ -11,9 +11,9 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Simulation core](Decisions-by-System#simulation-core) | 52 | 88 | 46 | 0 | 0 | 6 | 180 | 81 | 56 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 11 | 169 | 97 | 25 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 51 | 120 | 70 | 3 | 1 | 10 | 243 | 127 | 46 |
-| [Creatures](Decisions-by-System#creatures) | 91 | 257 | 149 | 0 | 0 | 34 | 511 | 294 | 78 |
+| [Creatures](Decisions-by-System#creatures) | 91 | 257 | 149 | 0 | 0 | 33 | 511 | 294 | 78 |
 | [Rooms](Decisions-by-System#rooms) | 68 | 155 | 82 | 1 | 0 | 21 | 596 | 280 | 98 |
-| [Combat](Decisions-by-System#combat) | 39 | 117 | 49 | 0 | 0 | 30 | 261 | 135 | 56 |
+| [Combat](Decisions-by-System#combat) | 39 | 117 | 49 | 0 | 0 | 29 | 261 | 135 | 56 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 26 | 47 | 25 | 0 | 0 | 21 | 382 | 171 | 66 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 10 | 36 | 13 | 0 | 0 | 6 | 182 | 97 | 33 |
 | [Heroes](Decisions-by-System#heroes) | 9 | 25 | 11 | 0 | 0 | 6 | 52 | 31 | 5 |
@@ -25,5 +25,5 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Data formats](Decisions-by-System#data-formats) | 16 | 25 | 12 | 0 | 0 | 9 | 119 | 25 | 15 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 28 | 55 | 20 | 0 | 0 | 21 | 448 | 121 | 73 |
 | [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 23 | 0 | 0 | 6 | 333 | 61 | 54 |
-| [Tooling and process](Decisions-by-System#tooling-and-process) | 24 | 60 | 30 | 0 | 0 | 7 | 96 | 33 | 20 |
+| [Tooling and process](Decisions-by-System#tooling-and-process) | 25 | 60 | 30 | 0 | 0 | 7 | 96 | 33 | 20 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
