@@ -15,7 +15,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Rooms](Decisions-by-System#rooms) | 71 | 163 | 86 | 1 | 0 | 24 | 631 | 286 | 117 |
 | [Combat](Decisions-by-System#combat) | 39 | 121 | 52 | 0 | 0 | 29 | 286 | 138 | 72 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 27 | 49 | 25 | 0 | 0 | 21 | 421 | 179 | 80 |
-| [Doors and traps](Decisions-by-System#doors-and-traps) | 10 | 36 | 13 | 0 | 0 | 6 | 182 | 97 | 35 |
+| [Doors and traps](Decisions-by-System#doors-and-traps) | 10 | 36 | 13 | 0 | 0 | 7 | 182 | 97 | 35 |
 | [Heroes](Decisions-by-System#heroes) | 9 | 25 | 11 | 0 | 0 | 6 | 52 | 31 | 5 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 38 | 17 | 0 | 0 | 3 | 155 | 110 | 12 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 26 | 77 | 41 | 0 | 0 | 11 | 309 | 115 | 59 |
