@@ -13,18 +13,18 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 51 | 121 | 70 | 3 | 1 | 10 | 243 | 127 | 46 |
 | [Creatures](Decisions-by-System#creatures) | 95 | 263 | 151 | 0 | 0 | 36 | 538 | 296 | 90 |
 | [Rooms](Decisions-by-System#rooms) | 71 | 163 | 86 | 1 | 0 | 24 | 631 | 286 | 117 |
-| [Combat](Decisions-by-System#combat) | 39 | 121 | 52 | 0 | 0 | 29 | 286 | 138 | 72 |
+| [Combat](Decisions-by-System#combat) | 39 | 121 | 52 | 0 | 0 | 29 | 287 | 138 | 73 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 27 | 49 | 25 | 0 | 0 | 20 | 421 | 179 | 80 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 10 | 36 | 13 | 0 | 0 | 7 | 182 | 97 | 35 |
 | [Heroes](Decisions-by-System#heroes) | 9 | 25 | 11 | 0 | 0 | 6 | 52 | 31 | 5 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 38 | 17 | 0 | 0 | 3 | 155 | 110 | 12 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 26 | 77 | 41 | 0 | 0 | 11 | 309 | 115 | 59 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 19 | 21 | 11 | 0 | 0 | 6 | 371 | 74 | 67 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 30 | 28 | 15 | 0 | 1 | 39 | 777 | 170 | 116 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 19 | 21 | 11 | 0 | 0 | 6 | 372 | 74 | 68 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 30 | 28 | 15 | 0 | 1 | 40 | 778 | 171 | 118 |
 | [Audio](Decisions-by-System#audio) | 13 | 8 | 8 | 0 | 0 | 5 | 303 | 91 | 62 |
 | [Data formats](Decisions-by-System#data-formats) | 17 | 25 | 12 | 0 | 0 | 10 | 154 | 38 | 22 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 29 | 55 | 20 | 0 | 0 | 22 | 461 | 130 | 79 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 21 | 47 | 24 | 0 | 0 | 7 | 401 | 74 | 67 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 21 | 47 | 24 | 0 | 0 | 7 | 402 | 74 | 68 |
 | [Godot presentation](Decisions-by-System#godot-presentation) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 27 | 61 | 31 | 0 | 0 | 8 | 106 | 38 | 26 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
