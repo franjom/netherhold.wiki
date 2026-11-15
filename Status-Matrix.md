@@ -19,12 +19,12 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Heroes](Decisions-by-System#heroes) | 9 | 25 | 11 | 0 | 0 | 6 | 52 | 31 | 5 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 9 | 38 | 17 | 0 | 0 | 3 | 155 | 110 | 12 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 26 | 77 | 41 | 0 | 0 | 11 | 309 | 115 | 59 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 17 | 21 | 11 | 0 | 0 | 5 | 340 | 70 | 64 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 18 | 21 | 11 | 0 | 0 | 5 | 353 | 70 | 64 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 30 | 28 | 15 | 0 | 1 | 39 | 777 | 170 | 116 |
 | [Audio](Decisions-by-System#audio) | 13 | 8 | 8 | 0 | 0 | 5 | 303 | 91 | 62 |
-| [Data formats](Decisions-by-System#data-formats) | 17 | 25 | 12 | 0 | 0 | 10 | 133 | 34 | 19 |
-| [Art and assets](Decisions-by-System#art-and-assets) | 29 | 55 | 20 | 0 | 0 | 22 | 461 | 130 | 78 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 19 | 47 | 24 | 0 | 0 | 6 | 370 | 70 | 63 |
+| [Data formats](Decisions-by-System#data-formats) | 17 | 25 | 12 | 0 | 0 | 10 | 154 | 36 | 22 |
+| [Art and assets](Decisions-by-System#art-and-assets) | 29 | 55 | 20 | 0 | 0 | 22 | 461 | 130 | 79 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 20 | 47 | 24 | 0 | 0 | 6 | 383 | 70 | 64 |
 | [Godot presentation](Decisions-by-System#godot-presentation) | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 27 | 61 | 31 | 0 | 0 | 8 | 106 | 38 | 26 |
 | [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
