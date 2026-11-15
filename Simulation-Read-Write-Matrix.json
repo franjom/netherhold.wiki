@@ -1,6 +1,6 @@
 {
-  "files": 473,
-  "methods": 3186,
+  "files": 475,
+  "methods": 3189,
   "columns": [
     "Tiles",
     "Creatures",
@@ -1289,6 +1289,7 @@
           "TileState.TagOrder",
           "TileState.TaggedBy",
           "WorldState.NextTagOrder",
+          "WorldState.RepairTaskEntries",
           "WorldState.SecretDoorEntries",
           "events"
         ],
@@ -5127,7 +5128,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 781,
+        "methods": 785,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -5220,6 +5221,7 @@
           "CreatureState.TempFear",
           "CreatureState.ThreatThingId",
           "CreatureState.ThreatThingKind",
+          "CreatureState.TimerTicks",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -5302,6 +5304,7 @@
           "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.PossessedMeleePolledThisTick",
           "SimulationContext.ReinforcementActionsPolledThisTick",
+          "SimulationContext.RepairStrikesPolledThisTick",
           "SteeringBody.IgnoreBlocker",
           "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
@@ -5418,6 +5421,8 @@
           "CreatureState.SwingSpellSlot",
           "CreatureState.SwingStartTick",
           "CreatureState.SwingTargetPlayerId",
+          "CreatureState.TargetTileIndex",
+          "CreatureState.TargetWork",
           "CreatureState.TortureVoluntary",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
@@ -5530,7 +5535,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1069,
+        "methods": 1073,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12355,7 +12360,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 741,
+        "methods": 744,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -12492,6 +12497,7 @@
           "RoomIndex.s_visited",
           "SimulationContext.ClaimActionsPolledThisTick",
           "SimulationContext.ReinforcementActionsPolledThisTick",
+          "SimulationContext.RepairStrikesPolledThisTick",
           "SimulationContext.WorkerPreludeClaimedThisTick",
           "SimulationContext.WorkerPreludeProcessedThisTick",
           "SteeringBody.IgnoreBlocker",
@@ -12697,7 +12703,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 837,
+        "methods": 840,
         "delegateCalls": 13,
         "cells": [
           "W",
@@ -26142,6 +26148,7 @@
     "DK2.Simulation.PossessionAim": "Commands in",
     "DK2.Simulation.PossessionPose": "Commands in",
     "DK2.Simulation.ReinforcementActionState": "Caches & scratch",
+    "DK2.Simulation.RepairTaskEntry": "Tiles",
     "DK2.Simulation.RoomBorderCursor": "Rooms",
     "DK2.Simulation.RoomBuildWaveState": "Rooms",
     "DK2.Simulation.RoomConstructionEffect": "Events out",
@@ -26189,7 +26196,7 @@
   },
   "multiColumnTypes": [
     "DK2.Core.Fp32: Caches & scratch, Objects & shots",
-    "DK2.Core.TilePos: Caches & scratch, Events out, Doors & traps",
+    "DK2.Core.TilePos: Caches & scratch, Events out, Doors & traps, Tiles",
     "DK2.Simulation.CreatureState: Caches & scratch, Creatures, Events out",
     "DK2.Simulation.ObjectState: Objects & shots, Events out",
     "DK2.Simulation.ThingTileLink: Caches & scratch, Objects & shots"
