@@ -1,6 +1,6 @@
 {
   "files": 475,
-  "methods": 3189,
+  "methods": 3190,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 821,
+        "methods": 820,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -439,7 +439,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1174,
+        "methods": 1173,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -3306,7 +3306,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 645,
+        "methods": 644,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -3645,7 +3645,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1024,
+        "methods": 1023,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -4001,7 +4001,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 842,
+        "methods": 841,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -4408,7 +4408,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1120,
+        "methods": 1119,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -7255,7 +7255,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 437,
+        "methods": 441,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7509,7 +7509,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 860,
+        "methods": 864,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10402,7 +10402,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 509,
+        "methods": 513,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -10624,6 +10624,7 @@
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
+          "CreatureState.TortureVoluntary",
           "CreatureState.WorkFasterTicks",
           "CreatureState._inHand",
           "CreatureState._posX",
@@ -10699,7 +10700,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 935,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -10994,7 +10995,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1010,
+        "methods": 1012,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -11416,7 +11417,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1359,
+        "methods": 1361,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -13718,7 +13719,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 503,
+        "methods": 502,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -14063,7 +14064,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 881,
+        "methods": 880,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -14963,8 +14964,8 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
-          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
+          "CreatureState.TortureVoluntary",
           "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
@@ -15064,7 +15065,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 831,
+        "methods": 833,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -15277,6 +15278,7 @@
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.LinkWorld",
+          "CreatureState.PrisonOwnerPlayerId",
           "DoorState.LockMode",
           "DoorState.PlayerId",
           "GraveyardState.AnchorTileIndex",
@@ -15890,8 +15892,8 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
-          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
+          "CreatureState.TortureVoluntary",
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
@@ -19225,6 +19227,7 @@
           "CreatureState.SwingInProgress",
           "CreatureState.SwingTargetId",
           "CreatureState.SwingTargetKind",
+          "CreatureState.TortureRoll",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -19291,8 +19294,8 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
-          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
+          "CreatureState.TortureVoluntary",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
