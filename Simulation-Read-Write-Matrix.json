@@ -1,6 +1,6 @@
 {
-  "files": 475,
-  "methods": 3202,
+  "files": 481,
+  "methods": 3220,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,8 +27,8 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 820,
-        "delegateCalls": 6,
+        "methods": 823,
+        "delegateCalls": 7,
         "cells": [
           "W",
           "W",
@@ -152,6 +152,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
@@ -330,6 +333,7 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.RetreatingCreature",
           "CreatureState.SpellStamps",
           "CreatureState.TortureVoluntary",
@@ -439,8 +443,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 1180,
-        "delegateCalls": 25,
+        "methods": 1183,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -739,8 +743,8 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 511,
-        "delegateCalls": 10,
+        "methods": 514,
+        "delegateCalls": 11,
         "cells": [
           "W",
           "W",
@@ -850,6 +854,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -1002,6 +1009,7 @@
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
@@ -1054,8 +1062,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 821,
-        "delegateCalls": 25,
+        "methods": 824,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -1916,7 +1924,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 501,
+        "methods": 502,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -1986,6 +1994,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -2208,8 +2217,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 945,
-        "delegateCalls": 23,
+        "methods": 948,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -2418,6 +2427,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorState.LockMode",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
@@ -2902,8 +2912,8 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 202,
-        "delegateCalls": 4,
+        "methods": 205,
+        "delegateCalls": 5,
         "cells": [
           "W",
           "R",
@@ -2975,8 +2985,11 @@
           "CreatureState.Heading",
           "CreatureState.Id",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.RebelActive",
           "CreatureState.UtilityNewState",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -3017,8 +3030,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 338,
-        "delegateCalls": 6,
+        "methods": 341,
+        "delegateCalls": 7,
         "cells": [
           "W",
           "R",
@@ -3316,13 +3329,13 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 644,
-        "delegateCalls": 3,
+        "methods": 674,
+        "delegateCalls": 4,
         "cells": [
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W",
@@ -3413,6 +3426,12 @@
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
           "CreatureState.PossessedTargetTick",
+          "CreatureState.PossessionFearAmount",
+          "CreatureState.PossessionFearSource",
+          "CreatureState.PossessionFearTicks",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -3508,6 +3527,7 @@
           "SteeringBody.Subpath",
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
+          "TileState.PrisonDoorAnimationTick",
           "TunnelRecord.Digging",
           "WorldSight._doorAt",
           "WorldSight._doorTiles",
@@ -3544,6 +3564,7 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.RebelActive",
           "CreatureState.RetreatingCreature",
@@ -3594,6 +3615,7 @@
           "PossessedSlot.Value",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -3614,6 +3636,7 @@
           "TileState.Flags",
           "TileState.Health",
           "TileState.OwnerPlayerId",
+          "TileState.PrisonDoor",
           "TileState.RoomListPosition",
           "TileState.RoomRuined",
           "TileState.SlabOrder",
@@ -3655,8 +3678,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1030,
-        "delegateCalls": 23,
+        "methods": 1060,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -3785,7 +3808,6 @@
           "TileState.PitFightSeenTick",
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
-          "TileState.PrisonDoorAnimationTick",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -3962,6 +3984,7 @@
           "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
+          "CreatureState.PossessionFlightForm",
           "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
@@ -4013,8 +4036,8 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 849,
-        "delegateCalls": 10,
+        "methods": 857,
+        "delegateCalls": 11,
         "cells": [
           "W",
           "W",
@@ -4101,6 +4124,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -4305,6 +4329,8 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
+          "CreatureState.PossessionColourChanged",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.RetreatingCreature",
           "CreatureState.SneakingAs",
@@ -4422,8 +4448,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1129,
-        "delegateCalls": 25,
+        "methods": 1137,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -4645,8 +4671,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 188,
-        "delegateCalls": 2,
+        "methods": 202,
+        "delegateCalls": 3,
         "cells": [
           "R",
           "R",
@@ -4695,6 +4721,8 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFearTicks",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
           "CreatureState.ReaperStateAgeTicks",
@@ -4709,6 +4737,9 @@
           "CreatureState.SwingInProgress",
           "CreatureState.SwingTargetId",
           "CreatureState.SwingTargetKind",
+          "CreatureState.TempFear",
+          "CreatureState.ThreatThingId",
+          "CreatureState.ThreatThingKind",
           "CreatureState.TimeLastUsedMelee",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
@@ -4761,8 +4792,14 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PoisonAmount",
           "CreatureState.PoisonOwner",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
+          "CreatureState.PossessionFearAmount",
+          "CreatureState.PossessionFearSource",
+          "CreatureState.PossessionPraying",
           "CreatureState.SpellStamps",
           "CreatureState.UtilityNewState",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -4794,8 +4831,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 188,
-        "delegateCalls": 2,
+        "methods": 202,
+        "delegateCalls": 3,
         "cells": [
           "R",
           "R",
@@ -4830,7 +4867,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 359,
+        "methods": 360,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -4881,6 +4918,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -5051,7 +5089,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 464,
+        "methods": 465,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -5142,8 +5180,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 791,
-        "delegateCalls": 9,
+        "methods": 794,
+        "delegateCalls": 10,
         "cells": [
           "W",
           "R",
@@ -5220,6 +5258,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RetreatingCreature",
@@ -5426,6 +5465,7 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.SneakingAs",
@@ -5551,8 +5591,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 1081,
-        "delegateCalls": 24,
+        "methods": 1084,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -5859,8 +5899,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 80,
-        "delegateCalls": 4,
+        "methods": 83,
+        "delegateCalls": 5,
         "cells": [
           "",
           "R",
@@ -5905,8 +5945,10 @@
           "CreatureState.LandingPending",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.UtilityNewState",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -5916,8 +5958,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 80,
-        "delegateCalls": 4,
+        "methods": 83,
+        "delegateCalls": 5,
         "cells": [
           "",
           "R",
@@ -6043,8 +6085,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 414,
-        "delegateCalls": 3,
+        "methods": 418,
+        "delegateCalls": 4,
         "cells": [
           "R",
           "R",
@@ -6109,6 +6151,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -6209,7 +6252,9 @@
           "CreatureState.PickupTick",
           "CreatureState.PositionInParty",
           "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -6281,8 +6326,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 514,
-        "delegateCalls": 5,
+        "methods": 518,
+        "delegateCalls": 6,
         "cells": [
           "R",
           "R",
@@ -6378,7 +6423,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 444,
+        "methods": 446,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -6439,6 +6484,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -6625,7 +6671,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 544,
+        "methods": 546,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -6722,7 +6768,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 488,
+        "methods": 501,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -6787,6 +6833,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReturnRoom",
@@ -6888,6 +6935,7 @@
           "CreatureState.PositionInParty",
           "CreatureState.Possessed",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState.SleepDebtTicks",
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
@@ -6904,6 +6952,7 @@
           "NavMesh._triCount",
           "NavMesh._v",
           "ObjectState.AutoPlaced",
+          "ObjectState.CreatureId",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
           "ObjectState.TileLink",
@@ -6966,8 +7015,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 914,
-        "delegateCalls": 24,
+        "methods": 929,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -7172,6 +7221,7 @@
           "ActionPointState.StartY",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.LinkWorld",
+          "CreatureState.PossessionColourChanged",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.LockMode",
@@ -7273,7 +7323,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 441,
+        "methods": 442,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7341,6 +7391,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RebelActive",
           "CreatureState.RebelAgainstPlayerId",
@@ -7527,8 +7578,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 871,
-        "delegateCalls": 26,
+        "methods": 874,
+        "delegateCalls": 27,
         "cells": [
           "W",
           "W",
@@ -7730,6 +7781,7 @@
           "ActionPointState.StartX",
           "ActionPointState.StartY",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "CreatureState._carriedByCreatureId",
           "DoorRegistry._doors",
           "DoorState.DoorId",
@@ -7828,8 +7880,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 611,
-        "delegateCalls": 3,
+        "methods": 614,
+        "delegateCalls": 4,
         "cells": [
           "W",
           "R",
@@ -7907,6 +7959,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
@@ -8033,6 +8086,7 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.SneakingAs",
@@ -8141,8 +8195,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 1037,
-        "delegateCalls": 24,
+        "methods": 1040,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -8440,7 +8494,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 544,
+        "methods": 545,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8533,6 +8587,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -8766,8 +8823,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 956,
-        "delegateCalls": 24,
+        "methods": 959,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -8959,6 +9016,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorState.LockMode",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
@@ -9039,7 +9097,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 60,
+        "methods": 61,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9077,6 +9135,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperHidden",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -9115,7 +9174,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 60,
+        "methods": 61,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9503,7 +9562,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 319,
+        "methods": 320,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -9564,6 +9623,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -9710,7 +9770,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 434,
+        "methods": 435,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -9816,8 +9876,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 298,
-        "delegateCalls": 2,
+        "methods": 302,
+        "delegateCalls": 3,
         "cells": [
           "W",
           "R",
@@ -9869,6 +9929,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -9966,6 +10027,9 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PartyId",
           "CreatureState.PositionInParty",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -10018,8 +10082,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 415,
-        "delegateCalls": 4,
+        "methods": 419,
+        "delegateCalls": 5,
         "cells": [
           "W",
           "R",
@@ -10124,7 +10188,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 326,
+        "methods": 327,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10187,6 +10251,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -10320,7 +10385,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 445,
+        "methods": 446,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -10426,7 +10491,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 519,
+        "methods": 520,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -10493,6 +10558,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -10726,8 +10792,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 943,
-        "delegateCalls": 24,
+        "methods": 946,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -10921,6 +10987,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "CreatureState._carriedByCreatureId",
           "DoorRegistry._doors",
           "DoorState.DoorId",
@@ -11021,8 +11088,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1012,
-        "delegateCalls": 10,
+        "methods": 1024,
+        "delegateCalls": 11,
         "cells": [
           "W",
           "W",
@@ -11125,6 +11192,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RebelActive",
           "CreatureState.RebelCountdownTicks",
@@ -11316,7 +11384,9 @@
           "CreatureState.PartyId",
           "CreatureState.PositionInParty",
           "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState.SleepDebtTicks",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
           "CreatureState.WorkFasterTicks",
@@ -11443,8 +11513,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 1368,
-        "delegateCalls": 27,
+        "methods": 1380,
+        "delegateCalls": 28,
         "cells": [
           "W",
           "W",
@@ -11775,7 +11845,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 581,
+        "methods": 582,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -11841,6 +11911,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -11958,6 +12029,7 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedTargetId",
           "CreatureState.PossessedTargetKind",
+          "CreatureState.PossessionFlightForm",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.RebelActive",
@@ -12082,8 +12154,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 1017,
-        "delegateCalls": 23,
+        "methods": 1020,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -12303,6 +12375,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorState.LockMode",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
@@ -12391,8 +12464,8 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 751,
-        "delegateCalls": 11,
+        "methods": 754,
+        "delegateCalls": 12,
         "cells": [
           "W",
           "R",
@@ -12459,6 +12532,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -12638,6 +12712,7 @@
           "CreatureState.MeleeStampDelay",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.RebelActive",
           "CreatureState.StateDeadlineTick",
@@ -12736,8 +12811,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 847,
-        "delegateCalls": 13,
+        "methods": 850,
+        "delegateCalls": 14,
         "cells": [
           "W",
           "R",
@@ -12986,7 +13061,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 285,
+        "methods": 286,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -13074,6 +13149,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -13220,8 +13298,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 617,
-        "delegateCalls": 23,
+        "methods": 620,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -13360,6 +13438,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.PlayerId",
@@ -13583,8 +13662,8 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 502,
-        "delegateCalls": 9,
+        "methods": 505,
+        "delegateCalls": 10,
         "cells": [
           "W",
           "W",
@@ -13694,6 +13773,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
           "CreatureState.ReaperStateAgeTicks",
@@ -13850,6 +13932,7 @@
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.TortureVoluntary",
           "CreatureState.UtilityNewState",
@@ -13928,8 +14011,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 887,
-        "delegateCalls": 26,
+        "methods": 890,
+        "delegateCalls": 27,
         "cells": [
           "W",
           "W",
@@ -14181,7 +14264,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 285,
+        "methods": 286,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -14269,6 +14352,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -14415,8 +14501,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 617,
-        "delegateCalls": 23,
+        "methods": 620,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -14555,6 +14641,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.PlayerId",
@@ -14633,8 +14720,8 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 414,
-        "delegateCalls": 4,
+        "methods": 417,
+        "delegateCalls": 5,
         "cells": [
           "W",
           "W",
@@ -14688,6 +14775,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -14832,6 +14920,8 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.TortureVoluntary",
           "CreatureState.UtilityNewState",
@@ -14933,8 +15023,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 840,
-        "delegateCalls": 24,
+        "methods": 843,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -15579,7 +15669,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 394,
+        "methods": 396,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -15632,6 +15722,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
@@ -15762,6 +15853,7 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PossessionFlightForm",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.TortureVoluntary",
           "CreatureState._carriedByCreatureId",
@@ -15851,7 +15943,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 506,
+        "methods": 508,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -15947,7 +16039,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 285,
+        "methods": 286,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16035,6 +16127,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -16181,8 +16276,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 617,
-        "delegateCalls": 23,
+        "methods": 620,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -16321,6 +16416,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.PlayerId",
@@ -16595,8 +16691,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 519,
-        "delegateCalls": 21,
+        "methods": 521,
+        "delegateCalls": 22,
         "cells": [
           "W",
           "W",
@@ -16835,6 +16931,8 @@
           "CreatureState.Id",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
@@ -17181,6 +17279,8 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RouteOptions",
           "CreatureState.SneakingAs",
@@ -17278,8 +17378,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 562,
-        "delegateCalls": 22,
+        "methods": 564,
+        "delegateCalls": 23,
         "cells": [
           "W",
           "W",
@@ -17438,6 +17538,7 @@
           "CreatureAnger.Work",
           "CreatureState.Anger",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "DoorRegistry._doors",
           "DoorState.DoorId",
@@ -17769,7 +17870,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 296,
+        "methods": 297,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -17819,6 +17920,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -17978,7 +18080,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 411,
+        "methods": 412,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -18077,7 +18179,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 258,
+        "methods": 259,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -18126,6 +18228,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -18258,7 +18361,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 365,
+        "methods": 366,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -18634,8 +18737,8 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 394,
-        "delegateCalls": 8,
+        "methods": 396,
+        "delegateCalls": 9,
         "cells": [
           "W",
           "R",
@@ -18771,6 +18874,8 @@
           "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.UtilityNewState",
           "CreatureState.WorkFasterTicks",
           "CreatureState.WorkSlot",
@@ -18820,8 +18925,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 394,
-        "delegateCalls": 8,
+        "methods": 396,
+        "delegateCalls": 9,
         "cells": [
           "W",
           "R",
@@ -19220,7 +19325,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 243,
+        "methods": 244,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -19271,6 +19376,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.ReportTicks",
@@ -19406,7 +19512,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 362,
+        "methods": 363,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20602,8 +20708,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 519,
-        "delegateCalls": 21,
+        "methods": 521,
+        "delegateCalls": 22,
         "cells": [
           "W",
           "W",
@@ -20841,6 +20947,8 @@
           "CreatureState.Id",
           "CreatureState.LinkWorld",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
@@ -21015,6 +21123,8 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RouteOptions",
           "CreatureState.SneakingAs",
@@ -21112,8 +21222,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 570,
-        "delegateCalls": 22,
+        "methods": 572,
+        "delegateCalls": 23,
         "cells": [
           "W",
           "W",
@@ -21273,6 +21383,7 @@
           "CreatureState.Anger",
           "CreatureState.CurrentJob",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
           "DoorRegistry._doors",
           "DoorState.DoorId",
@@ -21519,6 +21630,8 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperIsAttackable",
           "CreatureState.ReaperStateAgeTicks",
@@ -21750,7 +21863,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 645,
+        "methods": 646,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -21821,6 +21934,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -22087,8 +22201,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 982,
-        "delegateCalls": 23,
+        "methods": 985,
+        "delegateCalls": 24,
         "cells": [
           "W",
           "W",
@@ -22254,6 +22368,7 @@
           "CreatureAnger.Treatment",
           "CreatureAnger.Work",
           "CreatureState.Anger",
+          "CreatureState.PossessionColourChanged",
           "DoorState.LockMode",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
@@ -22719,8 +22834,8 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 359,
-        "delegateCalls": 6,
+        "methods": 362,
+        "delegateCalls": 7,
         "cells": [
           "W",
           "W",
@@ -22812,6 +22927,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -22915,6 +23033,7 @@
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.SleepDebtTicks",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
@@ -22966,8 +23085,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 776,
-        "delegateCalls": 25,
+        "methods": 779,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -23235,7 +23354,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 393,
+        "methods": 394,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -23318,6 +23437,9 @@
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.PossessionPraying",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -23494,8 +23616,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 827,
-        "delegateCalls": 24,
+        "methods": 830,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -23676,6 +23798,7 @@
           "ActionPointState.StartX",
           "ActionPointState.StartY",
           "CreatureState.HeldPlaceSerial",
+          "CreatureState.PossessionColourChanged",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.LockMode",
@@ -23767,8 +23890,8 @@
         "TortureSystem.Execute"
       ],
       "core": {
-        "methods": 348,
-        "delegateCalls": 8,
+        "methods": 350,
+        "delegateCalls": 9,
         "cells": [
           "W",
           "W",
@@ -23842,6 +23965,8 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
+          "CreatureState.PossessionFlightForm",
+          "CreatureState.PossessionPraying",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RescuePriorityMask",
@@ -23941,6 +24066,7 @@
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.TriggerId",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
@@ -23988,8 +24114,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 644,
-        "delegateCalls": 25,
+        "methods": 646,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -24203,7 +24329,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 312,
+        "methods": 313,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -24262,6 +24388,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -24408,7 +24535,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 422,
+        "methods": 423,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -24507,8 +24634,8 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 292,
-        "delegateCalls": 3,
+        "methods": 296,
+        "delegateCalls": 4,
         "cells": [
           "R",
           "R",
@@ -24568,6 +24695,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -24645,7 +24773,9 @@
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -24701,8 +24831,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 408,
-        "delegateCalls": 5,
+        "methods": 412,
+        "delegateCalls": 6,
         "cells": [
           "R",
           "R",
@@ -24800,7 +24930,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 231,
+        "methods": 232,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -24848,6 +24978,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
@@ -24977,7 +25108,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 350,
+        "methods": 351,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -25080,8 +25211,8 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 413,
-        "delegateCalls": 7,
+        "methods": 417,
+        "delegateCalls": 8,
         "cells": [
           "W",
           "W",
@@ -25142,6 +25273,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -25276,7 +25408,10 @@
           "CreatureState.LandingPending",
           "CreatureState.Level",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.Possessed",
+          "CreatureState.PossessionColourChanged",
           "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -25355,8 +25490,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 791,
-        "delegateCalls": 24,
+        "methods": 794,
+        "delegateCalls": 25,
         "cells": [
           "W",
           "W",
@@ -25525,7 +25660,6 @@
           "CreatureAnger.Treatment",
           "CreatureAnger.Work",
           "CreatureState.Anger",
-          "CreatureState._carriedByCreatureId",
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.LockMode",
@@ -25681,7 +25815,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 422,
+        "methods": 423,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -25739,6 +25873,7 @@
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
@@ -25948,7 +26083,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 526,
+        "methods": 527,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -26035,7 +26170,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 524,
+      "methods": 526,
       "rows": [
         1,
         3,
@@ -26155,6 +26290,7 @@
     "DK2.Simulation.Commands.CreateImpCommand": "Commands in",
     "DK2.Simulation.Commands.DismissFollowersCommand": "Commands in",
     "DK2.Simulation.Commands.DropCommand": "Commands in",
+    "DK2.Simulation.Commands.FrightenPossessedCreatureCommand": "Commands in",
     "DK2.Simulation.Commands.GrantCreatureLevelCommand": "Commands in",
     "DK2.Simulation.Commands.GuiButtonCommand": "Commands in",
     "DK2.Simulation.Commands.GuiButtonTarget": "Commands in",
@@ -26163,6 +26299,7 @@
     "DK2.Simulation.Commands.LockDoorCommand": "Commands in",
     "DK2.Simulation.Commands.MintWageCommand": "Commands in",
     "DK2.Simulation.Commands.MovePossessedCreatureCommand": "Commands in",
+    "DK2.Simulation.Commands.OpenPossessedPrisonCommand": "Commands in",
     "DK2.Simulation.Commands.PickUpCreatureCommand": "Commands in",
     "DK2.Simulation.Commands.PickUpObjectCommand": "Commands in",
     "DK2.Simulation.Commands.PickUpStoreGoldCommand": "Commands in",
@@ -26180,16 +26317,19 @@
     "DK2.Simulation.Commands.SlapCreatureCommand": "Commands in",
     "DK2.Simulation.Commands.TagTilesCommand": "Commands in",
     "DK2.Simulation.Commands.TakeCreatureCommand": "Commands in",
+    "DK2.Simulation.Commands.TogglePossessionFormCommand": "Commands in",
+    "DK2.Simulation.Commands.TogglePossessionPrayerCommand": "Commands in",
     "DK2.Simulation.Commands.ToggleSneakCommand": "Commands in",
     "DK2.Simulation.Commands.WithdrawCounterGoldCommand": "Commands in",
     "DK2.Simulation.CreatureAnger": "Caches & scratch",
-    "DK2.Simulation.CreatureId": "Level script",
+    "DK2.Simulation.CreatureId": "Caches & scratch",
     "DK2.Simulation.CreatureSlotPool": "Creatures",
     "DK2.Simulation.CreatureState": "Caches & scratch",
     "DK2.Simulation.DoorRegistry": "Doors & traps",
     "DK2.Simulation.DoorState": "Doors & traps",
     "DK2.Simulation.EffectGeneratorState": "Objects & shots",
     "DK2.Simulation.EntranceInfoState": "Players",
+    "DK2.Simulation.FearAmount": "Commands in",
     "DK2.Simulation.GraveyardState": "Rooms",
     "DK2.Simulation.HandDropFeedback": "Events out",
     "DK2.Simulation.HandItem": "Players",
