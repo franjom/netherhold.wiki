@@ -1,6 +1,6 @@
 {
-  "files": 481,
-  "methods": 3220,
+  "files": 484,
+  "methods": 3230,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 823,
+        "methods": 825,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -211,6 +211,10 @@
           "GateRecord.Crossing",
           "GateRecord.Selector",
           "HeartSites._sites",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "MeshRouter._generation",
           "MeshRouter._heap",
           "MeshRouter._heapCount",
@@ -238,6 +242,7 @@
           "ObjectState._inHand",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -443,7 +448,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1183,
+        "methods": 1187,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -743,7 +748,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 514,
+        "methods": 517,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -891,6 +896,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -906,6 +915,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.SpecialsFound",
           "PlayerMessageQueue._entries",
@@ -1062,7 +1072,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 824,
+        "methods": 829,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -1924,7 +1934,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 502,
+        "methods": 501,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2217,7 +2227,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 948,
+        "methods": 951,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -2447,8 +2457,13 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -3678,7 +3693,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1060,
+        "methods": 1064,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -3888,8 +3903,13 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -4036,7 +4056,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 857,
+        "methods": 856,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -4448,7 +4468,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1137,
+        "methods": 1140,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -4617,7 +4637,12 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -5591,7 +5616,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1084,
+        "methods": 1088,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -5771,7 +5796,12 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -7015,7 +7045,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 929,
+        "methods": 933,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -7248,9 +7278,14 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Id",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -7578,7 +7613,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 874,
+        "methods": 878,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -7808,8 +7843,13 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -8195,7 +8235,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1040,
+        "methods": 1044,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -8430,7 +8470,12 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -8494,7 +8539,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 545,
+        "methods": 548,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8628,6 +8673,10 @@
           "GateRecord.Crossing",
           "GateRecord.Selector",
           "HeartSites._sites",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "MeshRouter._generation",
           "MeshRouter._heap",
           "MeshRouter._heapCount",
@@ -8648,6 +8697,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
@@ -8823,7 +8873,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 959,
+        "methods": 964,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -10792,7 +10842,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 946,
+        "methods": 950,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -11014,9 +11064,14 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Id",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -11088,7 +11143,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1024,
+        "methods": 1023,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11513,7 +11568,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1380,
+        "methods": 1383,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -11704,8 +11759,13 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerState.GoldMined",
@@ -12154,7 +12214,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1020,
+        "methods": 1024,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12395,9 +12455,14 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Id",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -13061,7 +13126,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 286,
+        "methods": 289,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -13181,6 +13246,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -13191,6 +13260,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -13298,7 +13368,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 620,
+        "methods": 625,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -13662,7 +13732,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 505,
+        "methods": 513,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -13783,6 +13853,7 @@
           "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.SecretDoorTask",
+          "CreatureState.ShouldDelayGetUp",
           "CreatureState.SleepTicks",
           "CreatureState.SneakingAs",
           "CreatureState.SniperMode",
@@ -13816,6 +13887,10 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "DoorState.Health",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Cell",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
@@ -13837,6 +13912,7 @@
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -14011,7 +14087,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 890,
+        "methods": 899,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -14264,7 +14340,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 286,
+        "methods": 289,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -14384,6 +14460,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -14394,6 +14474,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -14501,7 +14582,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 620,
+        "methods": 625,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -15023,7 +15104,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 843,
+        "methods": 847,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -15259,7 +15340,12 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -16039,7 +16125,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 286,
+        "methods": 289,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16159,6 +16245,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -16169,6 +16259,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -16276,7 +16367,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 620,
+        "methods": 625,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -16691,7 +16782,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 521,
+        "methods": 525,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -16959,11 +17050,16 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -17218,7 +17314,7 @@
         "CreatureRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 153,
+        "methods": 156,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -17298,6 +17394,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -17308,6 +17408,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
@@ -17378,7 +17479,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 564,
+        "methods": 569,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -20708,7 +20809,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 521,
+        "methods": 525,
         "delegateCalls": 22,
         "cells": [
           "W",
@@ -20975,11 +21076,16 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
@@ -21061,7 +21167,7 @@
         "ManaRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 151,
+        "methods": 154,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -21142,6 +21248,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -21152,6 +21262,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
@@ -21222,7 +21333,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 572,
+        "methods": 577,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -21577,7 +21688,7 @@
         "ManaSystem.Execute"
       ],
       "core": {
-        "methods": 183,
+        "methods": 184,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -21727,7 +21838,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 183,
+        "methods": 184,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -21863,7 +21974,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 646,
+        "methods": 645,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -22201,7 +22312,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 985,
+        "methods": 988,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -22388,8 +22499,13 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
@@ -22834,7 +22950,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 362,
+        "methods": 365,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -22960,6 +23076,10 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "GraveyardState.DecomposeValue",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -22970,6 +23090,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -23085,7 +23206,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 779,
+        "methods": 784,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -23354,7 +23475,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 394,
+        "methods": 397,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -23475,6 +23596,10 @@
           "GateRecord.B",
           "GateRecord.Crossing",
           "GateRecord.Selector",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "MeshRouter._generation",
           "MeshRouter._heap",
           "MeshRouter._heapCount",
@@ -23495,6 +23620,7 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -23616,7 +23742,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 830,
+        "methods": 835,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -23890,7 +24016,7 @@
         "TortureSystem.Execute"
       ],
       "core": {
-        "methods": 350,
+        "methods": 354,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -23994,6 +24120,10 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
@@ -24005,6 +24135,7 @@
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -24114,7 +24245,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 646,
+        "methods": 652,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -25211,8 +25342,8 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 417,
-        "delegateCalls": 8,
+        "methods": 518,
+        "delegateCalls": 10,
         "cells": [
           "W",
           "W",
@@ -25231,6 +25362,8 @@
         ],
         "hubs": [],
         "writes": [
+          "AutoFurnitureRules.s_roomTiles",
+          "AutoFurnitureRules.s_slots",
           "CreatureSlotPool._free",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
@@ -25247,6 +25380,7 @@
           "CreatureState.ClaimAction",
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitAction",
+          "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
           "CreatureState.CurrentJob",
           "CreatureState.Dk2StateId",
@@ -25259,6 +25393,7 @@
           "CreatureState.FollowLeaderId",
           "CreatureState.FollowerCount",
           "CreatureState.GoldHeld",
+          "CreatureState.GraveyardSlot",
           "CreatureState.Health",
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.HeldPlaceStamp",
@@ -25270,6 +25405,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
+          "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -25312,9 +25448,12 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.AutoPlaced",
           "ObjectState.Cell",
+          "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
           "ObjectState.GoldHeld",
+          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
           "ObjectState.TileLink",
@@ -25366,23 +25505,45 @@
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
           "TileState.BurnTicksRemaining",
+          "TileState.CasinoParty",
+          "TileState.CasinoPartyStartTick",
+          "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
+          "TileState.ExploredBy",
+          "TileState.FreshlyDug",
           "TileState.GoldHeld",
+          "TileState.HatcheryLastGeneratedTick",
+          "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
+          "TileState.PitAmbientLongTicks",
+          "TileState.PitAmbientShortTicks",
+          "TileState.PitFightSeenTick",
+          "TileState.PitPreviousStandingCount",
+          "TileState.PrisonDoor",
+          "TileState.PrisonDoorAnimationTick",
+          "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
+          "TileState.RoomRuined",
+          "TileState.RoomSizeChangedTick",
+          "TileState.SlabOrder",
           "TileState.StoreGoldHeading",
           "TileState.StoreGoldLinkOrder",
           "TileState.TaggedBy",
           "TileState.TerrainId",
+          "TileState.WorkshopLavaBubblingTimer",
+          "TileState.WorkshopLavaSpillTimer",
+          "TileState.WorkshopSmokeTimer",
+          "TileState.WorkshopSteamTimer",
           "TunnelRecord.Digging",
           "WorldState.CreatureSlotReleasing",
           "WorldState.GameEnded",
           "WorldState.HeroSlotArray",
           "WorldState.NextRoomListPosition",
+          "WorldState.NextSlabOrder",
           "WorldState.ObjectMade",
           "WorldState.ObjectRemoving",
           "WorldState._creatures",
@@ -25427,7 +25588,6 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
-          "ObjectState.AutoPlaced",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -25462,8 +25622,6 @@
           "SimRandom._algorithm",
           "SimulationContext.Tick",
           "TileState.Flags",
-          "TileState.RoomRuined",
-          "TileState.SlabOrder",
           "TriggerState._worldOptions",
           "ViewEffectRequest.Amount",
           "WorldState.ActivePlayerOrderSlots",
@@ -25473,7 +25631,9 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
+          "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.RoomTilesChanged",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -25490,7 +25650,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 794,
+        "methods": 825,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25516,7 +25676,6 @@
           "CreatureState.BloodGroupIndex",
           "CreatureState.CameThroughPortal",
           "CreatureState.CarriedObjectId",
-          "CreatureState.CombatPitFighter",
           "CreatureState.CorpseSuppressed",
           "CreatureState.DeathUncounted",
           "CreatureState.DestroysRooms",
@@ -25526,7 +25685,6 @@
           "CreatureState.GoodJob",
           "CreatureState.GoodJobActionPointId",
           "CreatureState.GoodJobPlayerId",
-          "CreatureState.GraveyardSlot",
           "CreatureState.Heading",
           "CreatureState.IsMercenary",
           "CreatureState.IsTool",
@@ -25537,7 +25695,6 @@
           "CreatureState.NameIndex",
           "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
-          "CreatureState.PitStateEnteredTick",
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.ReaperHidden",
@@ -25572,9 +25729,6 @@
           "NavMesh._triCount",
           "NavMesh._triFree",
           "NavMesh._v",
-          "ObjectState.AutoPlaced",
-          "ObjectState.ChickenCanEscape",
-          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -25591,27 +25745,7 @@
           "StructureBlocks.Cache.Scratch",
           "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
-          "TileState.CasinoParty",
-          "TileState.CasinoPartyStartTick",
-          "TileState.ChickensGenerated",
-          "TileState.ExploredBy",
           "TileState.Flags",
-          "TileState.HatcheryLastGeneratedTick",
-          "TileState.HatcheryStartupIntervalTicks",
-          "TileState.PitAmbientLongTicks",
-          "TileState.PitAmbientShortTicks",
-          "TileState.PitFightSeenTick",
-          "TileState.PitPreviousStandingCount",
-          "TileState.PrisonDoor",
-          "TileState.PrisonDoorAnimationTick",
-          "TileState.RoomHealthLost",
-          "TileState.RoomRuined",
-          "TileState.RoomSizeChangedTick",
-          "TileState.SlabOrder",
-          "TileState.WorkshopLavaBubblingTimer",
-          "TileState.WorkshopLavaSpillTimer",
-          "TileState.WorkshopSmokeTimer",
-          "TileState.WorkshopSteamTimer",
           "TriggerRun.Assumed",
           "TriggerRun.Blocked",
           "TriggerRun.CreatureActions",
@@ -25629,7 +25763,6 @@
           "TriggerState._records",
           "TriggerState._timers",
           "TriggerState._worldOptions",
-          "WorldState.NextSlabOrder",
           "WorldState._graveyards",
           "WorldState._nextCreatureId",
           "WorldSteering.Rebuilds",
@@ -25685,6 +25818,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "KillTally._0",
+          "KillTally._1",
+          "KillTally._2",
+          "KillTally._3",
+          "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.SlapCount",
@@ -25715,8 +25853,6 @@
           "TriggerTree.PlayerRoots",
           "TriggerTree._actions",
           "TriggerTree._conditions",
-          "WorldState.RoomConstructionRandom",
-          "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
@@ -26170,7 +26306,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 526,
+      "methods": 530,
       "rows": [
         1,
         3,
@@ -26342,6 +26478,7 @@
     "DK2.Simulation.ISimulationEventSink": "Events out",
     "DK2.Simulation.InputFrame": "Commands in",
     "DK2.Simulation.KeeperRefreshClock": "Players",
+    "DK2.Simulation.KillTally": "Players",
     "DK2.Simulation.LevelCounters": "Players",
     "DK2.Simulation.ListEventSink": "Events out",
     "DK2.Simulation.ManaPressureState": "Players",
@@ -26453,6 +26590,7 @@
         41,
         64,
         83,
+        94,
         96
       ]
     },
@@ -26467,6 +26605,7 @@
         41,
         64,
         83,
+        94,
         96
       ]
     },
