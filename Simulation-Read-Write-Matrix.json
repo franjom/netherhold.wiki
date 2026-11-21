@@ -1,6 +1,6 @@
 {
   "files": 484,
-  "methods": 3230,
+  "methods": 3237,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 825,
+        "methods": 829,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -448,7 +448,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1187,
+        "methods": 1191,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -1934,7 +1934,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 501,
+        "methods": 505,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2227,7 +2227,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 951,
+        "methods": 955,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -3344,7 +3344,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 674,
+        "methods": 678,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -3693,7 +3693,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1064,
+        "methods": 1068,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -4056,7 +4056,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 856,
+        "methods": 860,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -4329,6 +4329,7 @@
           "ClaimActionState.Target",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
+          "CreatureState.BodyOwnerPlayerId",
           "CreatureState.CasinoBigWinnerTicks",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
@@ -4468,7 +4469,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1140,
+        "methods": 1144,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -5205,7 +5206,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 794,
+        "methods": 798,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5465,6 +5466,7 @@
           "ClaimActionState.Target",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
+          "CreatureState.BodyOwnerPlayerId",
           "CreatureState.ChickenTicks",
           "CreatureState.CreatureTypeId",
           "CreatureState.Creeping",
@@ -5616,7 +5618,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1088,
+        "methods": 1092,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -7920,7 +7922,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 614,
+        "methods": 621,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8235,7 +8237,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1044,
+        "methods": 1051,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -8539,7 +8541,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 548,
+        "methods": 552,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8873,7 +8875,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 964,
+        "methods": 968,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -11905,7 +11907,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 582,
+        "methods": 586,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12064,6 +12066,7 @@
           "ClaimActionState.OwnsClip",
           "CreatureState.ArmourTicks",
           "CreatureState.Body",
+          "CreatureState.BodyOwnerPlayerId",
           "CreatureState.ChickenTicks",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreatureTypeId",
@@ -12214,7 +12217,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1024,
+        "methods": 1028,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -13732,7 +13735,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 513,
+        "methods": 515,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -14087,7 +14090,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 899,
+        "methods": 901,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -21974,7 +21977,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 645,
+        "methods": 649,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -22312,7 +22315,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 988,
+        "methods": 992,
         "delegateCalls": 24,
         "cells": [
           "W",
