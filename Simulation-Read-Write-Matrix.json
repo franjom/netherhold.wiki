@@ -1,6 +1,6 @@
 {
   "files": 485,
-  "methods": 3256,
+  "methods": 3257,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 833,
+        "methods": 834,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -350,6 +350,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -450,7 +451,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1200,
+        "methods": 1201,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -1076,7 +1077,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 838,
+        "methods": 839,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -1210,6 +1211,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -1943,7 +1945,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 509,
+        "methods": 510,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2149,6 +2151,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -2237,7 +2240,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 964,
+        "methods": 965,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -2845,7 +2848,7 @@
         "DoorSystem.Execute"
       ],
       "core": {
-        "methods": 132,
+        "methods": 134,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -2879,6 +2882,7 @@
           "DoorState.LockMode",
           "DoorState.LockPickTicks",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "TileState.SecretDoor",
           "WorldSight._doorAt",
           "WorldSight._doorTiles",
@@ -2925,6 +2929,7 @@
           "TileState.TerrainId",
           "WorldSight._database",
           "WorldSight._navigation",
+          "WorldSight._solid",
           "WorldSight._world",
           "WorldState.Height",
           "WorldState.Width",
@@ -2941,7 +2946,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 284,
+        "methods": 286,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3174,7 +3179,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 346,
+        "methods": 347,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -3249,6 +3254,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -3369,7 +3375,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 275,
+        "methods": 276,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3444,6 +3450,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -3478,7 +3485,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 682,
+        "methods": 683,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -3729,6 +3736,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.TileLink",
           "DoorState.UnderConstruction",
           "DoorState.X",
@@ -3828,7 +3836,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1077,
+        "methods": 1078,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -4193,7 +4201,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 868,
+        "methods": 869,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -4510,6 +4518,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.TileLink",
           "DoorState.UnderConstruction",
           "DoorState.X",
@@ -4608,7 +4617,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1153,
+        "methods": 1154,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -5258,7 +5267,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 470,
+        "methods": 471,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -5325,6 +5334,7 @@
           "DoorState.DoorId",
           "DoorState.LockMode",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "PlayerState.HeartRuined",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
@@ -5350,7 +5360,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 806,
+        "methods": 807,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5666,6 +5676,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.TileLink",
           "DoorState.UnderConstruction",
           "DoorState.X",
@@ -5763,7 +5774,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1101,
+        "methods": 1102,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -6507,7 +6518,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 524,
+        "methods": 525,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -6576,6 +6587,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -6855,7 +6867,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 553,
+        "methods": 554,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -6924,6 +6936,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -7203,7 +7216,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 950,
+        "methods": 951,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -7415,6 +7428,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -7773,7 +7787,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 887,
+        "methods": 888,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -7984,6 +7998,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -8081,7 +8096,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 625,
+        "methods": 626,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8305,6 +8320,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -8397,7 +8413,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1060,
+        "methods": 1061,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -8703,7 +8719,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 556,
+        "methods": 557,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8952,6 +8968,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -9038,7 +9055,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 977,
+        "methods": 978,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -9682,7 +9699,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 400,
+        "methods": 401,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -9752,6 +9769,7 @@
         ],
         "reads": [
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "ObjectState._tileIndex",
@@ -9782,7 +9800,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 324,
+        "methods": 325,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -9991,7 +10009,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 440,
+        "methods": 442,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -10065,6 +10083,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -10306,7 +10325,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 424,
+        "methods": 425,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10380,6 +10399,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -10612,7 +10632,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 452,
+        "methods": 453,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -10686,6 +10706,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -11023,7 +11044,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 960,
+        "methods": 961,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -11226,6 +11247,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -11325,7 +11347,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1028,
+        "methods": 1029,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -11635,6 +11657,7 @@
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -11752,7 +11775,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1393,
+        "methods": 1394,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -12090,7 +12113,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 590,
+        "methods": 592,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12299,6 +12322,7 @@
           "DoorState.Open",
           "DoorState.Orientation",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -12401,7 +12425,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1037,
+        "methods": 1039,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -13067,7 +13091,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 860,
+        "methods": 861,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -13134,6 +13158,7 @@
           "DoorState.DoorId",
           "DoorState.LockMode",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "PlayerState.HeartRuined",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
@@ -14282,7 +14307,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 910,
+        "methods": 911,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -14460,6 +14485,7 @@
           "DoorState.DoorId",
           "DoorState.LockMode",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
@@ -14999,7 +15025,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 421,
+        "methods": 422,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -15214,6 +15240,7 @@
           "DoorState.DoorId",
           "DoorState.Id",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -15303,7 +15330,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 856,
+        "methods": 857,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -15736,7 +15763,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 345,
+        "methods": 346,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -15810,6 +15837,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
@@ -15960,7 +15988,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 400,
+        "methods": 401,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -16156,6 +16184,7 @@
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -16235,7 +16264,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 513,
+        "methods": 514,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -16854,7 +16883,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 238,
+        "methods": 239,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -16932,6 +16961,7 @@
         ],
         "reads": [
           "DoorState.LockMode",
+          "DoorState.SeenWhileOpen",
           "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "ObjectState._tileIndex",
@@ -17402,7 +17432,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 205,
+        "methods": 206,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -17484,6 +17514,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -18399,7 +18430,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 417,
+        "methods": 418,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -18473,6 +18504,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -18684,7 +18716,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 371,
+        "methods": 372,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -18753,6 +18785,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -18783,7 +18816,7 @@
         "FogOfWarSystem.Execute"
       ],
       "core": {
-        "methods": 93,
+        "methods": 94,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -18836,6 +18869,7 @@
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -18863,7 +18897,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 230,
+        "methods": 231,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -19843,7 +19877,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 368,
+        "methods": 369,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -19917,6 +19951,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -22213,7 +22248,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 657,
+        "methods": 658,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -22464,6 +22499,7 @@
           "DoorState.Id",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.TileLink",
           "DoorState.UnderConstruction",
           "DoorState.X",
@@ -22552,7 +22588,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1001,
+        "methods": 1002,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -23193,7 +23229,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 369,
+        "methods": 370,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -23450,7 +23486,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 794,
+        "methods": 796,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -23636,6 +23672,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -23989,7 +24026,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 844,
+        "methods": 845,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -24179,6 +24216,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -24917,7 +24955,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 428,
+        "methods": 429,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -24991,6 +25029,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -25216,7 +25255,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 417,
+        "methods": 418,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -25290,6 +25329,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -25496,7 +25536,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 356,
+        "methods": 357,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -25570,6 +25610,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -25910,7 +25951,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 834,
+        "methods": 835,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -26060,6 +26101,7 @@
           "DoorState.LockMode",
           "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -26213,7 +26255,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 431,
+        "methods": 432,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -26418,6 +26460,7 @@
           "DoorRegistry._doors",
           "DoorState.DoorId",
           "DoorState.Open",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
@@ -26482,7 +26525,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 536,
+        "methods": 537,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -26604,7 +26647,7 @@
     },
     {
       "name": "WorldSteering.Refresh",
-      "methods": 176,
+      "methods": 177,
       "rows": [
         1,
         3,

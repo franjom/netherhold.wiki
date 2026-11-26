@@ -11,7 +11,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Simulation core](Decisions-by-System#simulation-core) | 54 | 91 | 47 | 0 | 0 | 6 | 214 | 95 | 61 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 169 | 97 | 28 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 51 | 122 | 70 | 3 | 1 | 11 | 243 | 127 | 47 |
-| [Creatures](Decisions-by-System#creatures) | 105 | 269 | 153 | 0 | 0 | 47 | 600 | 314 | 111 |
+| [Creatures](Decisions-by-System#creatures) | 105 | 269 | 153 | 0 | 0 | 48 | 600 | 314 | 111 |
 | [Rooms](Decisions-by-System#rooms) | 76 | 164 | 88 | 1 | 0 | 34 | 637 | 287 | 120 |
 | [Combat](Decisions-by-System#combat) | 39 | 122 | 53 | 0 | 0 | 29 | 294 | 143 | 75 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 30 | 51 | 26 | 0 | 0 | 21 | 433 | 182 | 86 |
