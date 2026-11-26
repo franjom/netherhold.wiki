@@ -47,7 +47,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureAnger.Company",
           "CreatureAnger.Hunger",
           "CreatureAnger.Lair",
@@ -4866,7 +4866,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -8116,8 +8116,8 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
-          "ApproachRules._scratch",
+          "AnimationTimingRules.s_countedClock",
+          "ApproachRules.s_scratch",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -9549,7 +9549,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -10454,7 +10454,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureAnger.Company",
           "CreatureAnger.Hunger",
           "CreatureAnger.Lair",
@@ -10761,7 +10761,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureSlotPool._free",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
@@ -11367,7 +11367,7 @@
         ],
         "hubs": [],
         "writes": [
-          "AnimationTimingRules._countedClock",
+          "AnimationTimingRules.s_countedClock",
           "CreatureAnger.Company",
           "CreatureAnger.Hunger",
           "CreatureAnger.Lair",
@@ -12201,7 +12201,7 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
-          "FollowPathRules._scratch",
+          "FollowPathRules.s_scratch",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -12219,7 +12219,7 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
-          "RepelObstacleRules._scratch",
+          "RepelObstacleRules.s_scratch",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
           "RoomIndex.Cache._count",
@@ -12228,7 +12228,7 @@
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
           "RoomInstance.WallSlots",
-          "SeparationBehaviour._scratch",
+          "SeparationBehaviour.s_scratch",
           "SteeringBody.EscapeStuckMode",
           "SteeringBody.IgnoreBlocker",
           "SteeringBody.IsBlocker",
@@ -15106,7 +15106,7 @@
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "DoorState.Health",
-          "FightRules._routeScratch",
+          "FightRules.s_routeScratch",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -16062,7 +16062,7 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
-          "FightRules._routeScratch",
+          "FightRules.s_routeScratch",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -18239,7 +18239,7 @@
         ],
         "hubs": [],
         "writes": [
-          "CallToArmsRules._routeScratch",
+          "CallToArmsRules.s_routeScratch",
           "CreatureState.ActionAnimationFlags",
           "CreatureState.ActionAnimationPhase",
           "CreatureState.ActionAnimationRate",
@@ -19873,7 +19873,7 @@
           "HeartDefenceSystem._dispatches",
           "HeartDefenceSystem._gathering",
           "HeartDefenceSystem._reporting",
-          "HeartDefenceSystem._routeScratch"
+          "HeartDefenceSystem.s_routeScratch"
         ]
       },
       "throughHubs": {
@@ -26869,7 +26869,7 @@
   "unmapped": [],
   "staticState": [
     {
-      "field": "AnimationTimingRules._countedClock",
+      "field": "AnimationTimingRules.s_countedClock",
       "column": "Caches & scratch",
       "writers": [
         1,
@@ -26882,7 +26882,7 @@
       ]
     },
     {
-      "field": "ApproachRules._scratch",
+      "field": "ApproachRules.s_scratch",
       "column": "Caches & scratch",
       "writers": [
         29
@@ -26919,14 +26919,14 @@
       ]
     },
     {
-      "field": "CallToArmsRules._routeScratch",
+      "field": "CallToArmsRules.s_routeScratch",
       "column": "Caches & scratch",
       "writers": [
         60
       ]
     },
     {
-      "field": "FightRules._routeScratch",
+      "field": "FightRules.s_routeScratch",
       "column": "Caches & scratch",
       "writers": [
         48,
@@ -26934,14 +26934,14 @@
       ]
     },
     {
-      "field": "FollowPathRules._scratch",
+      "field": "FollowPathRules.s_scratch",
       "column": "Caches & scratch",
       "writers": [
         40
       ]
     },
     {
-      "field": "RepelObstacleRules._scratch",
+      "field": "RepelObstacleRules.s_scratch",
       "column": "Caches & scratch",
       "writers": [
         40
@@ -27069,7 +27069,7 @@
       ]
     },
     {
-      "field": "SeparationBehaviour._scratch",
+      "field": "SeparationBehaviour.s_scratch",
       "column": "Caches & scratch",
       "writers": [
         40
@@ -27278,7 +27278,7 @@
       ]
     },
     {
-      "field": "HeartDefenceSystem._routeScratch",
+      "field": "HeartDefenceSystem.s_routeScratch",
       "writers": [
         68
       ]

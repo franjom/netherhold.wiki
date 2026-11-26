@@ -176,17 +176,17 @@ Static fields count as state only when something writes them; each is shared by 
 
 | Field | Column | Written by rows |
 |---|---|---|
-| `AnimationTimingRules._countedClock` | Caches & scratch | 1, 19, 29, 33, 36, 37, 38 |
-| `ApproachRules._scratch` | Caches & scratch | 29 |
+| `AnimationTimingRules.s_countedClock` | Caches & scratch | 1, 19, 29, 33, 36, 37, 38 |
+| `ApproachRules.s_scratch` | Caches & scratch | 29 |
 | `AutoFurnitureRules.s_roomTiles` | Caches & scratch | 3, 8, 18, 21, 41, 64, 83, 94, 96 |
 | `AutoFurnitureRules.s_slots` | Caches & scratch | 3, 8, 18, 21, 41, 64, 83, 94, 96 |
-| `CallToArmsRules._routeScratch` | Caches & scratch | 60 |
-| `FightRules._routeScratch` | Caches & scratch | 48, 51 |
-| `FollowPathRules._scratch` | Caches & scratch | 40 |
-| `RepelObstacleRules._scratch` | Caches & scratch | 40 |
+| `CallToArmsRules.s_routeScratch` | Caches & scratch | 60 |
+| `FightRules.s_routeScratch` | Caches & scratch | 48, 51 |
+| `FollowPathRules.s_scratch` | Caches & scratch | 40 |
+| `RepelObstacleRules.s_scratch` | Caches & scratch | 40 |
 | `RoomIndex.s_visited` | Caches & scratch | 1, 3, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 18, 19, 20, 21, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 40, 41, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 60, 61, 62, 64, 65, 66, 68, 69, 71, 73, 77, 78, 79, 80, 83, 84, 88, 89, 90, 91, 92, 93, 94, 96 |
 | `RoomIndex.s_wanted` | Caches & scratch | 1, 3, 8, 13, 14, 15, 16, 18, 20, 21, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 40, 41, 46, 48, 49, 51, 53, 55, 60, 61, 62, 68, 83, 88, 89, 91, 92, 93, 94, 96 |
-| `SeparationBehaviour._scratch` | Caches & scratch | 40 |
+| `SeparationBehaviour.s_scratch` | Caches & scratch | 40 |
 
 ## Fields owned by systems
 
@@ -225,7 +225,7 @@ Written fields of a system class, or of an object only a system holds. They are 
 | `HeartDefenceSystem._dispatches` | 68 |
 | `HeartDefenceSystem._gathering` | 68 |
 | `HeartDefenceSystem._reporting` | 68 |
-| `HeartDefenceSystem._routeScratch` | 68 |
+| `HeartDefenceSystem.s_routeScratch` | 68 |
 | `HeroSystem._onOriginalTick` | 37 |
 | `ImpTaskSystem._route` | 20, 41 |
 | `LairSeeker._fallbackRoute` | 26, 28, 38 |
