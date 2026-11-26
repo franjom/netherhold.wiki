@@ -8,7 +8,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 54 | 91 | 45 | 0 | 0 | 6 | 214 | 95 | 61 |
+| [Simulation core](Decisions-by-System#simulation-core) | 54 | 92 | 44 | 0 | 0 | 6 | 214 | 95 | 61 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 169 | 97 | 28 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 51 | 122 | 70 | 3 | 1 | 11 | 243 | 127 | 47 |
 | [Creatures](Decisions-by-System#creatures) | 105 | 269 | 152 | 0 | 0 | 48 | 600 | 314 | 111 |
@@ -21,10 +21,10 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 27 | 78 | 41 | 0 | 0 | 11 | 313 | 117 | 61 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 25 | 24 | 9 | 0 | 0 | 7 | 434 | 92 | 86 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 31 | 29 | 15 | 0 | 1 | 42 | 788 | 172 | 124 |
-| [Audio](Decisions-by-System#audio) | 13 | 8 | 8 | 0 | 0 | 6 | 303 | 91 | 62 |
+| [Audio](Decisions-by-System#audio) | 13 | 8 | 7 | 0 | 0 | 6 | 303 | 91 | 62 |
 | [Data formats](Decisions-by-System#data-formats) | 17 | 24 | 11 | 0 | 0 | 10 | 156 | 40 | 24 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 30 | 55 | 19 | 0 | 0 | 24 | 472 | 134 | 81 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 21 | 47 | 20 | 0 | 0 | 8 | 404 | 77 | 77 |
-| [Godot presentation](Decisions-by-System#godot-presentation) | 8 | 7 | 2 | 0 | 0 | 3 | 77 | 20 | 16 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 21 | 45 | 17 | 2 | 0 | 8 | 404 | 77 | 77 |
+| [Godot presentation](Decisions-by-System#godot-presentation) | 8 | 8 | 2 | 0 | 0 | 3 | 77 | 20 | 16 |
 | [Tooling and process](Decisions-by-System#tooling-and-process) | 31 | 61 | 31 | 0 | 0 | 17 | 108 | 38 | 26 |
-| [Legal](Decisions-by-System#legal) | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Legal](Decisions-by-System#legal) | 1 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
