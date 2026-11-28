@@ -7549,7 +7549,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 446,
+        "methods": 449,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7716,6 +7716,7 @@
           "CreatureState.Flags",
           "CreatureState.Heading",
           "CreatureState.Health",
+          "CreatureState.HeedingCallToArms",
           "CreatureState.HeldPlace",
           "CreatureState.HungerNeed",
           "CreatureState.Id",
@@ -7749,6 +7750,7 @@
           "ObjectState._tileIndex",
           "PlayerMessageQueue.Entries",
           "PlayerState.Availabilities",
+          "PlayerState.CallToArms",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
@@ -7806,7 +7808,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 888,
+        "methods": 891,
         "delegateCalls": 27,
         "cells": [
           "W",
