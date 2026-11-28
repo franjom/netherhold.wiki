@@ -9,9 +9,9 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [Simulation core](Decisions-by-System#simulation-core) | 50 | 92 | 44 | 0 | 0 | 6 | 214 | 95 | 61 |
-| [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 169 | 97 | 28 |
-| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 122 | 70 | 3 | 1 | 11 | 243 | 127 | 47 |
-| [Creatures](Decisions-by-System#creatures) | 102 | 269 | 152 | 0 | 0 | 48 | 600 | 314 | 111 |
+| [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 169 | 96 | 29 |
+| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 122 | 70 | 3 | 1 | 11 | 243 | 126 | 48 |
+| [Creatures](Decisions-by-System#creatures) | 102 | 269 | 152 | 0 | 0 | 48 | 600 | 313 | 112 |
 | [Rooms](Decisions-by-System#rooms) | 73 | 164 | 86 | 1 | 0 | 34 | 637 | 287 | 120 |
 | [Combat](Decisions-by-System#combat) | 38 | 122 | 53 | 0 | 0 | 29 | 294 | 143 | 75 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 29 | 51 | 26 | 0 | 0 | 21 | 433 | 182 | 86 |
@@ -21,7 +21,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 24 | 77 | 41 | 0 | 0 | 11 | 313 | 117 | 61 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 24 | 9 | 0 | 0 | 6 | 434 | 92 | 86 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 31 | 29 | 15 | 0 | 1 | 42 | 788 | 172 | 124 |
-| [Audio](Decisions-by-System#audio) | 14 | 8 | 7 | 0 | 0 | 6 | 303 | 91 | 62 |
+| [Audio](Decisions-by-System#audio) | 14 | 8 | 7 | 0 | 0 | 6 | 303 | 90 | 63 |
 | [Data formats](Decisions-by-System#data-formats) | 14 | 23 | 10 | 0 | 0 | 10 | 156 | 40 | 24 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 30 | 55 | 19 | 0 | 0 | 24 | 472 | 134 | 81 |
 | [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 7 | 404 | 77 | 77 |
