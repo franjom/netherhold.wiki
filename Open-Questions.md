@@ -336,7 +336,7 @@ The in-game panels, minimap, messages and cursors, and the front-end menus. Syst
 | Q632 | **Does a long Current Holder name slide back and forth and keep its place when the holder changes?** | OPEN |
 | Q633 | **Does an overflowing message show a tiny 16-unit scrollbar thumb, with arrows moving one pixel per frame?** | OPEN |
 | Q634 | **Can a dead body be hovered, and what does its status line read?** | OPEN |
-| Q635 | **Do vanilla's Torture Wheel and Electric Chair use the plain or the g_ models?** | OPEN |
+| Q635 | **What activates torture global 0x00759ADC in vanilla?** | OPEN |
 | Q636 | **Does hovering an enemy keeper's door or trap show only the tile's text?** | OPEN |
 | Q638 | **Pointing at loose gold on unclaimed (neutral) floor: does the top bar read "N Gold" or the floor?** | PARTLY ANSWERED |
 | Q639 | **Does holding PAGE UP make the Hand pick objects only?** | OPEN |
