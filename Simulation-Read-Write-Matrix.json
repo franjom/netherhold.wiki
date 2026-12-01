@@ -1,5 +1,5 @@
 {
-  "files": 496,
+  "files": 499,
   "methods": 3331,
   "columns": [
     "Tiles",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 843,
+        "methods": 845,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -462,7 +462,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1211,
+        "methods": 1213,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -8898,7 +8898,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 560,
+        "methods": 570,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -9245,7 +9245,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 982,
+        "methods": 992,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -9522,7 +9522,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 61,
+        "methods": 76,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9536,7 +9536,7 @@
           "",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
@@ -9583,30 +9583,41 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.TremorRoutePaused",
           "CreatureState.Tunnel",
+          "Dk2Lcg.Seed",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "TunnelRecord.Digging",
+          "Xoshiro256StarStar._s0",
+          "Xoshiro256StarStar._s1",
+          "Xoshiro256StarStar._s2",
+          "Xoshiro256StarStar._s3",
           "events"
         ],
         "reads": [
+          "ClaimActionState.Kind",
           "ClaimActionState.OwnsClip",
           "CreatureState.CreatureTypeId",
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.Possessed",
+          "CreatureState.TargetTileIndex",
+          "CreatureState.TargetWork",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "PossessedExcavationState.Kind",
           "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.Active",
           "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
+          "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 61,
+        "methods": 76,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9620,7 +9631,7 @@
           "",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
