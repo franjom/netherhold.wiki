@@ -1,6 +1,6 @@
 {
-  "files": 499,
-  "methods": 3331,
+  "files": 501,
+  "methods": 3341,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 845,
+        "methods": 847,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -130,6 +130,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.LastSlapTick",
           "CreatureState.LastTaskKind",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -201,6 +202,9 @@
           "CreatureState.TurncoatTicks",
           "CreatureState.UtilityNewState",
           "CreatureState.WageOwed",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkFasterTicks",
           "CreatureState.WorkSlot",
           "CreatureState.WorkerIdle",
@@ -462,7 +466,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1213,
+        "methods": 1215,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -764,7 +768,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 528,
+        "methods": 529,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -857,6 +861,7 @@
           "CreatureState.JustDropped",
           "CreatureState.LastPosZ",
           "CreatureState.LastTaskKind",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -912,6 +917,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState.WorkerIdle",
           "CreatureState._carriedByCreatureId",
@@ -1096,7 +1104,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 843,
+        "methods": 844,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -1968,7 +1976,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 525,
+        "methods": 527,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2032,6 +2040,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.OldFightTick",
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
@@ -2069,6 +2078,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -2274,7 +2286,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 981,
+        "methods": 982,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -3525,7 +3537,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 686,
+        "methods": 688,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -3610,6 +3622,7 @@
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.MeleeStampDelay",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OldFightTick",
@@ -3667,6 +3680,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -3884,7 +3900,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1082,
+        "methods": 1083,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -4250,7 +4266,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 994,
+        "methods": 1004,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4349,6 +4365,7 @@
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
           "CreatureState.LastTaskKind",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
@@ -4406,6 +4423,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState.WorkerIdle",
           "CreatureState._carriedByCreatureId",
@@ -4600,6 +4620,7 @@
           "CreatureState.DeathUncounted",
           "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
+          "CreatureState.DrunkTicks",
           "CreatureState.FearlessUntilTick",
           "CreatureState.Flags",
           "CreatureState.FrozenTicks",
@@ -4733,7 +4754,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1266,
+        "methods": 1276,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -4938,7 +4959,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 205,
+        "methods": 208,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -4984,6 +5005,7 @@
           "CreatureState.InvisibleTicks",
           "CreatureState.InvulnerableTicks",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.MeleeStampDelay",
           "CreatureState.PoisonTicks",
           "CreatureState.PosZ",
@@ -5021,6 +5043,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -5106,7 +5131,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 205,
+        "methods": 208,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5142,7 +5167,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 406,
+        "methods": 408,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -5192,6 +5217,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.LastTaskKind",
           "CreatureState.LastTaskTileIndex",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -5224,6 +5250,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
@@ -5383,7 +5412,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 513,
+        "methods": 515,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -5477,7 +5506,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 815,
+        "methods": 817,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5548,6 +5577,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.Level",
           "CreatureState.OldFightTick",
           "CreatureState.OldFightTileX",
@@ -5584,6 +5614,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "DoorState.Health",
           "FunnelBuffers.Left",
@@ -5895,7 +5928,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1114,
+        "methods": 1115,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -6399,7 +6432,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 423,
+        "methods": 425,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6462,6 +6495,7 @@
           "CreatureState.LastAteTick",
           "CreatureState.LastFoodAttemptTick",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -6491,7 +6525,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
-          "CreatureState.WhipTurnsLeft",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -6650,7 +6686,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 524,
+        "methods": 526,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -6750,7 +6786,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 479,
+        "methods": 481,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -6808,6 +6844,7 @@
           "CreatureState.LastBedExitTick",
           "CreatureState.LastPosZ",
           "CreatureState.LastSleptTick",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.NextSleepTryTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -6838,7 +6875,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
-          "CreatureState.WhipTurnsLeft",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
@@ -7014,7 +7053,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 581,
+        "methods": 583,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -7114,7 +7153,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 525,
+        "methods": 527,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -7175,6 +7214,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.NextPayTryTick",
           "CreatureState.PayAttemptsFailed",
@@ -7208,7 +7248,9 @@
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
           "CreatureState.WageOwed",
-          "CreatureState.WhipTurnsLeft",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -7373,7 +7415,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 960,
+        "methods": 961,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -7686,7 +7728,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 467,
+        "methods": 468,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7748,6 +7790,7 @@
           "CreatureState.IdleAction",
           "CreatureState.LastAngryChoiceTick",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.LinkWorld",
           "CreatureState.Mood",
@@ -7782,6 +7825,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -7957,7 +8003,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 908,
+        "methods": 909,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -8266,7 +8312,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 626,
+        "methods": 629,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -8338,6 +8384,7 @@
           "CreatureState.JobTileIndex",
           "CreatureState.LastFightScanTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.MeleeStampDelay",
           "CreatureState.OldFightTick",
           "CreatureState.OldFightTileX",
@@ -8380,6 +8427,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
@@ -8591,7 +8641,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1062,
+        "methods": 1064,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -8898,7 +8948,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 570,
+        "methods": 571,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8977,6 +9027,7 @@
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
@@ -9026,6 +9077,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -9245,7 +9299,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 992,
+        "methods": 993,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -9522,7 +9576,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 76,
+        "methods": 78,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9558,6 +9612,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -9583,6 +9638,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.TremorRoutePaused",
           "CreatureState.Tunnel",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "SimulationContext.TremorRecoveryCompletedThisTick",
           "TunnelRecord.Digging",
@@ -9617,7 +9675,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 76,
+        "methods": 78,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9739,7 +9797,7 @@
         "FinaleSystem.EndTurn"
       ],
       "core": {
-        "methods": 283,
+        "methods": 284,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -9911,7 +9969,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 401,
+        "methods": 402,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10013,7 +10071,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 325,
+        "methods": 327,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -10071,6 +10129,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -10098,6 +10157,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -10229,7 +10291,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 442,
+        "methods": 444,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -10339,7 +10401,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 304,
+        "methods": 306,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -10389,6 +10451,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -10415,6 +10478,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -10554,7 +10620,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 424,
+        "methods": 426,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10664,7 +10730,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 332,
+        "methods": 335,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -10725,6 +10791,7 @@
           "CreatureState.JackpotWinnings",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -10749,6 +10816,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -10869,7 +10939,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 453,
+        "methods": 456,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -10979,7 +11049,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 251,
+        "methods": 252,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -11047,6 +11117,7 @@
           "CreatureState.InfluencedByPossessed",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
@@ -11087,6 +11158,9 @@
           "CreatureState.TrainingSpellSlot",
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
@@ -11208,7 +11282,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 635,
+        "methods": 636,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -11445,7 +11519,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 610,
+        "methods": 612,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -11504,6 +11578,7 @@
           "CreatureState.HypnotisedCreatureId",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
@@ -11541,6 +11616,9 @@
           "CreatureState.WallAttackTarget",
           "CreatureState.WanderStamp",
           "CreatureState.WaypointDeadlineTick",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -11777,7 +11855,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1011,
+        "methods": 1013,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -12075,7 +12153,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1095,
+        "methods": 1099,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -12169,6 +12247,7 @@
           "CreatureState.LastHappyChoiceTick",
           "CreatureState.LastPosZ",
           "CreatureState.LastUnhappyChoiceTick",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -12231,7 +12310,9 @@
           "CreatureState.WallAttackTarget",
           "CreatureState.WanderStamp",
           "CreatureState.WatchedCreatureId",
-          "CreatureState.WhipTurnsLeft",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
@@ -12524,7 +12605,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1458,
+        "methods": 1462,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -12861,7 +12942,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 594,
+        "methods": 596,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12918,6 +12999,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.OldFightTick",
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
@@ -12952,6 +13034,9 @@
           "CreatureState.TremorRoutePaused",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
@@ -13181,7 +13266,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1042,
+        "methods": 1043,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -13499,7 +13584,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 787,
+        "methods": 790,
         "delegateCalls": 12,
         "cells": [
           "W",
@@ -13568,6 +13653,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.LastTaskKind",
           "CreatureState.LastTaskTileIndex",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.Level",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
@@ -13606,6 +13692,9 @@
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
           "CreatureState.WanderStamp",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState.WorkerIdle",
           "CreatureState._posX",
@@ -13862,7 +13951,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1075,
+        "methods": 1077,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -14257,7 +14346,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 294,
+        "methods": 295,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -14329,6 +14418,7 @@
           "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -14379,6 +14469,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -14507,7 +14600,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 636,
+        "methods": 637,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -14872,7 +14965,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 522,
+        "methods": 523,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -14963,6 +15056,7 @@
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
           "CreatureState.LastTaskKind",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -15026,6 +15120,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState.WorkerIdle",
           "CreatureState._carriedByCreatureId",
@@ -15235,7 +15332,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 915,
+        "methods": 916,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -15492,7 +15589,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 294,
+        "methods": 295,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -15564,6 +15661,7 @@
           "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -15614,6 +15712,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -15742,7 +15843,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 636,
+        "methods": 637,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -15961,7 +16062,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 433,
+        "methods": 435,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -16014,6 +16115,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -16045,6 +16147,9 @@
           "CreatureState.TrainingSpellSlot",
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "DoorState.Health",
@@ -16274,7 +16379,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 869,
+        "methods": 870,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -16934,7 +17039,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 401,
+        "methods": 403,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -16985,6 +17090,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -17014,6 +17120,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "FightRules.s_routeScratch",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -17218,7 +17327,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 514,
+        "methods": 516,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -17317,7 +17426,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 294,
+        "methods": 295,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -17389,6 +17498,7 @@
           "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -17439,6 +17549,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -17567,7 +17680,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 636,
+        "methods": 637,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -19185,7 +19298,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 301,
+        "methods": 303,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -19233,6 +19346,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -19258,6 +19372,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -19403,7 +19520,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 418,
+        "methods": 420,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -19506,7 +19623,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 263,
+        "methods": 265,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -19552,6 +19669,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -19577,6 +19695,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -19698,7 +19819,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 371,
+        "methods": 373,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -20860,7 +20981,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 248,
+        "methods": 250,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -20909,6 +21030,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -20936,6 +21058,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -21055,7 +21180,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 369,
+        "methods": 371,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -23433,7 +23558,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 673,
+        "methods": 675,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -23498,6 +23623,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.OldFightTick",
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
@@ -23535,6 +23661,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -23784,7 +23913,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1018,
+        "methods": 1019,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -24427,7 +24556,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 374,
+        "methods": 375,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -24503,6 +24632,7 @@
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.LinkWorld",
@@ -24554,6 +24684,9 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -24694,7 +24827,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 801,
+        "methods": 802,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -24967,7 +25100,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 401,
+        "methods": 402,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -25042,6 +25175,7 @@
           "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LinkWorld",
           "CreatureState.NameIndex",
           "CreatureState.NativeSlotTag",
@@ -25083,6 +25217,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
@@ -25242,7 +25379,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 846,
+        "methods": 847,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25520,7 +25657,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 317,
+        "methods": 319,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -25577,6 +25714,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -25607,7 +25745,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
-          "CreatureState.WhipTurnsLeft",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
@@ -25734,7 +25874,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 429,
+        "methods": 431,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -25837,7 +25977,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 300,
+        "methods": 302,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -25896,6 +26036,7 @@
           "CreatureState.LastAteTick",
           "CreatureState.LastFoodAttemptTick",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -25921,6 +26062,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
           "GateRecord.A",
@@ -26042,7 +26186,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 418,
+        "methods": 420,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -26145,7 +26289,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 236,
+        "methods": 238,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -26191,6 +26335,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -26219,6 +26364,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
@@ -26331,7 +26479,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 357,
+        "methods": 359,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -26438,7 +26586,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 526,
+        "methods": 527,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -26500,6 +26648,7 @@
           "CreatureState.IdleAction",
           "CreatureState.JobTileIndex",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
           "CreatureState.PitStateEnteredTick",
@@ -26532,6 +26681,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
@@ -26754,7 +26906,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 836,
+        "methods": 837,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -27059,7 +27211,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 430,
+        "methods": 432,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -27113,6 +27265,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
@@ -27139,6 +27292,9 @@
           "CreatureState.TrainingTargetObjectId",
           "CreatureState.Tunnel",
           "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "FunnelBuffers.Left",
           "FunnelBuffers.Right",
@@ -27337,7 +27493,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 536,
+        "methods": 538,
         "delegateCalls": 8,
         "cells": [
           "W",

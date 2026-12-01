@@ -8,13 +8,13 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 50 | 93 | 44 | 0 | 0 | 6 | 214 | 95 | 63 |
+| [Simulation core](Decisions-by-System#simulation-core) | 50 | 94 | 45 | 0 | 0 | 6 | 214 | 95 | 63 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 170 | 98 | 28 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 125 | 72 | 3 | 1 | 11 | 243 | 125 | 50 |
-| [Creatures](Decisions-by-System#creatures) | 102 | 272 | 155 | 0 | 0 | 49 | 618 | 319 | 130 |
+| [Creatures](Decisions-by-System#creatures) | 102 | 272 | 155 | 0 | 0 | 49 | 621 | 321 | 131 |
 | [Rooms](Decisions-by-System#rooms) | 73 | 165 | 86 | 1 | 0 | 34 | 637 | 291 | 126 |
 | [Combat](Decisions-by-System#combat) | 38 | 122 | 53 | 0 | 0 | 29 | 294 | 142 | 78 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 29 | 52 | 27 | 0 | 0 | 22 | 434 | 182 | 91 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 29 | 52 | 27 | 0 | 0 | 22 | 433 | 182 | 91 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 12 | 38 | 13 | 0 | 0 | 16 | 184 | 95 | 38 |
 | [Heroes](Decisions-by-System#heroes) | 9 | 25 | 11 | 0 | 0 | 6 | 53 | 34 | 7 |
 | [Computer keeper](Decisions-by-System#computer-keeper) | 11 | 38 | 17 | 0 | 0 | 3 | 157 | 109 | 14 |
