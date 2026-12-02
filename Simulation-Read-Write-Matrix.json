@@ -1,6 +1,6 @@
 {
   "files": 505,
-  "methods": 3363,
+  "methods": 3365,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 851,
+        "methods": 854,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -128,7 +128,6 @@
           "CreatureState.JustDropped",
           "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
-          "CreatureState.LastAteTick",
           "CreatureState.LastPosZ",
           "CreatureState.LastSlapTick",
           "CreatureState.LastTaskKind",
@@ -468,7 +467,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1219,
+        "methods": 1222,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -12196,7 +12195,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1107,
+        "methods": 1108,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -12650,7 +12649,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1469,
+        "methods": 1470,
         "delegateCalls": 28,
         "cells": [
           "W",
