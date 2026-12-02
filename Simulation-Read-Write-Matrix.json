@@ -1,6 +1,6 @@
 {
-  "files": 501,
-  "methods": 3341,
+  "files": 502,
+  "methods": 3343,
   "columns": [
     "Tiles",
     "Creatures",
@@ -4266,7 +4266,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1004,
+        "methods": 1006,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4754,7 +4754,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1276,
+        "methods": 1278,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -9576,7 +9576,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 78,
+        "methods": 75,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9675,7 +9675,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 78,
+        "methods": 75,
         "delegateCalls": 2,
         "cells": [
           "",
