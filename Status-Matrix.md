@@ -12,7 +12,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Navigation](Decisions-by-System#navigation) | 35 | 64 | 31 | 1 | 0 | 12 | 170 | 98 | 28 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 125 | 72 | 3 | 1 | 11 | 243 | 125 | 50 |
 | [Creatures](Decisions-by-System#creatures) | 102 | 272 | 155 | 0 | 0 | 49 | 621 | 321 | 131 |
-| [Rooms](Decisions-by-System#rooms) | 73 | 165 | 86 | 1 | 0 | 34 | 637 | 291 | 126 |
+| [Rooms](Decisions-by-System#rooms) | 73 | 165 | 86 | 1 | 0 | 34 | 637 | 288 | 129 |
 | [Combat](Decisions-by-System#combat) | 38 | 122 | 53 | 0 | 0 | 29 | 294 | 142 | 78 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 29 | 52 | 27 | 0 | 0 | 22 | 433 | 182 | 91 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 12 | 38 | 13 | 0 | 0 | 16 | 184 | 95 | 38 |
@@ -21,7 +21,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 24 | 77 | 41 | 0 | 0 | 11 | 317 | 117 | 68 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 24 | 9 | 0 | 0 | 6 | 434 | 92 | 88 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 31 | 29 | 15 | 0 | 1 | 42 | 798 | 172 | 134 |
-| [Audio](Decisions-by-System#audio) | 14 | 8 | 7 | 0 | 0 | 6 | 302 | 92 | 70 |
+| [Audio](Decisions-by-System#audio) | 14 | 8 | 7 | 0 | 0 | 6 | 302 | 90 | 72 |
 | [Data formats](Decisions-by-System#data-formats) | 14 | 23 | 10 | 0 | 0 | 10 | 156 | 40 | 26 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 30 | 55 | 19 | 0 | 0 | 24 | 472 | 133 | 83 |
 | [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 7 | 404 | 76 | 79 |
