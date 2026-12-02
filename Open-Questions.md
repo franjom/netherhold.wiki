@@ -183,7 +183,7 @@ Fights, attacks, shots, damage, experience and fleeing. System id `combat`.
 | Q335 | **If the per-creature `Resistances` table is never read, what applies resistance?** | OPEN |
 | Q345 | **Do creatures collide with each other, or share a position?** | PARTLY BUILT |
 | Q364 | **Three small unknowns in the acquisition chain** |  |
-| Q391 | **What does a worker Scout's alarm stand-down animation play?** | PARTLY ANSWERED |
+| Q391 | **What does a worker Scout's alarm stand-down look like?** | PARTLY ANSWERED |
 | Q395 | **Shot facts read short: events 0x1/0x100, Guided Bolt's homing, four process handlers, three area types** | PARTLY ANSWERED |
 | Q398 | **What the spell build approximates (ADR-0167)** | PARTLY ANSWERED |
 | Q399 | **What the status build approximates (ADR-0168)** | PARTLY ANSWERED |
