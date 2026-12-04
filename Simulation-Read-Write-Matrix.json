@@ -1,6 +1,6 @@
 {
-  "files": 505,
-  "methods": 3365,
+  "files": 506,
+  "methods": 3371,
   "columns": [
     "Tiles",
     "Creatures",
@@ -4750,7 +4750,7 @@
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
-          "WorldState.TortureSoundGate",
+          "WorldState.TortureDetails",
           "WorldState.TremorSlots",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -11087,7 +11087,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 256,
+        "methods": 257,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -11321,7 +11321,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 639,
+        "methods": 640,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -25180,7 +25180,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 404,
+        "methods": 431,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -25255,6 +25255,8 @@
           "CreatureState.HypnotisedCreatureId",
           "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
+          "CreatureState.LastPosX",
+          "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
           "CreatureState.LateChooserOwnsArt",
           "CreatureState.LinkWorld",
@@ -25397,6 +25399,7 @@
           "CreatureState.DeathUncounted",
           "CreatureState.DieInstantly",
           "CreatureState.FrozenTicks",
+          "CreatureState.HeldPlaceStamp",
           "CreatureState.Id",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
@@ -25436,10 +25439,13 @@
           "SimulationContext.Tick",
           "TileState.OwnerPlayerId",
           "TileState.PrisonDoor",
+          "TileState.RoomKickedTick",
           "TileState.RoomRuined",
+          "TileState.RoomSizeChangedTick",
           "TileState.SlabOrder",
           "TileState.TerrainId",
           "TriggerState._worldOptions",
+          "ViewEffectRequest.Amount",
           "WorldState.CreatureSlots",
           "WorldState.CurrentTick",
           "WorldState.Height",
@@ -25460,7 +25466,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 849,
+        "methods": 862,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25498,8 +25504,6 @@
           "CreatureState.HeldPlaceStamp",
           "CreatureState.IsMercenary",
           "CreatureState.IsTool",
-          "CreatureState.LastPosX",
-          "CreatureState.LastPosY",
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.PartyId",
@@ -25709,7 +25713,6 @@
           "TriggerTree.Parties",
           "TriggerTree._actions",
           "TriggerTree._conditions",
-          "ViewEffectRequest.Amount",
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.GameMode",
           "WorldState.RoomConstructionRandom",
