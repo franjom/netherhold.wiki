@@ -9745,7 +9745,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 47,
+        "methods": 66,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9755,7 +9755,7 @@
           "",
           "",
           "",
-          "",
+          "R",
           "",
           "W",
           "R",
@@ -9785,17 +9785,19 @@
         "reads": [
           "CreatureState.CreatureTypeId",
           "CreatureState.Id",
+          "CreatureState.OwnerPlayerId",
           "CreatureState.UtilityNewState",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
           "SimulationContext.IdleActionsPolledThisTick",
-          "SimulationContext.Tick"
+          "SimulationContext.Tick",
+          "ViewEffectRequest.Amount"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 47,
+        "methods": 66,
         "delegateCalls": 2,
         "cells": [
           "",
@@ -9805,7 +9807,7 @@
           "",
           "",
           "",
-          "",
+          "R",
           "",
           "W",
           "R",
