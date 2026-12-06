@@ -10,8 +10,8 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [Simulation core](Decisions-by-System#simulation-core) | 50 | 95 | 45 | 0 | 0 | 7 | 215 | 94 | 65 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 66 | 31 | 1 | 0 | 13 | 170 | 97 | 29 |
-| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 125 | 72 | 3 | 1 | 13 | 243 | 124 | 51 |
-| [Creatures](Decisions-by-System#creatures) | 104 | 273 | 155 | 0 | 0 | 53 | 626 | 320 | 141 |
+| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 48 | 125 | 72 | 3 | 1 | 14 | 245 | 124 | 51 |
+| [Creatures](Decisions-by-System#creatures) | 104 | 273 | 155 | 0 | 0 | 55 | 626 | 320 | 141 |
 | [Rooms](Decisions-by-System#rooms) | 74 | 167 | 86 | 1 | 0 | 35 | 639 | 287 | 134 |
 | [Combat](Decisions-by-System#combat) | 38 | 122 | 53 | 0 | 0 | 31 | 295 | 141 | 81 |
 | [Keeper spells](Decisions-by-System#keeper-spells) | 29 | 52 | 27 | 0 | 0 | 28 | 437 | 180 | 98 |
@@ -20,7 +20,7 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 | [Computer keeper](Decisions-by-System#computer-keeper) | 12 | 38 | 17 | 0 | 0 | 3 | 157 | 108 | 17 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 24 | 77 | 41 | 0 | 0 | 13 | 318 | 116 | 71 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 10 | 434 | 91 | 91 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 32 | 29 | 15 | 0 | 1 | 46 | 801 | 172 | 139 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 32 | 29 | 15 | 0 | 1 | 47 | 803 | 172 | 139 |
 | [Audio](Decisions-by-System#audio) | 15 | 8 | 7 | 0 | 0 | 7 | 332 | 94 | 83 |
 | [Data formats](Decisions-by-System#data-formats) | 14 | 23 | 10 | 0 | 0 | 10 | 156 | 40 | 27 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 30 | 55 | 19 | 0 | 0 | 25 | 472 | 133 | 88 |

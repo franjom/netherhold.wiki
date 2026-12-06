@@ -1,6 +1,6 @@
 {
   "files": 506,
-  "methods": 3371,
+  "methods": 3378,
   "columns": [
     "Tiles",
     "Creatures",
@@ -6451,7 +6451,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 427,
+        "methods": 428,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -6706,7 +6706,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 528,
+        "methods": 529,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7751,7 +7751,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 470,
+        "methods": 471,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -8027,7 +8027,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 911,
+        "methods": 912,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -12986,7 +12986,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 600,
+        "methods": 604,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -13312,7 +13312,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1046,
+        "methods": 1050,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -16741,7 +16741,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 218,
+        "methods": 223,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -16869,7 +16869,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 346,
+        "methods": 351,
         "delegateCalls": 4,
         "cells": [
           "W",
