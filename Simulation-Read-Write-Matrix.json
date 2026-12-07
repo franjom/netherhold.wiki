@@ -1,6 +1,6 @@
 {
   "files": 510,
-  "methods": 3402,
+  "methods": 3408,
   "columns": [
     "Tiles",
     "Creatures",
@@ -1411,7 +1411,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 298,
+        "methods": 301,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1580,7 +1580,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 298,
+        "methods": 301,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -2851,7 +2851,7 @@
         "PrisonSwitchSystem.Execute"
       ],
       "core": {
-        "methods": 102,
+        "methods": 105,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -2917,7 +2917,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 102,
+        "methods": 105,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -3114,7 +3114,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 286,
+        "methods": 287,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3205,6 +3205,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.RoomRuined",
+          "TileState.SlabOrder",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
           "WorldState._navStamps",
@@ -3657,7 +3658,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 695,
+        "methods": 698,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -4022,7 +4023,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1105,
+        "methods": 1108,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -4391,7 +4392,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1050,
+        "methods": 1053,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4891,7 +4892,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1322,
+        "methods": 1325,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5550,7 +5551,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 519,
+        "methods": 520,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -5622,6 +5623,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState._navStamps",
           "WorldSteering.PlatformRoutingGrid._owner",
           "WorldSteering._cryptScratch",
@@ -10143,7 +10145,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 404,
+        "methods": 405,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10222,6 +10224,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._navStamps",
           "WorldSteering.PlatformRoutingGrid._owner",
@@ -10467,7 +10470,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 448,
+        "methods": 449,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -10552,6 +10555,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -10797,7 +10801,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 430,
+        "methods": 431,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10882,6 +10886,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -14549,7 +14554,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 307,
+        "methods": 308,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -14788,6 +14793,7 @@
           "SimulationContext.Tick",
           "TileState.Flags",
           "TileState.OwnerPlayerId",
+          "TileState.SlabOrder",
           "TileState.TerrainId",
           "TriggerState._worldOptions",
           "WorldState.CreatureSlots",
@@ -15804,7 +15810,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 307,
+        "methods": 308,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16043,6 +16049,7 @@
           "SimulationContext.Tick",
           "TileState.Flags",
           "TileState.OwnerPlayerId",
+          "TileState.SlabOrder",
           "TileState.TerrainId",
           "TriggerState._worldOptions",
           "WorldState.CreatureSlots",
@@ -17237,7 +17244,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 277,
+        "methods": 278,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -17320,6 +17327,7 @@
           "StructureBlocks._portalCentres",
           "TileState.RoomRuined",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -17732,7 +17740,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 307,
+        "methods": 308,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -17971,6 +17979,7 @@
           "SimulationContext.Tick",
           "TileState.Flags",
           "TileState.OwnerPlayerId",
+          "TileState.SlabOrder",
           "TileState.TerrainId",
           "TriggerState._worldOptions",
           "WorldState.CreatureSlots",
@@ -18278,7 +18287,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 253,
+        "methods": 254,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -18371,6 +18380,7 @@
           "StructureBlocks._portalCentres",
           "TileState.RoomRuined",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
           "WorldState._navStamps",
@@ -18832,7 +18842,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 206,
+        "methods": 207,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -18934,6 +18944,7 @@
           "TileState.OwnerPlayerId",
           "TileState.RoomRuined",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "TileState.TerrainId",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
@@ -19854,7 +19865,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 424,
+        "methods": 425,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -19936,6 +19947,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -20337,7 +20349,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 231,
+        "methods": 232,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -20418,6 +20430,7 @@
           "StructureBlocks._portalCentres",
           "TileState.RoomRuined",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._navStamps",
           "WorldState._objects",
@@ -21524,7 +21537,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 375,
+        "methods": 376,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -21609,6 +21622,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -21860,7 +21874,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 251,
+        "methods": 252,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -21959,6 +21973,7 @@
           "TileState.Flags",
           "TileState.GoldHeld",
           "TileState.OwnerPlayerId",
+          "TileState.SlabOrder",
           "TileState.TerrainId",
           "TriggerExecutor.ViewRequested",
           "TriggerState._worldOptions",
@@ -21978,7 +21993,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 251,
+        "methods": 252,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -24529,7 +24544,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 303,
+        "methods": 306,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -24693,7 +24708,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 303,
+        "methods": 306,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25471,7 +25486,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 461,
+        "methods": 464,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -25760,7 +25775,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 882,
+        "methods": 885,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -26038,7 +26053,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 350,
+        "methods": 353,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -26257,7 +26272,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 460,
+        "methods": 463,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -26864,7 +26879,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 379,
+        "methods": 380,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -26949,6 +26964,7 @@
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
+          "TileState.SlabOrder",
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
@@ -28013,7 +28029,7 @@
     },
     {
       "name": "WorldSteering.Refresh",
-      "methods": 177,
+      "methods": 178,
       "rows": [
         1,
         3,
