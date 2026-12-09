@@ -1,6 +1,6 @@
 {
   "files": 511,
-  "methods": 3408,
+  "methods": 3413,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 864,
+        "methods": 869,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -277,6 +277,7 @@
           "RoomIndex.s_visited",
           "RoomInstance.WallSlots",
           "SimulationContext.IdleActionsPolledThisTick",
+          "SimulationContext.LandedThisTick",
           "SimulationContext.LandingDueThisTick",
           "SteeringBody.IgnoreBlocker",
           "SteeringBody.IsBlocker",
@@ -469,7 +470,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1242,
+        "methods": 1249,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -1116,7 +1117,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 864,
+        "methods": 866,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -2304,7 +2305,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1004,
+        "methods": 1006,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -4023,7 +4024,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1108,
+        "methods": 1110,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -4645,6 +4646,7 @@
           "SimulationContext.CreaturesUpdatedThisTick",
           "SimulationContext.IdleActionsAdvancedThisTick",
           "SimulationContext.IdleActionsPolledThisTick",
+          "SimulationContext.LandedThisTick",
           "SimulationContext.LandingDueThisTick",
           "SimulationContext.PossessedExcavationsAdvancedThisTick",
           "SimulationContext.PossessedExcavationsPolledThisTick",
@@ -4892,7 +4894,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1325,
+        "methods": 1327,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5096,7 +5098,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 210,
+        "methods": 215,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5104,7 +5106,7 @@
           "R",
           "R",
           "",
-          "",
+          "R",
           "W",
           "R",
           "W",
@@ -5145,6 +5147,8 @@
           "CreatureState.LastPosZ",
           "CreatureState.LateChooserOwnsArt",
           "CreatureState.MeleeStampDelay",
+          "CreatureState.PhysicalVelocityX",
+          "CreatureState.PhysicalVelocityY",
           "CreatureState.PoisonTicks",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
@@ -5240,6 +5244,11 @@
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "DoorRegistry._doors",
+          "DoorState.LockMode",
+          "DoorState.PlayerId",
+          "DoorState.X",
+          "DoorState.Y",
           "PlayerFinale.Flags",
           "PlayerState.Finale",
           "PlayerState.PlayerId",
@@ -5263,13 +5272,14 @@
           "WorldState.RoomSweepCache",
           "WorldState.Width",
           "WorldState._creatures",
+          "WorldState._doors",
           "WorldState._players",
           "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 210,
+        "methods": 215,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5277,7 +5287,7 @@
           "R",
           "R",
           "",
-          "",
+          "R",
           "W",
           "R",
           "W",
@@ -6073,7 +6083,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1138,
+        "methods": 1140,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -6347,9 +6357,11 @@
           "CreatureState.LastPosZ"
         ],
         "reads": [
+          "CreatureState.LandingPending",
           "CreatureState.PosZ",
           "CreatureState._posX",
-          "CreatureState._posY"
+          "CreatureState._posY",
+          "SimulationContext.LandedThisTick"
         ],
         "systemOwnedWrites": []
       },
@@ -7563,7 +7575,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 983,
+        "methods": 984,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -8158,7 +8170,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 933,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -8804,7 +8816,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1094,
+        "methods": 1096,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -9470,7 +9482,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1016,
+        "methods": 1018,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -11468,7 +11480,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 657,
+        "methods": 659,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12047,7 +12059,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1035,
+        "methods": 1037,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -12804,7 +12816,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1487,
+        "methods": 1488,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -13467,7 +13479,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1073,
+        "methods": 1075,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -14159,7 +14171,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1098,
+        "methods": 1100,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -14812,7 +14824,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 658,
+        "methods": 660,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -15551,7 +15563,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 940,
+        "methods": 942,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -16068,7 +16080,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 658,
+        "methods": 660,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -16609,7 +16621,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 893,
+        "methods": 895,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -17998,7 +18010,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 658,
+        "methods": 660,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -18429,7 +18441,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 550,
+        "methods": 552,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -19141,7 +19153,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 595,
+        "methods": 597,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -20745,7 +20757,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 659,
+        "methods": 661,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -22750,7 +22762,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 550,
+        "methods": 552,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -23284,7 +23296,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 603,
+        "methods": 605,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -24290,7 +24302,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1041,
+        "methods": 1043,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25210,7 +25222,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 824,
+        "methods": 826,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -25775,7 +25787,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 885,
+        "methods": 887,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27314,7 +27326,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 858,
+        "methods": 860,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27994,7 +28006,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 555,
+      "methods": 557,
       "rows": [
         1,
         3,
