@@ -1,6 +1,6 @@
 {
-  "files": 515,
-  "methods": 3450,
+  "files": 517,
+  "methods": 3458,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 876,
+        "methods": 877,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -473,7 +473,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1256,
+        "methods": 1257,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -3237,7 +3237,7 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 208,
+        "methods": 223,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -3319,6 +3319,10 @@
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "ObjectId.Value",
+          "ObjectState.Id",
+          "ObjectState.ObjectTypeId",
+          "ObjectState.OwnerPlayerId",
           "PlayerState.AlliedWith",
           "PlayerState.PlayerId",
           "RoomInstance.Definition",
@@ -3348,6 +3352,7 @@
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
+          "WorldState._objects",
           "WorldState._players",
           "WorldState._tiles",
           "WorldSteering.PlatformRoutingGrid._owner",
@@ -3358,7 +3363,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 349,
+        "methods": 363,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -3437,7 +3442,6 @@
           "DoorState.UnderConstruction",
           "DoorState.X",
           "DoorState.Y",
-          "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "ObjectState._tileIndex",
           "PlayerState.HeartRuined",
@@ -3448,7 +3452,6 @@
           "WorldState.StructureCache",
           "WorldState._doors",
           "WorldState._navStamps",
-          "WorldState._objects",
           "WorldSteering.Profiler",
           "WorldSteering._cryptScratch",
           "WorldSteering._cryptSnapshot",
@@ -3468,7 +3471,7 @@
         "CreateImpCastSystem.Execute"
       ],
       "core": {
-        "methods": 141,
+        "methods": 142,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -3555,7 +3558,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 278,
+        "methods": 279,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -4399,7 +4402,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1063,
+        "methods": 1064,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4904,7 +4907,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1338,
+        "methods": 1339,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -9624,7 +9627,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 591,
+        "methods": 592,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -9983,7 +9986,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1025,
+        "methods": 1026,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -23816,7 +23819,7 @@
         "ManaRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 216,
+        "methods": 217,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -23993,7 +23996,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 612,
+        "methods": 613,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -24351,7 +24354,7 @@
         "ManaSystem.Execute"
       ],
       "core": {
-        "methods": 186,
+        "methods": 187,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -24502,7 +24505,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 186,
+        "methods": 187,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -24535,7 +24538,7 @@
         "ImpSupplySystem.Execute"
       ],
       "core": {
-        "methods": 112,
+        "methods": 113,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -24605,7 +24608,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 112,
+        "methods": 113,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -28831,6 +28834,7 @@
     "DK2.Simulation.Commands.BuildRoomCommand": "Commands in",
     "DK2.Simulation.Commands.CastSpellAtPlaceCommand": "Commands in",
     "DK2.Simulation.Commands.CastSpellOnCreatureCommand": "Commands in",
+    "DK2.Simulation.Commands.CastSpellOnObjectCommand": "Commands in",
     "DK2.Simulation.Commands.ContinueAfterResultCommand": "Commands in",
     "DK2.Simulation.Commands.CreateImpCommand": "Commands in",
     "DK2.Simulation.Commands.DismissFollowersCommand": "Commands in",
@@ -28902,6 +28906,7 @@
     "DK2.Simulation.Navigation.WorldSteering.ObjectObstacle": "Navigation",
     "DK2.Simulation.Navigation.WorldSteering.PlatformRoutingGrid": "Navigation",
     "DK2.Simulation.NullEventSink": "Events out",
+    "DK2.Simulation.ObjectId": "Commands in",
     "DK2.Simulation.ObjectState": "Objects & shots",
     "DK2.Simulation.PlayerCommand": "Commands in",
     "DK2.Simulation.PlayerFinale": "Players",
