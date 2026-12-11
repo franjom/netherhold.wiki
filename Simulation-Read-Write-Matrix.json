@@ -1,6 +1,6 @@
 {
-  "files": 517,
-  "methods": 3458,
+  "files": 518,
+  "methods": 3464,
   "columns": [
     "Tiles",
     "Creatures",
@@ -710,54 +710,73 @@
         "RescuePrioritySystem.Execute"
       ],
       "core": {
-        "methods": 11,
+        "methods": 47,
         "delegateCalls": 0,
         "cells": [
-          "",
           "R",
           "R",
-          "",
+          "R",
+          "R",
           "",
           "",
           "",
           "",
           "",
           "W",
-          "",
+          "R",
           "",
           "R",
           ""
         ],
         "hubs": [],
         "writes": [
-          "CreatureState.RescuePriorityMask"
+          "CreatureState.RescuePriorityMask",
+          "RoomIndex.Cache.Rooms",
+          "RoomIndex.Cache._byTile",
+          "RoomIndex.Cache._count",
+          "RoomIndex.Cache._database",
+          "RoomIndex.Cache._keyWrites",
+          "RoomIndex.Cache._tiles",
+          "RoomIndex.s_visited"
         ],
         "reads": [
-          "CommandIndex._all",
-          "CommandIndex._byType",
+          "CreatureState.Dk2StateId",
           "CreatureState.Id",
           "PlayerState.PlayerId",
-          "SimulationContext._commands",
+          "RoomInstance.Definition",
+          "RoomInstance.MaxX",
+          "RoomInstance.MaxY",
+          "RoomInstance.MinX",
+          "RoomInstance.MinY",
+          "RoomInstance.OwnerPlayerId",
+          "RoomInstance._tileIndices",
+          "SimulationContext._input",
+          "TileState.OwnerPlayerId",
+          "TileState.TerrainId",
+          "WorldState.Height",
+          "WorldState.RoomSweepCache",
+          "WorldState.Width",
           "WorldState._creatures",
-          "WorldState._players"
+          "WorldState._players",
+          "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 11,
+        "methods": 47,
         "delegateCalls": 0,
         "cells": [
-          "",
           "R",
           "R",
-          "",
+          "R",
+          "R",
           "",
           "",
           "",
           "",
           "",
           "W",
-          "",
+          "R",
           "",
           "R",
           ""
@@ -3237,7 +3256,7 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 223,
+        "methods": 227,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -3363,7 +3382,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 363,
+        "methods": 367,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -28860,6 +28879,7 @@
     "DK2.Simulation.Commands.SellRoomCommand": "Commands in",
     "DK2.Simulation.Commands.SetAllianceCommand": "Commands in",
     "DK2.Simulation.Commands.SetCreepingCommand": "Commands in",
+    "DK2.Simulation.Commands.SetKeeperRescuePriorityCommand": "Commands in",
     "DK2.Simulation.Commands.SetRescuePriorityCommand": "Commands in",
     "DK2.Simulation.Commands.SetSniperModeCommand": "Commands in",
     "DK2.Simulation.Commands.SkipCameraPathCommand": "Commands in",
@@ -29075,6 +29095,7 @@
       "column": "Caches & scratch",
       "writers": [
         1,
+        2,
         3,
         5,
         6,

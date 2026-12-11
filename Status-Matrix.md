@@ -8,19 +8,19 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 50 | 97 | 47 | 0 | 0 | 7 | 396 | 103 | 74 |
+| [Simulation core](Decisions-by-System#simulation-core) | 50 | 97 | 47 | 0 | 0 | 7 | 396 | 106 | 71 |
 | [Navigation](Decisions-by-System#navigation) | 35 | 67 | 33 | 1 | 0 | 13 | 194 | 97 | 31 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 49 | 125 | 72 | 3 | 1 | 14 | 264 | 125 | 57 |
-| [Creatures](Decisions-by-System#creatures) | 107 | 274 | 155 | 0 | 0 | 57 | 677 | 327 | 155 |
+| [Creatures](Decisions-by-System#creatures) | 107 | 274 | 155 | 0 | 0 | 57 | 677 | 328 | 154 |
 | [Rooms](Decisions-by-System#rooms) | 76 | 168 | 88 | 1 | 0 | 36 | 678 | 294 | 147 |
 | [Combat](Decisions-by-System#combat) | 39 | 122 | 53 | 0 | 0 | 32 | 339 | 148 | 85 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 32 | 54 | 28 | 0 | 0 | 29 | 456 | 181 | 108 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 32 | 54 | 28 | 0 | 0 | 29 | 457 | 182 | 107 |
 | [Doors and traps](Decisions-by-System#doors-and-traps) | 14 | 38 | 13 | 0 | 0 | 17 | 209 | 98 | 41 |
 | [Heroes](Decisions-by-System#heroes) | 10 | 25 | 11 | 0 | 0 | 7 | 58 | 35 | 9 |
-| [Computer keeper](Decisions-by-System#computer-keeper) | 12 | 38 | 17 | 0 | 0 | 3 | 169 | 108 | 24 |
+| [Computer keeper](Decisions-by-System#computer-keeper) | 12 | 38 | 17 | 0 | 0 | 3 | 169 | 109 | 23 |
 | [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 27 | 77 | 41 | 0 | 0 | 15 | 371 | 128 | 75 |
 | [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 10 | 441 | 90 | 93 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 33 | 29 | 15 | 0 | 1 | 47 | 866 | 175 | 147 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 33 | 29 | 15 | 0 | 1 | 47 | 866 | 176 | 146 |
 | [Audio](Decisions-by-System#audio) | 17 | 8 | 7 | 0 | 0 | 8 | 391 | 99 | 90 |
 | [Data formats](Decisions-by-System#data-formats) | 16 | 23 | 9 | 0 | 0 | 11 | 222 | 41 | 27 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 31 | 55 | 18 | 0 | 0 | 26 | 489 | 137 | 93 |
