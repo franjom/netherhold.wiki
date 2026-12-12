@@ -1,6 +1,6 @@
 {
-  "files": 519,
-  "methods": 3475,
+  "files": 523,
+  "methods": 3485,
   "columns": [
     "Tiles",
     "Creatures",
@@ -253,6 +253,7 @@
           "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
@@ -475,7 +476,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1259,
+        "methods": 1266,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -553,6 +554,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -655,6 +657,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -797,7 +801,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 555,
+        "methods": 562,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -975,6 +979,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -990,6 +995,7 @@
           "PlayerState.LastPaydayTick",
           "PlayerState.Mana",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PlayerState.TerrainManaGainCapBonus",
@@ -1099,6 +1105,8 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerMessageQueue.Entries",
           "PlayerState.AlliedWith",
           "PlayerState.CreaturePoolDrawn",
@@ -1144,7 +1152,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 873,
+        "methods": 880,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -1439,7 +1447,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 301,
+        "methods": 308,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1491,12 +1499,14 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.Availabilities",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -1572,6 +1582,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerMessageQueue.Entries",
           "PlayerState.PlayerId",
           "PlayerState.Status",
@@ -1609,7 +1621,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 301,
+        "methods": 308,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1642,7 +1654,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 310,
+        "methods": 317,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1695,10 +1707,12 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerState.Availabilities",
+          "PlayerState.OwnedArea",
           "PlayerState.Statistics",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
@@ -1798,6 +1812,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -1832,7 +1848,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 310,
+        "methods": 317,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -2336,7 +2352,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1010,
+        "methods": 1017,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -2426,6 +2442,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -2448,6 +2465,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -2575,6 +2593,8 @@
           "KillTally._3",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -4079,7 +4099,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1117,
+        "methods": 1124,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -4163,6 +4183,7 @@
           "ObjectState.ChickenScale",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -4179,6 +4200,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -4298,6 +4320,8 @@
           "KillTally._3",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -4449,7 +4473,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1063,
+        "methods": 1070,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4658,6 +4682,7 @@
           "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState.TortureChairPulse",
           "ObjectState._carriedByCreatureId",
@@ -4682,6 +4707,7 @@
           "PlayerState.LastPaydayTick",
           "PlayerState.Mana",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PlayerState.TerrainManaGainCapBonus",
@@ -4875,6 +4901,8 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerMessageQueue.Entries",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
@@ -4954,7 +4982,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1338,
+        "methods": 1345,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5723,7 +5751,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 840,
+        "methods": 847,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5863,6 +5891,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.RoomExtraPoints",
@@ -5876,6 +5905,7 @@
           "PlayerState.HeartHealth",
           "PlayerState.HeartLastAttackerPlayerId",
           "PlayerState.KilledByPlayerId",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "PossessedMeleeState.AnimationComplete",
@@ -6077,6 +6107,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
           "PlayerState.HeartRuined",
@@ -6150,7 +6182,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1148,
+        "methods": 1155,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -6735,7 +6767,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 688,
+        "methods": 695,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -6851,6 +6883,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -6873,6 +6906,7 @@
           "PlayerState.CameraPathEndTick",
           "PlayerState.GraveyardWantedPosted",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -7040,6 +7074,8 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -8120,7 +8156,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 986,
+        "methods": 993,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -8216,6 +8252,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -8235,6 +8272,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -8362,6 +8400,8 @@
           "ObjectState.Id",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -8720,7 +8760,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 937,
+        "methods": 944,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -8817,6 +8857,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.AtVerdict",
@@ -8835,6 +8876,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -8959,6 +9001,8 @@
           "KillTally._3",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -9368,7 +9412,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1105,
+        "methods": 1112,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -9461,6 +9505,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -9482,6 +9527,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -9612,6 +9658,8 @@
           "KillTally._3",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -10039,7 +10087,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1026,
+        "methods": 1033,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10120,6 +10168,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -10137,6 +10186,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -10256,6 +10306,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -12042,7 +12094,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 667,
+        "methods": 674,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12103,6 +12155,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -12120,6 +12173,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -12221,6 +12275,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -12621,7 +12677,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1039,
+        "methods": 1046,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -12715,6 +12771,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -12736,6 +12793,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -12851,6 +12909,8 @@
           "ObjectState.Id",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -12923,7 +12983,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1130,
+        "methods": 1133,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -13104,8 +13164,10 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
+          "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
           "ObjectState.ChickenScared",
+          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
@@ -13115,6 +13177,7 @@
           "ObjectState.ProcessState",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.ThingsResearched",
@@ -13383,7 +13446,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1501,
+        "methods": 1508,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -13456,9 +13519,7 @@
           "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
-          "ObjectState.ChickenCanEscape",
           "ObjectState.GoldHeld",
-          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.PosZ",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
@@ -13476,6 +13537,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.CameraPathEndTick",
           "PlayerState.HeroesDestroyed",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -13580,6 +13642,8 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -14048,7 +14112,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1078,
+        "methods": 1085,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -14143,6 +14207,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -14167,6 +14232,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -14299,6 +14365,8 @@
           "ObjectState.Id",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -14370,7 +14438,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 801,
+        "methods": 808,
         "delegateCalls": 12,
         "cells": [
           "W",
@@ -14513,6 +14581,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.RoomExtraPoints",
@@ -14522,6 +14591,7 @@
           "PlayerState.Availabilities",
           "PlayerState.GoldMined",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "ReinforcementActionState.AnimationComplete",
@@ -14680,6 +14750,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerMessageQueue.Entries",
           "PlayerState.AlliedWith",
           "PlayerState.PlayerId",
@@ -14742,7 +14814,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1101,
+        "methods": 1108,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -15398,7 +15470,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 667,
+        "methods": 674,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -15449,6 +15521,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -15463,6 +15536,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -15564,6 +15638,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -16139,7 +16215,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 949,
+        "methods": 956,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -16207,6 +16283,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -16221,6 +16298,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -16339,6 +16417,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -16662,7 +16742,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 667,
+        "methods": 674,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -16713,6 +16793,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -16727,6 +16808,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -16828,6 +16910,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -17201,7 +17285,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 896,
+        "methods": 903,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -17295,6 +17379,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -17314,6 +17399,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -17446,6 +17532,8 @@
           "KillTally._3",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -17513,7 +17601,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 228,
+        "methods": 231,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -17563,6 +17651,7 @@
           "ObjectState.ProcessDeadline",
           "ObjectState.ProcessEnding",
           "ObjectState.ProcessState",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState.TimerTicks",
           "ObjectState._tileIndex",
@@ -17644,7 +17733,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 357,
+        "methods": 360,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -18597,7 +18686,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 667,
+        "methods": 674,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -18648,6 +18737,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -18662,6 +18752,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -18763,6 +18854,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -19073,7 +19166,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 554,
+        "methods": 561,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -19171,6 +19264,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -19195,6 +19289,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -19353,6 +19448,8 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -19915,7 +20012,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 605,
+        "methods": 612,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -19977,6 +20074,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -19994,6 +20092,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -20103,6 +20202,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -20170,13 +20271,13 @@
         "HeartDestructionSystem.Execute"
       ],
       "core": {
-        "methods": 177,
-        "delegateCalls": 2,
+        "methods": 368,
+        "delegateCalls": 6,
         "cells": [
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "",
@@ -20184,19 +20285,33 @@
           "W",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
         "hubs": [],
         "writes": [
+          "CreatureState.AttackAbnormalTargets",
+          "CreatureState.AttackRangeSquared",
+          "CreatureState.AttackType",
+          "CreatureState.AttackingId",
+          "CreatureState.AttackingKind",
+          "CreatureState.CombatPitFighter",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Dk2StateId",
           "CreatureState.DroppedOnARoom",
           "CreatureState.DroppedTick",
+          "CreatureState.EngagedMelee",
+          "CreatureState.EngagedRanged",
+          "CreatureState.FightTargetId",
+          "CreatureState.FightTargetKind",
+          "CreatureState.FightTargetPlayerId",
+          "CreatureState.FightTargetTileIndex",
+          "CreatureState.GraveyardSlot",
           "CreatureState.Heading",
           "CreatureState.Health",
+          "CreatureState.HeldPlaceStamp",
           "CreatureState.HookCountdown",
           "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
@@ -20205,6 +20320,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PickupTick",
+          "CreatureState.PitStateEnteredTick",
           "CreatureState.PitTransportFloorHeight",
           "CreatureState.PosZ",
           "CreatureState.ReaperStateAgeTicks",
@@ -20219,8 +20335,16 @@
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "Dk2Lcg.Seed",
+          "ObjectState.AutoPlaced",
+          "ObjectState.Cell",
+          "ObjectState.ChickenCanEscape",
+          "ObjectState.ChickenScale",
+          "ObjectState.GoldHeld",
+          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
           "ObjectState.Health",
+          "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PhysicalVelocityZ",
           "ObjectState.PosX",
@@ -20228,13 +20352,23 @@
           "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._inHand",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerLevelStatistics.RoomExtraPoints",
+          "PlayerLevelStatistics.RoomsTakenOver",
+          "PlayerMessageQueue._entries",
+          "PlayerMessageQueue._nextId",
+          "PlayerState.Availabilities",
+          "PlayerState.GraveyardWantedPosted",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.Statistics",
+          "PlayerState.TerrainManaGainCapBonus",
+          "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
           "RoomIndex.Cache._count",
@@ -20258,58 +20392,119 @@
           "SteeringBody.Subpath",
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
+          "TileState.BurnTicksRemaining",
+          "TileState.CasinoParty",
+          "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
+          "TileState.ChickensGenerated",
+          "TileState.EntranceCreaturesGenerated",
+          "TileState.EntranceIdleTicks",
+          "TileState.ExploredBy",
+          "TileState.GoldHeld",
+          "TileState.HatcheryLastGeneratedTick",
+          "TileState.HatcheryStartupIntervalTicks",
+          "TileState.Health",
+          "TileState.KeptManaGain",
+          "TileState.OwnerPlayerId",
+          "TileState.PitAmbientLongTicks",
+          "TileState.PitAmbientShortTicks",
+          "TileState.PitFightSeenTick",
+          "TileState.PitPreviousStandingCount",
+          "TileState.PrisonDoor",
+          "TileState.PrisonDoorAnimationTick",
+          "TileState.RoomHealthLost",
+          "TileState.RoomKickedTick",
+          "TileState.RoomListPosition",
+          "TileState.RoomRuined",
+          "TileState.RoomSizeChangedTick",
+          "TileState.SlabOrder",
+          "TileState.StoreGoldHeading",
+          "TileState.StoreGoldLinkOrder",
+          "TileState.TaggedBy",
+          "TileState.TerrainId",
+          "TileState.WorkshopLavaBubblingTimer",
+          "TileState.WorkshopLavaSpillTimer",
+          "TileState.WorkshopSmokeTimer",
+          "TileState.WorkshopSteamTimer",
+          "WorldState.NextRoomListPosition",
+          "WorldState.NextSlabOrder",
+          "WorldState.ObjectMade",
+          "WorldState.ObjectRemoving",
           "WorldState._creaturesByOwnership",
+          "WorldState._nextObjectId",
           "WorldState._nextTileLinkOrder",
+          "WorldState._objects",
+          "Xoshiro256StarStar._s0",
+          "Xoshiro256StarStar._s1",
+          "Xoshiro256StarStar._s2",
+          "Xoshiro256StarStar._s3",
           "events"
         ],
         "reads": [
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
+          "CreatureState.HeldPlace",
+          "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
           "CreatureState.LinkWorld",
           "CreatureState.PitTransportPhase",
           "CreatureState.UtilityNewState",
+          "CreatureState._carriedByCreatureId",
           "ObjectState.Id",
-          "ObjectState.LinkWorld",
           "ObjectState.ObjectTypeId",
+          "ObjectState.ResearchKind",
+          "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.Hand",
           "PlayerState.HeartDiedTick",
           "PlayerState.HeartHealth",
           "PlayerState.HeartRuined",
           "PlayerState.KilledByPlayerId",
           "PlayerState.PlayerId",
+          "PlayerState.Status",
+          "RoomInstance.Definition",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
           "RoomInstance.MinY",
+          "RoomInstance.OwnerPlayerId",
+          "RoomInstance.TileIndices",
           "RoomInstance._tileIndices",
+          "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
           "TileState.Flags",
-          "TileState.OwnerPlayerId",
-          "TileState.TerrainId",
+          "TriggerState._worldOptions",
           "ViewEffectRequest.Amount",
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.CurrentTick",
+          "WorldState.GameMode",
+          "WorldState.HeartDefeatDisposition",
           "WorldState.Height",
+          "WorldState.LocalPlayerId",
+          "WorldState.Messages",
+          "WorldState.ObjectCreationRandom",
+          "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.RoomTilesChanged",
+          "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
-          "WorldState._objects",
           "WorldState._players",
           "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 177,
-        "delegateCalls": 2,
+        "methods": 368,
+        "delegateCalls": 6,
         "cells": [
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "",
@@ -20317,7 +20512,7 @@
           "W",
           "W",
           "R",
-          "",
+          "W",
           "",
           "W"
         ],
@@ -21492,7 +21687,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 422,
+        "methods": 429,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -21553,6 +21748,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.RoomExtraPoints",
@@ -21562,6 +21758,7 @@
           "PlayerState.Availabilities",
           "PlayerState.GoldMined",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -21649,6 +21846,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
           "PlayerState.Statistics",
           "PlayerState.Status",
@@ -21686,7 +21885,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 662,
+        "methods": 669,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -21904,7 +22103,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 226,
+        "methods": 233,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21956,9 +22155,11 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerState.Availabilities",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -22028,6 +22229,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -22055,7 +22258,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 226,
+        "methods": 233,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23470,7 +23673,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 277,
+        "methods": 284,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23522,6 +23725,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.RoomExtraPoints",
@@ -23530,6 +23734,7 @@
           "PlayerMessageQueue._nextId",
           "PlayerState.Availabilities",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -23602,6 +23807,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
           "PlayerState.Statistics",
           "PlayerState.Status",
@@ -23637,7 +23844,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 277,
+        "methods": 284,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23694,7 +23901,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 554,
+        "methods": 561,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -23792,6 +23999,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -23816,6 +24024,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.LastPaydayTick",
           "PlayerState.NextPaydayTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -23973,6 +24182,8 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
@@ -24236,7 +24447,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 613,
+        "methods": 620,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -24298,6 +24509,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -24315,6 +24527,7 @@
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -24424,6 +24637,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -24882,7 +25097,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 693,
+        "methods": 700,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25021,10 +25236,12 @@
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
           "ObjectState.Setting",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerState.Availabilities",
+          "PlayerState.OwnedArea",
           "PlayerState.Statistics",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
@@ -25181,6 +25398,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
           "PlayerState.HeartHealth",
@@ -25244,7 +25463,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1047,
+        "methods": 1054,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25498,7 +25717,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 306,
+        "methods": 313,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25550,12 +25769,14 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.Availabilities",
           "PlayerState.GraveyardWantedPosted",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -25629,6 +25850,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerMessageQueue.Entries",
           "PlayerState.KilledByPlayerId",
           "PlayerState.PlayerId",
@@ -25663,7 +25886,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 306,
+        "methods": 313,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -26173,7 +26396,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 835,
+        "methods": 842,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -26245,6 +26468,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -26259,6 +26483,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -26382,6 +26607,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -26742,7 +26969,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 894,
+        "methods": 901,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -26823,6 +27050,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -26837,6 +27065,7 @@
           "PlayerState.AlliedWith",
           "PlayerState.Availabilities",
           "PlayerState.CameraPathEndTick",
+          "PlayerState.OwnedArea",
           "PlayerState.PortalsClosed",
           "PlayerState.Status",
           "PlayerState.StatusTick",
@@ -26955,6 +27184,8 @@
           "HeroPartyState.TriggerId",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -27955,7 +28186,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 547,
+        "methods": 555,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -28081,6 +28312,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.AtVerdict",
@@ -28103,6 +28335,7 @@
           "PlayerState.HeroesDestroyed",
           "PlayerState.KeeperRefresh",
           "PlayerState.LastSackedCreatureTypeId",
+          "PlayerState.OwnedArea",
           "PlayerState.Status",
           "PlayerState.StatusTick",
           "PlayerState.TerrainManaGainCapBonus",
@@ -28224,6 +28457,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -28283,7 +28518,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 861,
+        "methods": 869,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -28587,7 +28822,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 445,
+        "methods": 452,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -28697,9 +28932,11 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerState.Availabilities",
+          "PlayerState.OwnedArea",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.Cache.Rooms",
@@ -28826,6 +29063,8 @@
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
+          "OwnedAreaBounds.Maximum",
+          "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PossessedExcavationState.OwnsClip",
@@ -28874,7 +29113,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 551,
+        "methods": 558,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -28964,7 +29203,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 559,
+      "methods": 566,
       "rows": [
         1,
         3,
@@ -29161,6 +29400,7 @@
     "DK2.Simulation.NullEventSink": "Events out",
     "DK2.Simulation.ObjectId": "Commands in",
     "DK2.Simulation.ObjectState": "Objects & shots",
+    "DK2.Simulation.OwnedAreaBounds": "Players",
     "DK2.Simulation.PlayerCommand": "Commands in",
     "DK2.Simulation.PlayerFinale": "Players",
     "DK2.Simulation.PlayerLevelStatistics": "Players",
