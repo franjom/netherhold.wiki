@@ -1,6 +1,6 @@
 {
-  "files": 518,
-  "methods": 3464,
+  "files": 519,
+  "methods": 3475,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 877,
+        "methods": 879,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -131,6 +131,8 @@
           "CreatureState.JustDropped",
           "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
+          "CreatureState.LastPosX",
+          "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
           "CreatureState.LastSlapTick",
           "CreatureState.LastTaskKind",
@@ -473,7 +475,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1257,
+        "methods": 1259,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -505,8 +507,6 @@
           "CreatureState.HeldPlaceStamp",
           "CreatureState.IsMercenary",
           "CreatureState.IsTool",
-          "CreatureState.LastPosX",
-          "CreatureState.LastPosY",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PortalEntranceTile",
           "CreatureState.ReaperHidden",
@@ -563,6 +563,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -1019,6 +1020,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -1507,6 +1509,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.ExploredBy",
           "TileState.Flags",
@@ -1724,6 +1727,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.ExploredBy",
           "TileState.Flags",
@@ -2018,7 +2022,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 535,
+        "methods": 537,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2150,6 +2154,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.ChickenScale",
           "ObjectState.LinkWorld",
+          "ObjectState.Setting",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "RoomIndex.Cache.Rooms",
@@ -2290,6 +2295,7 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
+          "TileState.CasinoSetting",
           "TileState.OwnerPlayerId",
           "TileState.RoomListPosition",
           "TileState.RoomRuined",
@@ -2330,7 +2336,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1008,
+        "methods": 1010,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -2457,6 +2463,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -2802,65 +2809,85 @@
         "CasinoLeverSystem.Execute"
       ],
       "core": {
-        "methods": 19,
+        "methods": 52,
         "delegateCalls": 0,
         "cells": [
+          "R",
           "",
           "",
-          "",
-          "",
+          "W",
           "W",
           "",
           "",
           "",
           "",
-          "",
+          "W",
           "R",
           "",
           "R",
-          "W"
+          ""
         ],
         "hubs": [],
         "writes": [
+          "ObjectState.Heading",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessCount",
           "ObjectState.ProcessDeadline",
           "ObjectState.ProcessState",
           "ObjectState.Setting",
-          "events"
+          "RoomIndex.Cache.Rooms",
+          "RoomIndex.Cache._byTile",
+          "RoomIndex.Cache._count",
+          "RoomIndex.Cache._database",
+          "RoomIndex.Cache._keyWrites",
+          "RoomIndex.Cache._tiles",
+          "RoomIndex.s_visited",
+          "TileState.CasinoSetting"
         ],
         "reads": [
           "CommandIndex._all",
           "CommandIndex._byType",
+          "ObjectState.AutoPlaced",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState._inHand",
           "ObjectState._tileIndex",
+          "RoomInstance.MaxX",
+          "RoomInstance.MaxY",
+          "RoomInstance.MinX",
+          "RoomInstance.MinY",
+          "RoomInstance.TileIndices",
+          "RoomInstance._tileIndices",
           "SimulationContext.Tick",
           "SimulationContext._commands",
+          "TileState.OwnerPlayerId",
+          "TileState.TerrainId",
           "WorldState.Height",
+          "WorldState.RoomSweepCache",
           "WorldState.Width",
-          "WorldState._objects"
+          "WorldState._objects",
+          "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 19,
+        "methods": 52,
         "delegateCalls": 0,
         "cells": [
+          "R",
           "",
           "",
-          "",
-          "",
+          "W",
           "W",
           "",
           "",
           "",
           "",
-          "",
+          "W",
           "R",
           "",
           "R",
-          "W"
+          ""
         ],
         "hubs": [],
         "writes": [],
@@ -4167,6 +4194,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -4421,7 +4449,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1064,
+        "methods": 1063,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4635,7 +4663,6 @@
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.CreaturesConverted",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
           "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
@@ -4713,6 +4740,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.DigTaskOutlivesWallFor",
           "TileState.EntranceCreaturesGenerated",
@@ -4926,7 +4954,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1339,
+        "methods": 1338,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5076,6 +5104,7 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.IntroducedCreatureTypes",
@@ -5694,7 +5723,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 841,
+        "methods": 840,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5836,7 +5865,6 @@
           "ObjectState.OwnerPlayerId",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.RoomExtraPoints",
           "PlayerLevelStatistics.RoomsTakenOver",
           "PlayerMessageQueue._entries",
@@ -5848,7 +5876,6 @@
           "PlayerState.HeartHealth",
           "PlayerState.HeartLastAttackerPlayerId",
           "PlayerState.KilledByPlayerId",
-          "PlayerState.Statistics",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "PossessedMeleeState.AnimationComplete",
@@ -5906,6 +5933,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.DigTaskOutlivesWallFor",
           "TileState.EntranceCreaturesGenerated",
@@ -6054,6 +6082,7 @@
           "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
+          "PlayerState.Statistics",
           "PlayerState.Status",
           "PossessedExcavationState.OwnsClip",
           "PossessedMeleeState.Active",
@@ -6121,7 +6150,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1149,
+        "methods": 1148,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -6307,6 +6336,7 @@
           "KillTally._2",
           "KillTally._3",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
@@ -6880,6 +6910,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -8214,6 +8245,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -8813,6 +8845,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -9000,7 +9033,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 668,
+        "methods": 667,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -9141,7 +9174,6 @@
           "MeshRouter._route",
           "MeshRouter._stamp",
           "NavMesh._locateCache",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.GraveyardWantedPosted",
@@ -9149,7 +9181,6 @@
           "PlayerState.HeartHealth",
           "PlayerState.HeartLastAttackerPlayerId",
           "PlayerState.KilledByPlayerId",
-          "PlayerState.Statistics",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
           "RoomIndex.Cache._count",
@@ -9337,7 +9368,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1106,
+        "methods": 1105,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -9466,6 +9497,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -9581,6 +9613,7 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
@@ -9591,6 +9624,7 @@
           "PlayerState.ItemsManufactured",
           "PlayerState.Mana",
           "PlayerState.SlapCount",
+          "PlayerState.Statistics",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
@@ -10118,6 +10152,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -12094,6 +12129,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -12707,6 +12743,7 @@
           "TileHighlightState._slots",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.Flags",
           "TileState.HatcheryLastGeneratedTick",
@@ -12886,7 +12923,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1129,
+        "methods": 1130,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -13243,7 +13280,6 @@
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.PosZ",
-          "ObjectState.Setting",
           "ObjectState.TimerTicks",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
@@ -13289,6 +13325,7 @@
           "StructureBlocks._blocked",
           "TempleSacrificeState.AnchorTileIndex",
           "TempleSacrificeState.OwnerPlayerId",
+          "TileState.CasinoSetting",
           "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.RoomKickedTick",
@@ -13346,7 +13383,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1500,
+        "methods": 1501,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -13447,6 +13484,7 @@
           "RoomIndex.s_wanted",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -14144,6 +14182,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -14522,6 +14561,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.DigTaskOutlivesWallFor",
           "TileState.EntranceCreaturesGenerated",
@@ -15432,6 +15472,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -15725,7 +15766,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 545,
+        "methods": 544,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -15918,7 +15959,6 @@
           "ObjectState.Wear",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.EnemyCreaturesKilled",
           "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.OwnCreaturesKilled",
@@ -16099,7 +16139,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 950,
+        "methods": 949,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -16196,6 +16236,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -16299,6 +16340,7 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
@@ -16694,6 +16736,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -16841,7 +16884,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 443,
+        "methods": 442,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -16960,7 +17003,6 @@
           "ObjectState.TileLink",
           "ObjectState.Wear",
           "ObjectState._tileIndex",
-          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
           "PlayerState.GraveyardWantedPosted",
@@ -16970,7 +17012,6 @@
           "PlayerState.KilledByPlayerId",
           "PlayerState.Mana",
           "PlayerState.OneShotManaSpent",
-          "PlayerState.Statistics",
           "PlayerState.TrapNoManaMessageAt",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -17160,7 +17201,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 897,
+        "methods": 896,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -17288,6 +17329,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -17405,6 +17447,7 @@
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "PlayerLevelStatistics.CreaturesConverted",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.KillsByVictimOwner",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.OwnCreaturesKilled",
@@ -17415,6 +17458,7 @@
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.SlapCount",
+          "PlayerState.Statistics",
           "RoomInstance.OwnerPlayerId",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
@@ -18627,6 +18671,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -19181,6 +19226,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -19690,7 +19736,7 @@
         "CreatureRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 208,
+        "methods": 210,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -19833,9 +19879,11 @@
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
           "CreatureState.DeathUncounted",
+          "CreatureState.DroppedTick",
           "CreatureState.FrozenTicks",
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.Id",
+          "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
           "CreatureState.UtilityNewState",
@@ -19846,6 +19894,8 @@
           "ObjectState.ObjectTypeId",
           "ObjectState._inHand",
           "PlayerState.CreaturePoolDrawn",
+          "PlayerState.HeartDiedTick",
+          "PlayerState.HeartHealth",
           "PlayerState.PlayerId",
           "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
@@ -19865,7 +19915,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 604,
+        "methods": 605,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -19960,6 +20010,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -20113,6 +20164,172 @@
     {
       "number": 61,
       "phase": "ThingPass",
+      "name": "HeartDestructionSystem",
+      "kind": "system",
+      "entries": [
+        "HeartDestructionSystem.Execute"
+      ],
+      "core": {
+        "methods": 177,
+        "delegateCalls": 2,
+        "cells": [
+          "W",
+          "W",
+          "W",
+          "R",
+          "W",
+          "",
+          "",
+          "R",
+          "W",
+          "W",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [
+          "CreatureState.CorpseSuppressed",
+          "CreatureState.CreationVelocityZ",
+          "CreatureState.Dk2StateId",
+          "CreatureState.DroppedOnARoom",
+          "CreatureState.DroppedTick",
+          "CreatureState.Heading",
+          "CreatureState.Health",
+          "CreatureState.HookCountdown",
+          "CreatureState.LandingDropperPlayerId",
+          "CreatureState.LandingPending",
+          "CreatureState.LastPosX",
+          "CreatureState.LastPosY",
+          "CreatureState.LastPosZ",
+          "CreatureState.OwnerPlayerId",
+          "CreatureState.PickupTick",
+          "CreatureState.PitTransportFloorHeight",
+          "CreatureState.PosZ",
+          "CreatureState.ReaperStateAgeTicks",
+          "CreatureState.RouteOptions",
+          "CreatureState.SecretDoorTask",
+          "CreatureState.StateBeforeUtilityState",
+          "CreatureState.StateEnteredTick",
+          "CreatureState.TargetTileIndex",
+          "CreatureState.TargetWork",
+          "CreatureState.TileLink",
+          "CreatureState.WorkSlot",
+          "CreatureState._inHand",
+          "CreatureState._posX",
+          "CreatureState._posY",
+          "ObjectState.Heading",
+          "ObjectState.Health",
+          "ObjectState.OwnerPlayerId",
+          "ObjectState.PhysicalVelocityZ",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
+          "ObjectState.PosZ",
+          "ObjectState.ProcessAgeTicks",
+          "ObjectState.ProcessState",
+          "ObjectState.TileLink",
+          "ObjectState._inHand",
+          "ObjectState._tileIndex",
+          "PlayerLevelStatistics.DungeonHeartsDestroyed",
+          "PlayerState.LastPaydayTick",
+          "PlayerState.NextPaydayTick",
+          "PlayerState.Statistics",
+          "RoomIndex.Cache.Rooms",
+          "RoomIndex.Cache._byTile",
+          "RoomIndex.Cache._count",
+          "RoomIndex.Cache._database",
+          "RoomIndex.Cache._keyWrites",
+          "RoomIndex.Cache._tiles",
+          "RoomIndex.s_visited",
+          "SimulationContext.LandingDueThisTick",
+          "SteeringBody.PathBufferCount",
+          "SteeringBody.PathFinished",
+          "SteeringBody.PathFlags",
+          "SteeringBody.PathLastProgress",
+          "SteeringBody.PathStuckBuffer",
+          "SteeringBody.PathSubpathDist",
+          "SteeringBody.PathTailDist",
+          "SteeringBody.PathTargetPos",
+          "SteeringBody.PathTotalCount",
+          "SteeringBody.PathTotalDist",
+          "SteeringBody.Pos",
+          "SteeringBody.Segment",
+          "SteeringBody.Subpath",
+          "SteeringBody.SubpathIndex",
+          "SteeringBody.Vel",
+          "WorldState._creaturesByOwnership",
+          "WorldState._nextTileLinkOrder",
+          "events"
+        ],
+        "reads": [
+          "CreatureState.Body",
+          "CreatureState.CreatureTypeId",
+          "CreatureState.Id",
+          "CreatureState.LinkWorld",
+          "CreatureState.PitTransportPhase",
+          "CreatureState.UtilityNewState",
+          "ObjectState.Id",
+          "ObjectState.LinkWorld",
+          "ObjectState.ObjectTypeId",
+          "ObjectState._carriedByCreatureId",
+          "PlayerState.Hand",
+          "PlayerState.HeartDiedTick",
+          "PlayerState.HeartHealth",
+          "PlayerState.HeartRuined",
+          "PlayerState.KilledByPlayerId",
+          "PlayerState.PlayerId",
+          "RoomInstance.MaxX",
+          "RoomInstance.MaxY",
+          "RoomInstance.MinX",
+          "RoomInstance.MinY",
+          "RoomInstance._tileIndices",
+          "SimulationContext.IdleActionsPolledThisTick",
+          "SimulationContext.Tick",
+          "TileState.Flags",
+          "TileState.OwnerPlayerId",
+          "TileState.TerrainId",
+          "ViewEffectRequest.Amount",
+          "WorldState.ActivePlayerOrderSlots",
+          "WorldState.CurrentTick",
+          "WorldState.Height",
+          "WorldState.RoomSweepCache",
+          "WorldState.Width",
+          "WorldState._creatures",
+          "WorldState._objects",
+          "WorldState._players",
+          "WorldState._tiles"
+        ],
+        "systemOwnedWrites": []
+      },
+      "throughHubs": {
+        "methods": 177,
+        "delegateCalls": 2,
+        "cells": [
+          "W",
+          "W",
+          "W",
+          "R",
+          "W",
+          "",
+          "",
+          "R",
+          "W",
+          "W",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [],
+        "reads": [],
+        "systemOwnedWrites": []
+      }
+    },
+    {
+      "number": 62,
+      "phase": "ThingPass",
       "name": "TrapRemovalSystem",
       "kind": "system",
       "entries": [
@@ -20188,7 +20405,7 @@
       }
     },
     {
-      "number": 62,
+      "number": 63,
       "phase": "ThingPass",
       "name": "DoorRemovalSystem",
       "kind": "system",
@@ -20267,7 +20484,7 @@
       }
     },
     {
-      "number": 63,
+      "number": 64,
       "phase": "ThingPass",
       "name": "ReaperRemovalSystem",
       "kind": "system",
@@ -20357,7 +20574,7 @@
       }
     },
     {
-      "number": 64,
+      "number": 65,
       "phase": "ThingPass",
       "name": "CallToArmsSystem",
       "kind": "system",
@@ -20684,7 +20901,7 @@
       }
     },
     {
-      "number": 65,
+      "number": 66,
       "phase": "ThingPass",
       "name": "ChickenSystem",
       "kind": "system",
@@ -20982,7 +21199,7 @@
       }
     },
     {
-      "number": 66,
+      "number": 67,
       "phase": "ThingPass",
       "name": "FogOfWarSystem",
       "kind": "system",
@@ -21170,7 +21387,7 @@
       }
     },
     {
-      "number": 67,
+      "number": 68,
       "phase": "ThingPass",
       "name": "WalkOverGoldSystem",
       "kind": "system",
@@ -21267,7 +21484,7 @@
       }
     },
     {
-      "number": 68,
+      "number": 69,
       "phase": "Work",
       "name": "TileWorkSystem",
       "kind": "system",
@@ -21357,6 +21574,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.DigTaskOutlivesWallFor",
           "TileState.EntranceCreaturesGenerated",
@@ -21678,7 +21896,7 @@
       }
     },
     {
-      "number": 69,
+      "number": 70,
       "phase": "Work",
       "name": "BridgeBurnSystem",
       "kind": "system",
@@ -21753,6 +21971,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.Flags",
           "TileState.GoldHeld",
@@ -21861,7 +22080,7 @@
       }
     },
     {
-      "number": 70,
+      "number": 71,
       "phase": "RoomTicks",
       "name": "RoomTickSystem",
       "kind": "system",
@@ -21941,11 +22160,11 @@
       }
     },
     {
-      "number": 71,
+      "number": 72,
       "phase": "RoomTicks",
       "name": "StoreSweepSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "StoreSweepSystem.BeginTurn",
         "StoreSweepSystem.Applies",
@@ -22047,11 +22266,11 @@
       }
     },
     {
-      "number": 72,
+      "number": 73,
       "phase": "RoomTicks",
       "name": "HeartDefenceSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "HeartDefenceSystem.BeginTurn",
         "HeartDefenceSystem.Applies",
@@ -22360,11 +22579,11 @@
       }
     },
     {
-      "number": 73,
+      "number": 74,
       "phase": "RoomTicks",
       "name": "HeartFrameStep",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "HeartFrameStep.Applies",
@@ -22458,11 +22677,11 @@
       }
     },
     {
-      "number": 74,
+      "number": 75,
       "phase": "RoomTicks",
       "name": "CasinoSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "CasinoSystem.BeginTurn",
         "CasinoSystem.Applies",
@@ -22470,7 +22689,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 128,
+        "methods": 129,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -22532,7 +22751,6 @@
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
-          "ObjectState.Setting",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "PlayerState.PlayerId",
@@ -22542,6 +22760,7 @@
           "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
+          "TileState.CasinoSetting",
           "TileState.OwnerPlayerId",
           "TileState.SlabOrder",
           "TileState.TerrainId",
@@ -22560,7 +22779,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 128,
+        "methods": 129,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -22585,11 +22804,11 @@
       }
     },
     {
-      "number": 75,
+      "number": 76,
       "phase": "RoomTicks",
       "name": "PortalSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "PortalSystem.Applies",
@@ -22740,11 +22959,11 @@
       }
     },
     {
-      "number": 76,
+      "number": 77,
       "phase": "RoomTicks",
       "name": "HatcheryLayStep",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "HatcheryLayStep.Applies",
@@ -22845,11 +23064,11 @@
       }
     },
     {
-      "number": 77,
+      "number": 78,
       "phase": "RoomTicks",
       "name": "HatedCompanySystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "HatedCompanySystem.BeginTurn",
         "HatedCompanySystem.Applies",
@@ -22956,11 +23175,11 @@
       }
     },
     {
-      "number": 78,
+      "number": 79,
       "phase": "RoomTicks",
       "name": "WorkshopTimerSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "WorkshopTimerSystem.Applies",
@@ -23051,11 +23270,11 @@
       }
     },
     {
-      "number": 79,
+      "number": 80,
       "phase": "RoomTicks",
       "name": "CombatPitRoomStep",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "CombatPitRoomStep.Applies",
@@ -23160,11 +23379,11 @@
       }
     },
     {
-      "number": 80,
+      "number": 81,
       "phase": "RoomTicks",
       "name": "RoomBorderFlameSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "RoomBorderFlameSystem.BeginTurn",
         "RoomBorderFlameSystem.Applies",
@@ -23239,11 +23458,11 @@
       }
     },
     {
-      "number": 81,
+      "number": 82,
       "phase": "RoomTicks",
       "name": "RoomHealthSystem",
       "kind": "room-step",
-      "parent": 70,
+      "parent": 71,
       "entries": [
         "RoomHealthSystem.BeginTurn",
         "RoomHealthSystem.Applies",
@@ -23323,6 +23542,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -23442,7 +23662,7 @@
       }
     },
     {
-      "number": 82,
+      "number": 83,
       "phase": "PlayerFrame",
       "name": "PlayerTriggerSystem",
       "kind": "system",
@@ -23627,6 +23847,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -23830,7 +24051,7 @@
       }
     },
     {
-      "number": 83,
+      "number": 84,
       "phase": "PlayerFrame",
       "name": "ManaRemovalSystem",
       "kind": "system",
@@ -24110,6 +24331,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -24260,7 +24482,7 @@
       }
     },
     {
-      "number": 84,
+      "number": 85,
       "phase": "PlayerFrame",
       "name": "RatSpawnSystem",
       "kind": "system",
@@ -24365,7 +24587,7 @@
       }
     },
     {
-      "number": 85,
+      "number": 86,
       "phase": "PlayerFrame",
       "name": "ManaSystem",
       "kind": "system",
@@ -24549,7 +24771,7 @@
       }
     },
     {
-      "number": 86,
+      "number": 87,
       "phase": "PlayerFrame",
       "name": "ImpSupplySystem",
       "kind": "system",
@@ -24652,7 +24874,7 @@
       }
     },
     {
-      "number": 87,
+      "number": 88,
       "phase": "PlayerFrame",
       "name": "RoomBuildWaveSystem",
       "kind": "system",
@@ -24660,7 +24882,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 691,
+        "methods": 693,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -24798,6 +25020,7 @@
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.Setting",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerLevelStatistics.MoneySpent",
@@ -24834,6 +25057,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.ExploredBy",
           "TileState.Flags",
@@ -25020,7 +25244,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1045,
+        "methods": 1047,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25266,7 +25490,7 @@
       }
     },
     {
-      "number": 88,
+      "number": 89,
       "phase": "PlayerFrame",
       "name": "RoomSellWaveSystem",
       "kind": "system",
@@ -25344,6 +25568,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.ExploredBy",
           "TileState.Flags",
@@ -25463,7 +25688,7 @@
       }
     },
     {
-      "number": 89,
+      "number": 90,
       "phase": "PlayerFrame",
       "name": "ResearchSystem",
       "kind": "system",
@@ -25528,7 +25753,7 @@
       }
     },
     {
-      "number": 90,
+      "number": 91,
       "phase": "PlayerFrame",
       "name": "ManufactureDecaySystem",
       "kind": "system",
@@ -25591,7 +25816,7 @@
       }
     },
     {
-      "number": 91,
+      "number": 92,
       "phase": "Needs",
       "name": "ObjectReactionSystem",
       "kind": "system",
@@ -25657,7 +25882,7 @@
       }
     },
     {
-      "number": 92,
+      "number": 93,
       "phase": "Needs",
       "name": "CreatureHealthSystem",
       "kind": "system",
@@ -25665,7 +25890,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 396,
+        "methods": 397,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25882,8 +26107,10 @@
           "CreatureState.CurrentJob",
           "CreatureState.DeathUncounted",
           "CreatureState.DieInstantly",
+          "CreatureState.DroppedTick",
           "CreatureState.FrozenTicks",
           "CreatureState.Id",
+          "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
           "CreatureState.PortalEntranceTile",
           "CreatureState.PossessionColourChanged",
@@ -25899,6 +26126,8 @@
           "ObjectState._inHand",
           "PlayerMessageQueue.Entries",
           "PlayerState.CreaturePoolDrawn",
+          "PlayerState.HeartDiedTick",
+          "PlayerState.HeartHealth",
           "PlayerState.PlayerId",
           "PlayerState.Status",
           "PossessedExcavationState.Kind",
@@ -25944,7 +26173,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 834,
+        "methods": 835,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -26045,6 +26274,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -26212,7 +26442,7 @@
       }
     },
     {
-      "number": 93,
+      "number": 94,
       "phase": "Needs",
       "name": "PrisonSystem",
       "kind": "system",
@@ -26622,6 +26852,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceIdleTicks",
           "TileState.ExploredBy",
@@ -26782,7 +27013,7 @@
       }
     },
     {
-      "number": 94,
+      "number": 95,
       "phase": "Needs",
       "name": "RescueSystem",
       "kind": "system",
@@ -27104,7 +27335,7 @@
       }
     },
     {
-      "number": 95,
+      "number": 96,
       "phase": "Needs",
       "name": "PrisonerEatSystem",
       "kind": "system",
@@ -27417,7 +27648,7 @@
       }
     },
     {
-      "number": 96,
+      "number": 97,
       "phase": "Needs",
       "name": "PrisonerWanderSystem",
       "kind": "system",
@@ -27716,7 +27947,7 @@
       }
     },
     {
-      "number": 97,
+      "number": 98,
       "phase": "Verdict",
       "name": "DungeonHeartSystem(frames: false)",
       "kind": "system",
@@ -27903,6 +28134,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -28274,7 +28506,7 @@
       }
     },
     {
-      "number": 98,
+      "number": 99,
       "phase": "Verdict",
       "name": "NeutralAmbientEffectSystem",
       "kind": "system",
@@ -28347,7 +28579,7 @@
       }
     },
     {
-      "number": 99,
+      "number": 100,
       "phase": "Verdict",
       "name": "TremorSystem",
       "kind": "system",
@@ -28497,6 +28729,7 @@
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
+          "TileState.CasinoSetting",
           "TileState.ChickensGenerated",
           "TileState.EntranceCreaturesGenerated",
           "TileState.EntranceIdleTicks",
@@ -28756,13 +28989,13 @@
         55,
         57,
         60,
-        68,
-        82,
+        69,
         83,
-        87,
-        92,
+        84,
+        88,
         93,
-        97
+        94,
+        98
       ]
     },
     {
@@ -28801,18 +29034,18 @@
         54,
         56,
         59,
-        64,
         65,
         66,
-        72,
-        87,
-        92,
+        67,
+        73,
+        88,
         93,
         94,
         95,
         96,
         97,
-        99
+        98,
+        100
       ]
     }
   ],
@@ -29026,10 +29259,10 @@
         19,
         22,
         44,
-        68,
-        87,
-        97,
-        99
+        69,
+        88,
+        98,
+        100
       ]
     },
     {
@@ -29041,17 +29274,17 @@
         19,
         22,
         44,
-        68,
-        87,
-        97,
-        99
+        69,
+        88,
+        98,
+        100
       ]
     },
     {
       "field": "CallToArmsRules.s_routeScratch",
       "column": "Caches & scratch",
       "writers": [
-        64
+        65
       ]
     },
     {
@@ -29103,6 +29336,7 @@
         8,
         9,
         10,
+        11,
         12,
         14,
         15,
@@ -29142,29 +29376,30 @@
         58,
         59,
         60,
-        64,
+        61,
         65,
         66,
-        68,
+        67,
         69,
         70,
-        72,
+        71,
         73,
-        75,
-        77,
-        81,
+        74,
+        76,
+        78,
         82,
         83,
         84,
-        87,
+        85,
         88,
-        92,
+        89,
         93,
         94,
         95,
         96,
         97,
-        99
+        98,
+        100
       ]
     },
     {
@@ -29203,18 +29438,18 @@
         54,
         56,
         59,
-        64,
         65,
         66,
-        72,
-        87,
-        92,
+        67,
+        73,
+        88,
         93,
         94,
         95,
         96,
         97,
-        99
+        98,
+        100
       ]
     },
     {
@@ -29253,31 +29488,31 @@
     {
       "field": "CallToArmsSystem._creatures",
       "writers": [
-        64
+        65
       ]
     },
     {
       "field": "CallToArmsSystem._flags",
       "writers": [
-        64
+        65
       ]
     },
     {
       "field": "CasinoSystem._piles",
       "writers": [
-        74
+        75
       ]
     },
     {
       "field": "CasinoSystem._runs",
       "writers": [
-        74
+        75
       ]
     },
     {
       "field": "CasinoSystem._settles",
       "writers": [
-        74
+        75
       ]
     },
     {
@@ -29405,49 +29640,49 @@
     {
       "field": "HatedCompanySystem._active",
       "writers": [
-        77
+        78
       ]
     },
     {
       "field": "HatedCompanySystem._delta",
       "writers": [
-        77
+        78
       ]
     },
     {
       "field": "HatedCompanySystem._holders",
       "writers": [
-        77
+        78
       ]
     },
     {
       "field": "HatedCompanySystem._rooms",
       "writers": [
-        77
+        78
       ]
     },
     {
       "field": "HeartDefenceSystem._dispatches",
       "writers": [
-        72
+        73
       ]
     },
     {
       "field": "HeartDefenceSystem._gathering",
       "writers": [
-        72
+        73
       ]
     },
     {
       "field": "HeartDefenceSystem._reporting",
       "writers": [
-        72
+        73
       ]
     },
     {
       "field": "HeartDefenceSystem.s_routeScratch",
       "writers": [
-        72
+        73
       ]
     },
     {
@@ -29500,41 +29735,41 @@
     {
       "field": "RoomBorderFlameSystem._births",
       "writers": [
-        80
+        81
       ]
     },
     {
       "field": "RoomBorderFlameSystem._next",
       "writers": [
-        80
+        81
       ]
     },
     {
       "field": "RoomHealthSystem._anyGain",
       "writers": [
-        81
+        82
       ]
     },
     {
       "field": "RoomHealthSystem._checked",
       "writers": [
-        81
+        82
       ]
     },
     {
       "field": "RoomTickSystem._rooms",
       "writers": [
         53,
-        70,
-        97
+        71,
+        98
       ]
     },
     {
       "field": "RoomTickSystem._world",
       "writers": [
         53,
-        70,
-        97
+        71,
+        98
       ]
     },
     {
@@ -29582,13 +29817,13 @@
     {
       "field": "StoreSweepSystem._pile",
       "writers": [
-        71
+        72
       ]
     },
     {
       "field": "StoreSweepSystem._sweepTurn",
       "writers": [
-        71
+        72
       ]
     },
     {
@@ -29628,13 +29863,13 @@
     {
       "field": "WalkOverGoldSystem._chickens",
       "writers": [
-        67
+        68
       ]
     },
     {
       "field": "WalkOverGoldSystem._piles",
       "writers": [
-        67
+        68
       ]
     }
   ]
