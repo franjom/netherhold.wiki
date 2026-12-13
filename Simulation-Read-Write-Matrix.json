@@ -1,6 +1,6 @@
 {
-  "files": 527,
-  "methods": 3500,
+  "files": 528,
+  "methods": 3501,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 921,
+        "methods": 924,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -522,7 +522,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1308,
+        "methods": 1311,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -4557,7 +4557,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1070,
+        "methods": 1073,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -5066,7 +5066,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1345,
+        "methods": 1348,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -9812,7 +9812,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 592,
+        "methods": 595,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10171,7 +10171,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1033,
+        "methods": 1036,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -29388,6 +29388,7 @@
     "DK2.Core.GameTick": "shared",
     "DK2.Core.GoldAmount": "shared",
     "DK2.Core.IRandomAlgorithm": "RNG",
+    "DK2.Core.ManaAmount": "shared",
     "DK2.Core.SimRandom": "RNG",
     "DK2.Core.TilePos": "shared",
     "DK2.Core.Xoshiro256StarStar": "RNG",
@@ -29422,6 +29423,7 @@
     "DK2.Simulation.Commands.DismissFollowersCommand": "Commands in",
     "DK2.Simulation.Commands.DropCommand": "Commands in",
     "DK2.Simulation.Commands.FrightenPossessedCreatureCommand": "Commands in",
+    "DK2.Simulation.Commands.GiveManaCommand": "Commands in",
     "DK2.Simulation.Commands.GrantCreatureLevelCommand": "Commands in",
     "DK2.Simulation.Commands.GuiButtonCommand": "Commands in",
     "DK2.Simulation.Commands.GuiButtonTarget": "Commands in",
