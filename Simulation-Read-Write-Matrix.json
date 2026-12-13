@@ -1,6 +1,6 @@
 {
   "files": 528,
-  "methods": 3501,
+  "methods": 3502,
   "columns": [
     "Tiles",
     "Creatures",
@@ -6001,6 +6001,7 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "ShotState.CastByPossessed",
           "ShotState.CasterId",
           "ShotState.Data1",
           "ShotState.Data2",
@@ -15926,7 +15927,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 544,
+        "methods": 547,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -16142,6 +16143,7 @@
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
           "ShotState.Age",
+          "ShotState.CastByPossessed",
           "ShotState.CasterId",
           "ShotState.Data1",
           "ShotState.Data2",
@@ -16299,7 +16301,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 956,
+        "methods": 957,
         "delegateCalls": 28,
         "cells": [
           "W",
