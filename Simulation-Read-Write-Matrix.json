@@ -1,6 +1,6 @@
 {
-  "files": 528,
-  "methods": 3502,
+  "files": 535,
+  "methods": 3523,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 924,
+        "methods": 933,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -40,7 +40,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -78,6 +78,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -163,6 +164,7 @@
           "CreatureState.PossessionFlightForm",
           "CreatureState.PossessionPrayerAction",
           "CreatureState.PossessionPraying",
+          "CreatureState.PreviousHeading",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperCanAcquireFight",
           "CreatureState.ReaperChickenActionStart",
@@ -241,16 +243,22 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AnimationStartedTick",
+          "ObjectState.BeingDragged",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PhysicalVelocityX",
           "ObjectState.PhysicalVelocityY",
@@ -503,6 +511,7 @@
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -522,7 +531,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1311,
+        "methods": 1320,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -535,7 +544,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -586,6 +595,7 @@
           "NavMesh._triFree",
           "NavMesh._v",
           "ObjectState.AutoPlaced",
+          "ObjectState.RenderScaleOverride",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
           "PlayerLevelStatistics.CreaturesCommanded",
@@ -847,7 +857,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 562,
+        "methods": 571,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -860,7 +870,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -897,6 +907,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -1014,17 +1025,24 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
+          "ObjectState.BeingDragged",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -1187,6 +1205,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -1198,7 +1217,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 880,
+        "methods": 889,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -1211,7 +1230,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -1493,7 +1512,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 308,
+        "methods": 330,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1506,7 +1525,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -1537,14 +1556,20 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -1622,8 +1647,11 @@
           "CreatureState._posY",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -1658,6 +1686,7 @@
           "WorldState.RoomSellWaveSlots",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -1667,7 +1696,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 308,
+        "methods": 330,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1680,7 +1709,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -1700,7 +1729,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 317,
+        "methods": 338,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1713,7 +1742,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -1745,14 +1774,20 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -1852,8 +1887,11 @@
           "CreatureState._posY",
           "DoorRegistry._doors",
           "DoorState.TileLink",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -1883,6 +1921,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
@@ -1894,7 +1933,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 317,
+        "methods": 338,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1907,7 +1946,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -1927,7 +1966,7 @@
         "BlueprintSystem.Execute"
       ],
       "core": {
-        "methods": 139,
+        "methods": 143,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -1940,7 +1979,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "R",
           "W"
@@ -1960,8 +1999,12 @@
           "DoorRegistry.Version",
           "DoorRegistry._doors",
           "DoorState.Id",
+          "DoorState.NativeTag",
           "DoorState.TileLink",
           "DoorState._unknown0011",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "PlayerLevelStatistics.MoneySpent",
           "PlayerState.ManufactureQueue",
           "PlayerState.ManufactureRingTail",
@@ -1997,6 +2040,7 @@
           "TrapState.Health",
           "TrapState.Hidden",
           "TrapState.Id",
+          "TrapState.NativeTag",
           "TrapState.TileLink",
           "WorldState._nextTileLinkOrder",
           "events"
@@ -2040,6 +2084,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.Height",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creaturesByOwnership",
           "WorldState._doors",
@@ -2051,7 +2096,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 139,
+        "methods": 143,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -2064,7 +2109,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "R",
           "W"
@@ -2084,7 +2129,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 537,
+        "methods": 561,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2097,7 +2142,7 @@
           "",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -2212,10 +2257,15 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.Setting",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -2328,10 +2378,13 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "PlayerState.AlliedWith",
@@ -2358,6 +2411,7 @@
           "SimRandom._algorithm",
           "SimulationContext.Tick",
           "TileState.CasinoSetting",
+          "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.RoomListPosition",
           "TileState.RoomRuined",
@@ -2381,6 +2435,7 @@
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
@@ -2398,7 +2453,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1017,
+        "methods": 1026,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -2411,7 +2466,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -2488,6 +2543,7 @@
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
@@ -3348,7 +3404,7 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 316,
+        "methods": 339,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -3361,7 +3417,7 @@
           "R",
           "R",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -3389,7 +3445,11 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerMessageQueue._entries",
@@ -3460,10 +3520,13 @@
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "ObjectId.Value",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.LinkWorld",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "PlayerState.AlliedWith",
@@ -3491,6 +3554,7 @@
           "SimulationContext._input",
           "TempleSacrificeState.AnchorTileIndex",
           "TempleSacrificeState.OwnerPlayerId",
+          "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.SlabOrder",
           "TileState.TerrainId",
@@ -3502,6 +3566,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -3515,7 +3580,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 453,
+        "methods": 472,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -3528,7 +3593,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -3621,7 +3686,7 @@
         "CreateImpCastSystem.Execute"
       ],
       "core": {
-        "methods": 142,
+        "methods": 146,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -3634,13 +3699,16 @@
           "",
           "R",
           "W",
-          "R",
+          "W",
           "",
           "R",
           "W"
         ],
         "hubs": [],
         "writes": [
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "PlayerState.Mana",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -3696,6 +3764,7 @@
           "TileState.TerrainId",
           "WorldState.Height",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -3708,7 +3777,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 279,
+        "methods": 283,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3721,7 +3790,7 @@
           "",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "R",
           "W"
@@ -3818,7 +3887,7 @@
         "PossessionSystem.Execute"
       ],
       "core": {
-        "methods": 705,
+        "methods": 708,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -3831,7 +3900,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -3986,11 +4055,15 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
+          "ObjectState.BeingDragged",
           "ObjectState.DeathEffectCleared",
           "ObjectState.GoldHeld",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -4165,6 +4238,7 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -4183,7 +4257,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1124,
+        "methods": 1133,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -4196,7 +4270,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -4237,6 +4311,7 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._cursor",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -4265,8 +4340,10 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -4557,7 +4634,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1073,
+        "methods": 1082,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4570,7 +4647,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -4609,6 +4686,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -4678,6 +4756,7 @@
           "CreatureState.PossessionFlightForm",
           "CreatureState.PossessionPrayerAction",
           "CreatureState.PossessionPraying",
+          "CreatureState.PreviousHeading",
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReaperChickenActionStart",
           "CreatureState.ReaperChickenActionTargetId",
@@ -4750,22 +4829,29 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
+          "ObjectState.BeingDragged",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState.TortureChairPulse",
@@ -5047,6 +5133,7 @@
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.TortureDetails",
           "WorldState.TremorSlots",
           "WorldState.Triggers",
@@ -5066,7 +5153,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1348,
+        "methods": 1357,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5079,7 +5166,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -5494,7 +5581,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 413,
+        "methods": 416,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -5507,7 +5594,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -5598,9 +5685,12 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -5724,6 +5814,7 @@
           "WorldState.Height",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._doors",
@@ -5740,7 +5831,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 522,
+        "methods": 525,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -5753,7 +5844,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -5835,7 +5926,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 847,
+        "methods": 856,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -5848,7 +5939,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -5966,15 +6057,21 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -6183,6 +6280,7 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -6246,6 +6344,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -6267,7 +6366,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1155,
+        "methods": 1164,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -6280,7 +6379,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -6539,9 +6638,11 @@
           "CreatureState.LastPosBeforeCopy",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
-          "CreatureState.LastPosZ"
+          "CreatureState.LastPosZ",
+          "CreatureState.PreviousHeading"
         ],
         "reads": [
+          "CreatureState.Heading",
           "CreatureState.LandingPending",
           "CreatureState.PosZ",
           "CreatureState._posX",
@@ -6852,7 +6953,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 695,
+        "methods": 704,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -6865,7 +6966,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -6932,6 +7033,9 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -6961,13 +7065,16 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -7154,6 +7261,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.ResearchKind",
@@ -7222,6 +7330,7 @@
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState._actionPoints",
@@ -7607,7 +7716,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 485,
+        "methods": 507,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -7620,7 +7729,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -7718,11 +7827,16 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.ChickenScale",
           "ObjectState.CreatureId",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.Heading",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerMessageQueue._entries",
@@ -7808,6 +7922,7 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
@@ -7840,6 +7955,7 @@
           "SimRandom._algorithm",
           "SimulationContext.Tick",
           "StructureBlocks._blocked",
+          "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.RoomRuined",
           "TileState.RoomSizeChangedTick",
@@ -7853,6 +7969,7 @@
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -7877,7 +7994,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 587,
+        "methods": 609,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -7890,7 +8007,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -7977,7 +8094,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 536,
+        "methods": 541,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -8175,9 +8292,12 @@
           "NavMesh._triCount",
           "NavMesh._v",
           "ObjectState.AutoPlaced",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
+          "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
@@ -8241,7 +8361,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 993,
+        "methods": 1005,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -8254,7 +8374,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -8302,6 +8422,9 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -8330,13 +8453,16 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -8535,6 +8661,7 @@
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
@@ -8563,7 +8690,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 485,
+        "methods": 488,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -8576,7 +8703,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -8605,6 +8732,7 @@
           "CreatureState.Attackable",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.BodyNativeTag",
           "CreatureState.ClaimAction",
           "CreatureState.CombatPitAction",
           "CreatureState.CreationVelocityZ",
@@ -8680,8 +8808,11 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -8820,6 +8951,7 @@
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -8845,7 +8977,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 944,
+        "methods": 953,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -8858,7 +8990,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -8908,6 +9040,7 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._cursor",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -8936,12 +9069,14 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "ObjectState._tileIndex",
@@ -9084,6 +9219,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -9497,7 +9633,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1112,
+        "methods": 1121,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -9510,7 +9646,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -9555,6 +9691,9 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -9583,13 +9722,16 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -9741,6 +9883,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -9787,6 +9930,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
@@ -9813,7 +9957,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 595,
+        "methods": 604,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -9826,7 +9970,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -9855,6 +9999,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -9975,10 +10120,16 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -10157,6 +10308,7 @@
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._doors",
           "WorldState._players",
@@ -10172,7 +10324,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1036,
+        "methods": 1045,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10185,7 +10337,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -10253,6 +10405,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -10680,7 +10833,7 @@
         "FinaleSystem.EndTurn"
       ],
       "core": {
-        "methods": 288,
+        "methods": 291,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -10693,7 +10846,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -10743,8 +10896,11 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "PlayerFinale.CameraGlideEndTick",
           "PlayerFinale.FireworksTick",
@@ -10836,6 +10992,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.Height",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._doors",
           "WorldState._players",
@@ -10851,7 +11008,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 408,
+        "methods": 411,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10864,7 +11021,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -11287,7 +11444,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 311,
+        "methods": 315,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -11300,7 +11457,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -11383,6 +11540,9 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "RoomIndex.Cache.Rooms",
           "RoomIndex.Cache._byTile",
@@ -11493,6 +11653,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.Height",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -11507,7 +11668,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 433,
+        "methods": 437,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -11520,7 +11681,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -11938,7 +12099,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 307,
+        "methods": 316,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -11951,7 +12112,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -11974,6 +12135,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -12063,9 +12225,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -12172,6 +12340,7 @@
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._players",
           "WorldState._tiles"
@@ -12179,7 +12348,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 674,
+        "methods": 683,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -12192,7 +12361,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -12240,6 +12409,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -12423,7 +12593,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 626,
+        "methods": 632,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12436,7 +12606,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -12458,6 +12628,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.BodyNativeTag",
           "CreatureState.ClaimAction",
           "CreatureState.CombatPitAction",
           "CreatureState.CreationVelocityZ",
@@ -12540,6 +12711,9 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -12744,6 +12918,7 @@
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._actionPoints",
@@ -12762,7 +12937,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1046,
+        "methods": 1055,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -12775,7 +12950,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -12849,13 +13024,16 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -12991,6 +13169,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
@@ -13068,7 +13247,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1133,
+        "methods": 1153,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -13081,7 +13260,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -13112,6 +13291,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
+          "CreatureState.BodyNativeTag",
           "CreatureState.CasinoBigWinnerSlappedCount",
           "CreatureState.CasinoFacing",
           "CreatureState.CasinoGamblingDuration",
@@ -13248,18 +13428,26 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
           "ObjectState.ChickenScared",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
+          "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
+          "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState.StoredRoomAnchorTileIndex",
@@ -13424,10 +13612,10 @@
           "NavMesh._triCount",
           "NavMesh._v",
           "ObjectState.AutoPlaced",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
-          "ObjectState.PosZ",
           "ObjectState.TimerTicks",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
@@ -13502,8 +13690,11 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
+          "WorldState.RoomBuildWaveSlots",
+          "WorldState.RoomSellWaveSlots",
           "WorldState.RoomSweepCache",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -13531,7 +13722,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1508,
+        "methods": 1527,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -13544,7 +13735,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -13605,7 +13796,6 @@
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.GoldHeld",
-          "ObjectState.PosZ",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -14197,7 +14387,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1085,
+        "methods": 1094,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -14210,7 +14400,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -14257,6 +14447,9 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.WanderRadius",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -14285,13 +14478,16 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -14447,6 +14643,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
@@ -14496,6 +14693,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState._actionPoints",
@@ -14523,7 +14721,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 808,
+        "methods": 825,
         "delegateCalls": 12,
         "cells": [
           "W",
@@ -14536,7 +14734,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -14657,15 +14855,21 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -14825,6 +15029,7 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.PosX",
@@ -14879,6 +15084,7 @@
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
           "WorldState.StructureCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -14899,7 +15105,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1108,
+        "methods": 1117,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -14912,7 +15118,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -15161,6 +15367,7 @@
           "ObjectState.Heading",
           "ObjectState.PosX",
           "ObjectState.PosY",
+          "ObjectState.PosZ",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "WorldState._nextTileLinkOrder"
@@ -15170,7 +15377,9 @@
           "CreatureState.CarriedObjectId",
           "CreatureState.Id",
           "CreatureState.LinkWorld",
+          "CreatureState.PosZ",
           "CreatureState._inHand",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.LinkWorld",
           "ObjectState.ObjectTypeId",
@@ -15293,7 +15502,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 330,
+        "methods": 339,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -15306,7 +15515,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -15329,6 +15538,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -15431,9 +15641,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -15545,6 +15761,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -15555,7 +15772,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 674,
+        "methods": 683,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -15568,7 +15785,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -15606,6 +15823,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -15781,7 +15999,7 @@
         "TrainingActionSystem.Execute"
       ],
       "core": {
-        "methods": 139,
+        "methods": 143,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -15794,7 +16012,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -15807,6 +16025,9 @@
           "CreatureState.TrainingActionStartedTick",
           "CreatureState.TrainingSpellSlot",
           "CreatureState.TrainingTargetObjectId",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.Heading",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
@@ -15886,6 +16107,7 @@
           "ViewEffectRequest.Amount",
           "WorldState.Height",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._objects",
@@ -15894,7 +16116,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 139,
+        "methods": 143,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -15907,7 +16129,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -15927,7 +16149,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 547,
+        "methods": 556,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -15940,7 +16162,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -15966,6 +16188,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.BurningOwnerTag",
@@ -16101,11 +16324,17 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.Cell",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
@@ -16151,6 +16380,7 @@
           "ShotState.Heading",
           "ShotState.Health",
           "ShotState.LinkWorld",
+          "ShotState.NativeTag",
           "ShotState.PosZ",
           "ShotState.PreviousViewPosition",
           "ShotState.TargetId",
@@ -16285,6 +16515,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.TremorSlots",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -16301,7 +16532,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 957,
+        "methods": 966,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -16314,7 +16545,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -16369,6 +16600,7 @@
           "ObjectState.AutoPlaced",
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -16566,7 +16798,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 330,
+        "methods": 339,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16579,7 +16811,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -16602,6 +16834,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -16704,9 +16937,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -16818,6 +17057,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -16828,7 +17068,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 674,
+        "methods": 683,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -16841,7 +17081,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -16879,6 +17119,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -17054,7 +17295,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 442,
+        "methods": 448,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -17067,7 +17308,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -17163,9 +17404,13 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.RollX",
@@ -17294,6 +17539,7 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
@@ -17349,6 +17595,7 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -17371,7 +17618,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 903,
+        "methods": 912,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -17384,7 +17631,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -17461,10 +17708,12 @@
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState._carriedByCreatureId",
           "PlayerLevelStatistics.AtVerdict",
@@ -17687,7 +17936,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 231,
+        "methods": 244,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -17700,7 +17949,7 @@
           "R",
           "R",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -17708,10 +17957,15 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenReactionTicks",
           "ObjectState.ChickenScale",
           "ObjectState.ChickenScared",
+          "ObjectState.DrawEnabled",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.DrawPitch",
           "ObjectState.DrawRoll",
           "ObjectState.DrawYaw",
@@ -17726,6 +17980,7 @@
           "ObjectState.MoveTicksRemaining",
           "ObjectState.MoveVelocityX",
           "ObjectState.MoveVelocityY",
+          "ObjectState.NativeTag",
           "ObjectState.PhysicalVelocityX",
           "ObjectState.PhysicalVelocityY",
           "ObjectState.PhysicalVelocityZ",
@@ -17772,6 +18027,7 @@
           "DoorRegistry._doors",
           "DoorState.X",
           "DoorState.Y",
+          "ObjectState.BeingDragged",
           "ObjectState.DeathEffectCleared",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -17805,6 +18061,7 @@
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._doors",
@@ -17819,7 +18076,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 360,
+        "methods": 372,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -17832,7 +18089,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -17919,7 +18176,7 @@
         "HatcherySystem.Execute"
       ],
       "core": {
-        "methods": 142,
+        "methods": 152,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -17932,7 +18189,7 @@
           "R",
           "R",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -17940,13 +18197,18 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.DrawPitch",
           "ObjectState.DrawRoll",
           "ObjectState.DrawYaw",
           "ObjectState.Heading",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PhysicalVelocityX",
           "ObjectState.PhysicalVelocityY",
           "ObjectState.PhysicalVelocityZ",
@@ -17979,6 +18241,7 @@
           "events"
         ],
         "reads": [
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
@@ -18002,6 +18265,7 @@
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._tiles",
           "WorldSteering._database",
@@ -18014,7 +18278,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 280,
+        "methods": 289,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -18027,7 +18291,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -18121,7 +18385,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 409,
+        "methods": 413,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -18134,7 +18398,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -18223,6 +18487,9 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -18390,6 +18657,7 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -18411,7 +18679,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 524,
+        "methods": 528,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -18424,7 +18692,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -18510,7 +18778,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 330,
+        "methods": 339,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18523,7 +18791,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -18546,6 +18814,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -18648,9 +18917,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -18762,6 +19037,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -18772,7 +19048,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 674,
+        "methods": 683,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -18785,7 +19061,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -18823,6 +19099,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -18998,7 +19275,7 @@
         "DoorHealthSystem.Execute"
       ],
       "core": {
-        "methods": 148,
+        "methods": 152,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -19011,7 +19288,7 @@
           "R",
           "R",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -19024,6 +19301,9 @@
           "DoorState.Health",
           "DoorState.RecoveryDeadline",
           "DoorState.ShotReadyTurn",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "PlayerState.Blueprints",
           "PlayerState.Mana",
           "PlayerState.OneShotManaSpent",
@@ -19097,6 +19377,7 @@
           "WorldSight._solid",
           "WorldSight._world",
           "WorldState.Height",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._doors",
@@ -19111,7 +19392,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 306,
+        "methods": 310,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -19124,7 +19405,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -19252,7 +19533,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 561,
+        "methods": 570,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -19265,7 +19546,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -19339,17 +19620,23 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -19529,6 +19816,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.ResearchKind",
@@ -19599,6 +19887,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -19919,7 +20208,7 @@
         "CreatureRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 210,
+        "methods": 220,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -19932,7 +20221,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -19948,6 +20237,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -20006,9 +20296,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -20091,6 +20387,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._players",
           "WorldState._tiles"
@@ -20098,7 +20395,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 612,
+        "methods": 621,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -20111,7 +20408,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -20160,6 +20457,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -20357,7 +20655,7 @@
         "HeartDestructionSystem.Execute"
       ],
       "core": {
-        "methods": 368,
+        "methods": 377,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20370,7 +20668,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -20409,6 +20707,7 @@
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PitTransportFloorHeight",
           "CreatureState.PosZ",
+          "CreatureState.PreviousHeading",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.RouteOptions",
           "CreatureState.SecretDoorTask",
@@ -20422,15 +20721,20 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Heading",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PhysicalVelocityZ",
           "ObjectState.PosX",
@@ -20438,6 +20742,7 @@
           "ObjectState.PosZ",
           "ObjectState.ProcessAgeTicks",
           "ObjectState.ProcessState",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._inHand",
@@ -20536,6 +20841,7 @@
           "CreatureState.PitTransportPhase",
           "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.ResearchKind",
@@ -20575,6 +20881,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -20584,7 +20891,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 368,
+        "methods": 377,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20597,7 +20904,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -20611,13 +20918,85 @@
     {
       "number": 62,
       "phase": "ThingPass",
+      "name": "LibraryBookRemovalSystem",
+      "kind": "system",
+      "entries": [
+        "LibraryBookRemovalSystem.Execute"
+      ],
+      "core": {
+        "methods": 9,
+        "delegateCalls": 1,
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
+          "ObjectState.TileLink",
+          "WorldState.ObjectRemoving",
+          "WorldState._objects"
+        ],
+        "reads": [
+          "ObjectState.Health",
+          "ObjectState.Id",
+          "ObjectState.ObjectTypeId",
+          "WorldState.ThingSlots"
+        ],
+        "systemOwnedWrites": [
+          "LibraryBookRemovalSystem._dead"
+        ]
+      },
+      "throughHubs": {
+        "methods": 9,
+        "delegateCalls": 1,
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [],
+        "reads": [],
+        "systemOwnedWrites": []
+      }
+    },
+    {
+      "number": 63,
+      "phase": "ThingPass",
       "name": "TrapRemovalSystem",
       "kind": "system",
       "entries": [
         "TrapRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 63,
+        "methods": 67,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -20630,14 +21009,17 @@
           "",
           "",
           "",
-          "R",
+          "W",
           "",
           "",
           "W"
         ],
         "hubs": [],
         "writes": [
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "TrapRegistry._traps",
+          "TrapState.NativeTag",
           "TrapState.TriggerCount",
           "events"
         ],
@@ -20654,6 +21036,7 @@
           "TrapState.X",
           "TrapState.Y",
           "WorldState.Height",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._tiles",
           "WorldState._traps"
@@ -20661,7 +21044,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 63,
+        "methods": 67,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -20674,7 +21057,7 @@
           "",
           "",
           "",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -20686,7 +21069,7 @@
       }
     },
     {
-      "number": 63,
+      "number": 64,
       "phase": "ThingPass",
       "name": "DoorRemovalSystem",
       "kind": "system",
@@ -20694,7 +21077,7 @@
         "DoorRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 31,
+        "methods": 35,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -20707,7 +21090,7 @@
           "",
           "W",
           "",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -20716,6 +21099,9 @@
         "writes": [
           "DoorRegistry.Version",
           "DoorRegistry._doors",
+          "DoorState.NativeTag",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "PlayerState.Blueprints",
           "TileState.SecretDoor",
           "WorldState._navStamps",
@@ -20732,6 +21118,7 @@
           "SimulationContext.Tick",
           "TileState.TerrainId",
           "WorldState.Height",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._doors",
           "WorldState._players",
@@ -20740,7 +21127,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 31,
+        "methods": 35,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -20753,7 +21140,7 @@
           "",
           "W",
           "",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -20765,7 +21152,7 @@
       }
     },
     {
-      "number": 64,
+      "number": 65,
       "phase": "ThingPass",
       "name": "ReaperRemovalSystem",
       "kind": "system",
@@ -20773,7 +21160,7 @@
         "ReaperRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 39,
+        "methods": 42,
         "delegateCalls": 1,
         "cells": [
           "",
@@ -20786,7 +21173,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -20794,6 +21181,7 @@
         "hubs": [],
         "writes": [
           "CreatureSlotPool._free",
+          "CreatureState.BodyNativeTag",
           "CreatureState.EngagedMelee",
           "CreatureState.EngagedRanged",
           "CreatureState.FollowLeaderId",
@@ -20803,6 +21191,8 @@
           "CreatureState.LinkWorld",
           "CreatureState.NativeSlotTag",
           "CreatureState.TileLink",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "WorldState.CreatureSlotReleasing",
           "WorldState.HeroSlotArray",
           "WorldState._creatures",
@@ -20825,12 +21215,13 @@
           "PlayerState.PossessedCreatureId",
           "SimulationContext.Tick",
           "WorldState.CreatureSlots",
+          "WorldState.ThingSlots",
           "WorldState._players"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 39,
+        "methods": 42,
         "delegateCalls": 1,
         "cells": [
           "",
@@ -20843,7 +21234,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -20855,7 +21246,7 @@
       }
     },
     {
-      "number": 65,
+      "number": 66,
       "phase": "ThingPass",
       "name": "CallToArmsSystem",
       "kind": "system",
@@ -20863,7 +21254,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 348,
+        "methods": 351,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -20876,7 +21267,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -20957,11 +21348,14 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AnimationStartedTick",
           "ObjectState.Heading",
           "ObjectState.Health",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PhysicalVelocityX",
           "ObjectState.PhysicalVelocityY",
           "ObjectState.ProcessCount",
@@ -21074,6 +21468,7 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -21093,7 +21488,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 464,
+        "methods": 467,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -21106,7 +21501,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "R",
           "W"
@@ -21189,7 +21584,7 @@
       }
     },
     {
-      "number": 66,
+      "number": 67,
       "phase": "ThingPass",
       "name": "ChickenSystem",
       "kind": "system",
@@ -21487,7 +21882,7 @@
       }
     },
     {
-      "number": 67,
+      "number": 68,
       "phase": "ThingPass",
       "name": "FogOfWarSystem",
       "kind": "system",
@@ -21675,7 +22070,7 @@
       }
     },
     {
-      "number": 68,
+      "number": 69,
       "phase": "ThingPass",
       "name": "WalkOverGoldSystem",
       "kind": "system",
@@ -21683,7 +22078,7 @@
         "WalkOverGoldSystem.Execute"
       ],
       "core": {
-        "methods": 72,
+        "methods": 75,
         "delegateCalls": 1,
         "cells": [
           "R",
@@ -21696,7 +22091,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -21704,8 +22099,11 @@
         "hubs": [],
         "writes": [
           "CreatureState.GoldHeld",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "WorldState.ObjectRemoving",
           "WorldState._objects",
@@ -21736,6 +22134,7 @@
           "SimulationContext.Tick",
           "TileState.TerrainId",
           "WorldState.Height",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -21747,7 +22146,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 72,
+        "methods": 75,
         "delegateCalls": 1,
         "cells": [
           "R",
@@ -21760,7 +22159,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -21772,7 +22171,7 @@
       }
     },
     {
-      "number": 69,
+      "number": 70,
       "phase": "Work",
       "name": "TileWorkSystem",
       "kind": "system",
@@ -21780,7 +22179,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 429,
+        "methods": 451,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -21793,7 +22192,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -21833,14 +22232,20 @@
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
           "DoorState.Health",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -21933,8 +22338,11 @@
           "CreatureState._posY",
           "DoorRegistry._doors",
           "DoorState.TileLink",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -21967,6 +22375,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -21978,7 +22387,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 669,
+        "methods": 678,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -21991,7 +22400,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -22188,7 +22597,7 @@
       }
     },
     {
-      "number": 70,
+      "number": 71,
       "phase": "Work",
       "name": "BridgeBurnSystem",
       "kind": "system",
@@ -22196,7 +22605,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 233,
+        "methods": 258,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -22209,7 +22618,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -22240,14 +22649,20 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -22316,8 +22731,11 @@
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -22343,6 +22761,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -22351,7 +22770,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 233,
+        "methods": 258,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -22364,7 +22783,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -22376,7 +22795,7 @@
       }
     },
     {
-      "number": 71,
+      "number": 72,
       "phase": "RoomTicks",
       "name": "RoomTickSystem",
       "kind": "system",
@@ -22456,11 +22875,11 @@
       }
     },
     {
-      "number": 72,
+      "number": 73,
       "phase": "RoomTicks",
       "name": "StoreSweepSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "StoreSweepSystem.BeginTurn",
         "StoreSweepSystem.Applies",
@@ -22468,7 +22887,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 93,
+        "methods": 125,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -22481,7 +22900,7 @@
           "R",
           "",
           "",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -22489,10 +22908,15 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.Cell",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "TileState.GoldHeld",
@@ -22510,8 +22934,11 @@
           "events"
         ],
         "reads": [
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "RoomInstance.Definition",
@@ -22523,11 +22950,15 @@
           "RoomInstance.TileIndices",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
+          "TileState.Flags",
+          "TileState.OwnerPlayerId",
           "TileState.RoomRuined",
           "TileState.SlabOrder",
           "TileState.TerrainId",
           "ViewEffectRequest.Amount",
+          "WorldState.Height",
           "WorldState.ObjectCreationRandom",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._tiles"
         ],
@@ -22537,7 +22968,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 93,
+        "methods": 125,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -22550,7 +22981,7 @@
           "R",
           "",
           "",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -22562,11 +22993,11 @@
       }
     },
     {
-      "number": 73,
+      "number": 74,
       "phase": "RoomTicks",
       "name": "HeartDefenceSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "HeartDefenceSystem.BeginTurn",
         "HeartDefenceSystem.Applies",
@@ -22875,11 +23306,11 @@
       }
     },
     {
-      "number": 74,
+      "number": 75,
       "phase": "RoomTicks",
       "name": "HeartFrameStep",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "HeartFrameStep.Applies",
@@ -22973,11 +23404,11 @@
       }
     },
     {
-      "number": 75,
+      "number": 76,
       "phase": "RoomTicks",
       "name": "CasinoSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "CasinoSystem.BeginTurn",
         "CasinoSystem.Applies",
@@ -22985,7 +23416,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 129,
+        "methods": 159,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -22998,7 +23429,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23017,9 +23448,14 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
           "PlayerState.CasinoParties",
@@ -23044,9 +23480,12 @@
           "CreatureState.UtilityNewState",
           "CreatureState._posX",
           "CreatureState._posY",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "PlayerState.PlayerId",
@@ -23057,12 +23496,14 @@
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
           "TileState.CasinoSetting",
+          "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.SlabOrder",
           "TileState.TerrainId",
           "ViewEffectRequest.Amount",
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -23075,7 +23516,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 129,
+        "methods": 159,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -23088,7 +23529,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23100,11 +23541,11 @@
       }
     },
     {
-      "number": 76,
+      "number": 77,
       "phase": "RoomTicks",
       "name": "PortalSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "PortalSystem.Applies",
@@ -23255,11 +23696,11 @@
       }
     },
     {
-      "number": 77,
+      "number": 78,
       "phase": "RoomTicks",
       "name": "HatcheryLayStep",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "HatcheryLayStep.Applies",
@@ -23267,7 +23708,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 64,
+        "methods": 96,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -23280,7 +23721,7 @@
           "",
           "",
           "",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23288,7 +23729,11 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -23311,6 +23756,7 @@
         ],
         "reads": [
           "ObjectState.AutoPlaced",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.Id",
@@ -23324,18 +23770,22 @@
           "RoomInstance.TileIndices",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
+          "TileState.Flags",
           "TileState.HatcheryStartupIntervalTicks",
+          "TileState.OwnerPlayerId",
           "TileState.SlabOrder",
+          "TileState.TerrainId",
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._tiles"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 64,
+        "methods": 96,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -23348,7 +23798,7 @@
           "",
           "",
           "",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23360,11 +23810,11 @@
       }
     },
     {
-      "number": 78,
+      "number": 79,
       "phase": "RoomTicks",
       "name": "HatedCompanySystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "HatedCompanySystem.BeginTurn",
         "HatedCompanySystem.Applies",
@@ -23471,11 +23921,11 @@
       }
     },
     {
-      "number": 79,
+      "number": 80,
       "phase": "RoomTicks",
       "name": "WorkshopTimerSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "WorkshopTimerSystem.Applies",
@@ -23566,11 +24016,11 @@
       }
     },
     {
-      "number": 80,
+      "number": 81,
       "phase": "RoomTicks",
       "name": "CombatPitRoomStep",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "IRoomTickStep.BeginTurn",
         "CombatPitRoomStep.Applies",
@@ -23675,11 +24125,11 @@
       }
     },
     {
-      "number": 81,
+      "number": 82,
       "phase": "RoomTicks",
       "name": "RoomBorderFlameSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "RoomBorderFlameSystem.BeginTurn",
         "RoomBorderFlameSystem.Applies",
@@ -23754,11 +24204,11 @@
       }
     },
     {
-      "number": 82,
+      "number": 83,
       "phase": "RoomTicks",
       "name": "RoomHealthSystem",
       "kind": "room-step",
-      "parent": 71,
+      "parent": 72,
       "entries": [
         "RoomHealthSystem.BeginTurn",
         "RoomHealthSystem.Applies",
@@ -23766,7 +24216,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 284,
+        "methods": 310,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23779,7 +24229,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23810,14 +24260,20 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -23894,8 +24350,11 @@
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -23916,6 +24375,7 @@
           "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
+          "TileState.Flags",
           "TriggerState._worldOptions",
           "ViewEffectRequest.Amount",
           "WorldState.CurrentTick",
@@ -23925,6 +24385,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -23937,7 +24398,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 284,
+        "methods": 310,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23950,7 +24411,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -23962,7 +24423,7 @@
       }
     },
     {
-      "number": 83,
+      "number": 84,
       "phase": "PlayerFrame",
       "name": "PlayerTriggerSystem",
       "kind": "system",
@@ -23994,7 +24455,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 561,
+        "methods": 570,
         "delegateCalls": 23,
         "cells": [
           "W",
@@ -24007,7 +24468,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -24081,17 +24542,23 @@
           "CreatureState._posY",
           "Dk2Lcg.Seed",
           "HeroPartyState.SpawnCount",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._carriedByCreatureId",
@@ -24270,6 +24737,7 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
           "ObjectState.ResearchKind",
@@ -24340,6 +24808,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState.Width",
@@ -24355,7 +24824,7 @@
       }
     },
     {
-      "number": 84,
+      "number": 85,
       "phase": "PlayerFrame",
       "name": "ManaRemovalSystem",
       "kind": "system",
@@ -24363,7 +24832,7 @@
         "ManaRemovalSystem.Execute"
       ],
       "core": {
-        "methods": 217,
+        "methods": 227,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -24376,7 +24845,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -24392,6 +24861,7 @@
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -24451,9 +24921,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -24533,6 +25009,7 @@
           "WorldState.CurrentTick",
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._players",
           "WorldState._tiles"
@@ -24540,7 +25017,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 620,
+        "methods": 629,
         "delegateCalls": 24,
         "cells": [
           "W",
@@ -24553,7 +25030,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -24602,6 +25079,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -24790,7 +25268,7 @@
       }
     },
     {
-      "number": 85,
+      "number": 86,
       "phase": "PlayerFrame",
       "name": "RatSpawnSystem",
       "kind": "system",
@@ -24798,7 +25276,7 @@
         "RatSpawnSystem.Execute"
       ],
       "core": {
-        "methods": 63,
+        "methods": 92,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -24811,7 +25289,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -24819,7 +25297,11 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.PosZ",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -24841,10 +25323,13 @@
           "events"
         ],
         "reads": [
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.LinkWorld",
           "ObjectState.ObjectTypeId",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState._carriedByCreatureId",
           "ObjectState._inHand",
           "PlayerState.PlayerId",
@@ -24858,11 +25343,13 @@
           "RoomInstance._tileIndices",
           "SimRandom._algorithm",
           "SimulationContext.Tick",
+          "TileState.Flags",
           "TileState.OwnerPlayerId",
           "TileState.TerrainId",
           "WorldState.Height",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._players",
           "WorldState._tiles"
@@ -24870,7 +25357,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 63,
+        "methods": 92,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -24883,7 +25370,7 @@
           "",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -24895,7 +25382,7 @@
       }
     },
     {
-      "number": 86,
+      "number": 87,
       "phase": "PlayerFrame",
       "name": "ManaSystem",
       "kind": "system",
@@ -24973,6 +25460,7 @@
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
+          "ObjectState.BeingDragged",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -25079,7 +25567,7 @@
       }
     },
     {
-      "number": 87,
+      "number": 88,
       "phase": "PlayerFrame",
       "name": "ImpSupplySystem",
       "kind": "system",
@@ -25087,7 +25575,7 @@
         "ImpSupplySystem.Execute"
       ],
       "core": {
-        "methods": 113,
+        "methods": 117,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -25100,7 +25588,7 @@
           "",
           "",
           "R",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -25108,6 +25596,9 @@
         "hubs": [],
         "writes": [
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "PlayerState.NextFreeImpTick",
           "ShotState.CasterId",
           "ShotState.Data1",
@@ -25149,6 +25640,7 @@
           "TileState.TerrainId",
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.Height",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
@@ -25157,7 +25649,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 113,
+        "methods": 117,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -25170,7 +25662,7 @@
           "",
           "",
           "R",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -25182,7 +25674,160 @@
       }
     },
     {
-      "number": 88,
+      "number": 89,
+      "phase": "PlayerFrame",
+      "name": "HandActionSystem",
+      "kind": "system",
+      "entries": [
+        "HandActionSystem.Execute"
+      ],
+      "core": {
+        "methods": 101,
+        "delegateCalls": 2,
+        "cells": [
+          "W",
+          "R",
+          "W",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "W",
+          "W",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [
+          "CreatureState.ActionUntilTick",
+          "CreatureState.AttackAbnormalTargets",
+          "CreatureState.AttackRangeSquared",
+          "CreatureState.AttackType",
+          "CreatureState.AttackingId",
+          "CreatureState.AttackingKind",
+          "CreatureState.CarriedCreatureId",
+          "CreatureState.CarriedObjectId",
+          "CreatureState.CombatPitFighter",
+          "CreatureState.CreationVelocityZ",
+          "CreatureState.CurrentJob",
+          "CreatureState.Dk2StateId",
+          "CreatureState.EngagedMelee",
+          "CreatureState.EngagedRanged",
+          "CreatureState.FightTargetId",
+          "CreatureState.FightTargetKind",
+          "CreatureState.FightTargetPlayerId",
+          "CreatureState.FightTargetTileIndex",
+          "CreatureState.HookCountdown",
+          "CreatureState.JobTileIndex",
+          "CreatureState.LastPosZ",
+          "CreatureState.PickupTick",
+          "CreatureState.PosZ",
+          "CreatureState.ReaperStateAgeTicks",
+          "CreatureState.RouteOptions",
+          "CreatureState.SecretDoorTask",
+          "CreatureState.SneakingAs",
+          "CreatureState.StateBeforeUtilityState",
+          "CreatureState.StateEnteredTick",
+          "CreatureState.TargetObjectId",
+          "CreatureState.TargetTileIndex",
+          "CreatureState.TargetWork",
+          "CreatureState.TileLink",
+          "CreatureState.TrainingActionHitDone",
+          "CreatureState.TrainingActionId",
+          "CreatureState.TrainingActionStartedTick",
+          "CreatureState.TrainingSpellSlot",
+          "CreatureState.TrainingTargetObjectId",
+          "CreatureState.WorkSlot",
+          "CreatureState._carriedByCreatureId",
+          "CreatureState._inHand",
+          "ObjectState.BeingDragged",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
+          "ObjectState.PosZ",
+          "ObjectState.TileLink",
+          "ObjectState._carriedByCreatureId",
+          "ObjectState._tileIndex",
+          "PlayerState.Hand",
+          "PlayerState.PendingLiftCreatureId",
+          "PlayerState.PendingLiftTick",
+          "SteeringBody.PathBufferCount",
+          "SteeringBody.PathFinished",
+          "SteeringBody.PathFlags",
+          "SteeringBody.PathLastProgress",
+          "SteeringBody.PathStuckBuffer",
+          "SteeringBody.PathSubpathDist",
+          "SteeringBody.PathTailDist",
+          "SteeringBody.PathTargetPos",
+          "SteeringBody.PathTotalCount",
+          "SteeringBody.PathTotalDist",
+          "SteeringBody.Pos",
+          "SteeringBody.Segment",
+          "SteeringBody.Subpath",
+          "SteeringBody.SubpathIndex",
+          "SteeringBody.Vel",
+          "WorldState._nextTileLinkOrder",
+          "events"
+        ],
+        "reads": [
+          "CreatureState.Body",
+          "CreatureState.CreatureTypeId",
+          "CreatureState.Health",
+          "CreatureState.Id",
+          "CreatureState.LinkWorld",
+          "CreatureState.OwnerPlayerId",
+          "CreatureState.PrisonOwnerPlayerId",
+          "CreatureState.UtilityNewState",
+          "CreatureState._posX",
+          "CreatureState._posY",
+          "ObjectState.Id",
+          "ObjectState.LinkWorld",
+          "ObjectState.ObjectTypeId",
+          "ObjectState._inHand",
+          "PlayerState.KeeperFrameAfterDefeat",
+          "PlayerState.KilledByPlayerId",
+          "PlayerState.PlayerId",
+          "SimulationContext.IdleActionsPolledThisTick",
+          "SimulationContext.Tick",
+          "WorldState.ActivePlayerOrderSlots",
+          "WorldState.Height",
+          "WorldState.Width",
+          "WorldState._creatures",
+          "WorldState._objects",
+          "WorldState._players",
+          "WorldState._tiles"
+        ],
+        "systemOwnedWrites": []
+      },
+      "throughHubs": {
+        "methods": 101,
+        "delegateCalls": 2,
+        "cells": [
+          "W",
+          "R",
+          "W",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "W",
+          "W",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [],
+        "reads": [],
+        "systemOwnedWrites": []
+      }
+    },
+    {
+      "number": 90,
       "phase": "PlayerFrame",
       "name": "RoomBuildWaveSystem",
       "kind": "system",
@@ -25190,7 +25835,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 700,
+        "methods": 721,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25203,7 +25848,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -25319,15 +25964,21 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.Setting",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
@@ -25484,9 +26135,12 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -25539,6 +26193,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
@@ -25556,7 +26211,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1054,
+        "methods": 1063,
         "delegateCalls": 25,
         "cells": [
           "W",
@@ -25569,7 +26224,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -25802,7 +26457,7 @@
       }
     },
     {
-      "number": 89,
+      "number": 91,
       "phase": "PlayerFrame",
       "name": "RoomSellWaveSystem",
       "kind": "system",
@@ -25810,7 +26465,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 313,
+        "methods": 335,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25823,7 +26478,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -25854,14 +26509,20 @@
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
           "Dk2Lcg.Seed",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -25937,8 +26598,11 @@
           "CreatureState._posY",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -25970,6 +26634,7 @@
           "WorldState.RoomSellWaveSlots",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -25979,7 +26644,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 313,
+        "methods": 335,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -25992,7 +26657,7 @@
           "R",
           "",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -26004,7 +26669,7 @@
       }
     },
     {
-      "number": 90,
+      "number": 92,
       "phase": "PlayerFrame",
       "name": "ResearchSystem",
       "kind": "system",
@@ -26069,7 +26734,7 @@
       }
     },
     {
-      "number": 91,
+      "number": 93,
       "phase": "PlayerFrame",
       "name": "ManufactureDecaySystem",
       "kind": "system",
@@ -26132,7 +26797,7 @@
       }
     },
     {
-      "number": 92,
+      "number": 94,
       "phase": "Needs",
       "name": "ObjectReactionSystem",
       "kind": "system",
@@ -26198,7 +26863,7 @@
       }
     },
     {
-      "number": 93,
+      "number": 95,
       "phase": "Needs",
       "name": "CreatureHealthSystem",
       "kind": "system",
@@ -26206,7 +26871,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 397,
+        "methods": 406,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -26219,7 +26884,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -26243,6 +26908,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -26350,9 +27016,15 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -26478,6 +27150,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -26489,7 +27162,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 842,
+        "methods": 851,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -26502,7 +27175,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -26561,6 +27234,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -26762,7 +27436,7 @@
       }
     },
     {
-      "number": 94,
+      "number": 96,
       "phase": "Needs",
       "name": "PrisonSystem",
       "kind": "system",
@@ -26770,7 +27444,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 472,
+        "methods": 481,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -26783,7 +27457,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -26814,6 +27488,7 @@
           "CreatureState.AttackingKind",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
+          "CreatureState.BodyNativeTag",
           "CreatureState.BodyOwnerPlayerId",
           "CreatureState.BodySinkState",
           "CreatureState.CarriedCreatureId",
@@ -26920,10 +27595,16 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
+          "ObjectState.BeingDragged",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.PosZ",
@@ -27048,6 +27729,7 @@
           "WorldState.Messages",
           "WorldState.ObjectCreationRandom",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatureIdentityRandom",
@@ -27062,7 +27744,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 901,
+        "methods": 910,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27075,7 +27757,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -27143,6 +27825,7 @@
           "ObjectState.ChickenCanEscape",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "PlayerLevelStatistics.AtVerdict",
           "PlayerLevelStatistics.CreatureTraining",
@@ -27337,7 +28020,7 @@
       }
     },
     {
-      "number": 95,
+      "number": 97,
       "phase": "Needs",
       "name": "RescueSystem",
       "kind": "system",
@@ -27659,7 +28342,7 @@
       }
     },
     {
-      "number": 96,
+      "number": 98,
       "phase": "Needs",
       "name": "PrisonerEatSystem",
       "kind": "system",
@@ -27667,7 +28350,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 307,
+        "methods": 310,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -27680,7 +28363,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -27771,8 +28454,11 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.TileLink",
           "PlayerMessageQueue._entries",
           "PlayerMessageQueue._nextId",
@@ -27863,6 +28549,7 @@
           "WorldState.Height",
           "WorldState.Messages",
           "WorldState.RoomSweepCache",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._creatures",
@@ -27877,7 +28564,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 426,
+        "methods": 429,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -27890,7 +28577,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "",
           "",
           "W"
@@ -27972,7 +28659,7 @@
       }
     },
     {
-      "number": 97,
+      "number": 99,
       "phase": "Needs",
       "name": "PrisonerWanderSystem",
       "kind": "system",
@@ -28271,7 +28958,7 @@
       }
     },
     {
-      "number": 98,
+      "number": 100,
       "phase": "Verdict",
       "name": "DungeonHeartSystem(frames: false)",
       "kind": "system",
@@ -28279,7 +28966,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 555,
+        "methods": 564,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -28292,7 +28979,7 @@
           "R",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -28315,6 +29002,7 @@
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.BodyNativeTag",
           "CreatureState.ClaimAction",
           "CreatureState.CollapseDue",
           "CreatureState.CombatPitAction",
@@ -28396,15 +29084,21 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -28543,9 +29237,12 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -28595,6 +29292,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.Triggers",
           "WorldState.Width",
           "WorldState._players",
@@ -28611,7 +29309,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 869,
+        "methods": 878,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -28624,7 +29322,7 @@
           "W",
           "W",
           "W",
-          "R",
+          "W",
           "W",
           "",
           "W"
@@ -28834,7 +29532,7 @@
       }
     },
     {
-      "number": 99,
+      "number": 101,
       "phase": "Verdict",
       "name": "NeutralAmbientEffectSystem",
       "kind": "system",
@@ -28907,7 +29605,7 @@
       }
     },
     {
-      "number": 100,
+      "number": 102,
       "phase": "Verdict",
       "name": "TremorSystem",
       "kind": "system",
@@ -28915,7 +29613,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 452,
+        "methods": 474,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -29016,15 +29714,21 @@
           "MeshRouter._pred",
           "MeshRouter._route",
           "MeshRouter._stamp",
+          "NativeThingSlotPool._count",
+          "NativeThingSlotPool._cursor",
+          "NativeThingSlotPool._occupied",
           "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
           "ObjectState.ChickenScale",
+          "ObjectState.DrawHeightOffset",
           "ObjectState.GoldHeld",
           "ObjectState.HatcheryRoomAnchorTileIndex",
           "ObjectState.LinkWorld",
+          "ObjectState.NativeTag",
           "ObjectState.OwnerPlayerId",
+          "ObjectState.RenderScaleOverride",
           "ObjectState.StoredRoomAnchorTileIndex",
           "ObjectState.TileLink",
           "ObjectState._tileIndex",
@@ -29150,8 +29854,11 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.PosX",
+          "ObjectState.PosY",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "ObjectState._carriedByCreatureId",
@@ -29190,6 +29897,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.ThingSlots",
           "WorldState.TremorSlots",
           "WorldState.Width",
           "WorldState._creatures",
@@ -29206,7 +29914,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 558,
+        "methods": 578,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -29296,7 +30004,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 566,
+      "methods": 575,
       "rows": [
         1,
         3,
@@ -29321,13 +30029,13 @@
         55,
         57,
         60,
-        69,
-        83,
+        70,
         84,
-        88,
-        93,
-        94,
-        98
+        85,
+        90,
+        95,
+        96,
+        100
       ]
     },
     {
@@ -29366,18 +30074,18 @@
         54,
         56,
         59,
-        65,
         66,
         67,
-        73,
-        88,
-        93,
-        94,
+        68,
+        74,
+        90,
         95,
         96,
         97,
         98,
-        100
+        99,
+        100,
+        102
       ]
     }
   ],
@@ -29490,6 +30198,8 @@
     "DK2.Simulation.ManaPressureState": "Players",
     "DK2.Simulation.ManufactureOrder": "Players",
     "DK2.Simulation.NativeCreatureTag": "Creatures",
+    "DK2.Simulation.NativeThingSlotPool": "World",
+    "DK2.Simulation.NativeThingTag": "shared",
     "DK2.Simulation.NavStamp": "Navigation",
     "DK2.Simulation.Navigation.WorldSteering": "Navigation",
     "DK2.Simulation.Navigation.WorldSteering.DoorKey": "Navigation",
@@ -29564,6 +30274,7 @@
     "DK2.Core.FpPosition3: Caches & scratch, Objects & shots",
     "DK2.Core.TilePos: Caches & scratch, Events out, Doors & traps, Tiles",
     "DK2.Simulation.CreatureState: Caches & scratch, Creatures, Events out",
+    "DK2.Simulation.NativeThingTag: Caches & scratch, World, Objects & shots, Level script",
     "DK2.Simulation.ObjectState: Objects & shots, Events out",
     "DK2.Simulation.ThingTileLink: Caches & scratch, Objects & shots"
   ],
@@ -29598,10 +30309,10 @@
         19,
         22,
         44,
-        69,
-        88,
-        98,
-        100
+        70,
+        90,
+        100,
+        102
       ]
     },
     {
@@ -29613,17 +30324,17 @@
         19,
         22,
         44,
-        69,
-        88,
-        98,
-        100
+        70,
+        90,
+        100,
+        102
       ]
     },
     {
       "field": "CallToArmsRules.s_routeScratch",
       "column": "Caches & scratch",
       "writers": [
-        65
+        66
       ]
     },
     {
@@ -29717,29 +30428,29 @@
         59,
         60,
         61,
-        65,
         66,
         67,
-        69,
+        68,
         70,
         71,
-        73,
+        72,
         74,
-        76,
-        78,
-        82,
+        75,
+        77,
+        79,
         83,
         84,
         85,
-        88,
-        89,
-        93,
-        94,
+        86,
+        90,
+        91,
         95,
         96,
         97,
         98,
-        100
+        99,
+        100,
+        102
       ]
     },
     {
@@ -29778,18 +30489,18 @@
         54,
         56,
         59,
-        65,
         66,
         67,
-        73,
-        88,
-        93,
-        94,
+        68,
+        74,
+        90,
         95,
         96,
         97,
         98,
-        100
+        99,
+        100,
+        102
       ]
     },
     {
@@ -29828,31 +30539,31 @@
     {
       "field": "CallToArmsSystem._creatures",
       "writers": [
-        65
+        66
       ]
     },
     {
       "field": "CallToArmsSystem._flags",
       "writers": [
-        65
+        66
       ]
     },
     {
       "field": "CasinoSystem._piles",
       "writers": [
-        75
+        76
       ]
     },
     {
       "field": "CasinoSystem._runs",
       "writers": [
-        75
+        76
       ]
     },
     {
       "field": "CasinoSystem._settles",
       "writers": [
-        75
+        76
       ]
     },
     {
@@ -29980,49 +30691,49 @@
     {
       "field": "HatedCompanySystem._active",
       "writers": [
-        78
+        79
       ]
     },
     {
       "field": "HatedCompanySystem._delta",
       "writers": [
-        78
+        79
       ]
     },
     {
       "field": "HatedCompanySystem._holders",
       "writers": [
-        78
+        79
       ]
     },
     {
       "field": "HatedCompanySystem._rooms",
       "writers": [
-        78
+        79
       ]
     },
     {
       "field": "HeartDefenceSystem._dispatches",
       "writers": [
-        73
+        74
       ]
     },
     {
       "field": "HeartDefenceSystem._gathering",
       "writers": [
-        73
+        74
       ]
     },
     {
       "field": "HeartDefenceSystem._reporting",
       "writers": [
-        73
+        74
       ]
     },
     {
       "field": "HeartDefenceSystem.s_routeScratch",
       "writers": [
-        73
+        74
       ]
     },
     {
@@ -30055,6 +30766,12 @@
       ]
     },
     {
+      "field": "LibraryBookRemovalSystem._dead",
+      "writers": [
+        62
+      ]
+    },
+    {
       "field": "NeutralAdoptionSystem._sight",
       "writers": [
         26
@@ -30075,41 +30792,41 @@
     {
       "field": "RoomBorderFlameSystem._births",
       "writers": [
-        81
+        82
       ]
     },
     {
       "field": "RoomBorderFlameSystem._next",
       "writers": [
-        81
+        82
       ]
     },
     {
       "field": "RoomHealthSystem._anyGain",
       "writers": [
-        82
+        83
       ]
     },
     {
       "field": "RoomHealthSystem._checked",
       "writers": [
-        82
+        83
       ]
     },
     {
       "field": "RoomTickSystem._rooms",
       "writers": [
         53,
-        71,
-        98
+        72,
+        100
       ]
     },
     {
       "field": "RoomTickSystem._world",
       "writers": [
         53,
-        71,
-        98
+        72,
+        100
       ]
     },
     {
@@ -30157,13 +30874,13 @@
     {
       "field": "StoreSweepSystem._pile",
       "writers": [
-        72
+        73
       ]
     },
     {
       "field": "StoreSweepSystem._sweepTurn",
       "writers": [
-        72
+        73
       ]
     },
     {
@@ -30203,13 +30920,13 @@
     {
       "field": "WalkOverGoldSystem._chickens",
       "writers": [
-        68
+        69
       ]
     },
     {
       "field": "WalkOverGoldSystem._piles",
       "writers": [
-        68
+        69
       ]
     }
   ]
