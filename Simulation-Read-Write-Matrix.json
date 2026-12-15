@@ -1,6 +1,6 @@
 {
-  "files": 535,
-  "methods": 3526,
+  "files": 537,
+  "methods": 3527,
   "columns": [
     "Tiles",
     "Creatures",
@@ -4636,7 +4636,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1083,
+        "methods": 1084,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -5080,6 +5080,7 @@
           "PlayerState.CallToArms",
           "PlayerState.CreaturePoolDrawn",
           "PlayerState.Hand",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
           "PlayerState.Status",
@@ -5155,7 +5156,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1359,
+        "methods": 1360,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5928,7 +5929,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 856,
+        "methods": 857,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -6296,6 +6297,7 @@
           "OwnedAreaBounds.Minimum",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
@@ -6368,7 +6370,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1168,
+        "methods": 1169,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -9311,7 +9313,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 667,
+        "methods": 668,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -9577,6 +9579,7 @@
           "ObjectState._tileIndex",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
@@ -9646,7 +9649,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1125,
+        "methods": 1126,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -16166,7 +16169,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 556,
+        "methods": 557,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -16487,6 +16490,7 @@
           "PlayerState.CallToArms",
           "PlayerState.CreaturePoolDrawn",
           "PlayerState.Hand",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.HeartRuined",
           "PlayerState.PlayerId",
           "PlayerState.Status",
@@ -16549,7 +16553,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 968,
+        "methods": 969,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -17312,7 +17316,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 448,
+        "methods": 449,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -17568,6 +17572,7 @@
           "ObjectState._inHand",
           "PlayerState.AlliedWith",
           "PlayerState.CallToArms",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.PlayerId",
           "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
@@ -17635,7 +17640,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 921,
+        "methods": 922,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -20262,6 +20267,7 @@
           "CreatureState.CarriedCreatureId",
           "CreatureState.CarriedObjectId",
           "CreatureState.ClaimActionTile",
+          "CreatureState.CollapseDue",
           "CreatureState.CorpseSequence",
           "CreatureState.CreationVelocityZ",
           "CreatureState.Creeping",
@@ -20396,6 +20402,7 @@
           "PlayerState.HeartHealth",
           "PlayerState.PlayerId",
           "SimRandom._algorithm",
+          "SimulationContext.HealthZeroedThisTick",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
           "TileState.Flags",
@@ -20438,7 +20445,6 @@
         "writes": [
           "CreatureState.BloodGroupIndex",
           "CreatureState.CameThroughPortal",
-          "CreatureState.CollapseDue",
           "CreatureState.CombatPitFighter",
           "CreatureState.CorpseSuppressed",
           "CreatureState.DeathUncounted",
@@ -23376,6 +23382,7 @@
         ],
         "reads": [
           "PlayerState.HeartDiedTick",
+          "PlayerState.HeartInvulnerable",
           "PlayerState.PlayerId",
           "RoomInstance.Definition",
           "RoomInstance.MaxX",
@@ -30153,6 +30160,7 @@
     "DK2.Simulation.Commands.CastSpellOnObjectCommand": "Commands in",
     "DK2.Simulation.Commands.ContinueAfterResultCommand": "Commands in",
     "DK2.Simulation.Commands.CreateImpCommand": "Commands in",
+    "DK2.Simulation.Commands.DeveloperCheatCommand": "Commands in",
     "DK2.Simulation.Commands.DismissFollowersCommand": "Commands in",
     "DK2.Simulation.Commands.DropCommand": "Commands in",
     "DK2.Simulation.Commands.FrightenPossessedCreatureCommand": "Commands in",
