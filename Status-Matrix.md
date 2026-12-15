@@ -8,23 +8,23 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 50 | 97 | 47 | 0 | 0 | 8 | 451 | 108 | 77 |
-| [Navigation](Decisions-by-System#navigation) | 35 | 67 | 33 | 1 | 0 | 13 | 194 | 96 | 32 |
+| [Simulation core](Decisions-by-System#simulation-core) | 50 | 97 | 47 | 0 | 0 | 8 | 451 | 111 | 77 |
+| [Navigation](Decisions-by-System#navigation) | 35 | 67 | 33 | 1 | 0 | 13 | 195 | 97 | 32 |
 | [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 50 | 125 | 72 | 3 | 1 | 16 | 270 | 119 | 72 |
 | [Creatures](Decisions-by-System#creatures) | 109 | 274 | 155 | 0 | 0 | 60 | 680 | 321 | 164 |
-| [Rooms](Decisions-by-System#rooms) | 77 | 168 | 88 | 1 | 0 | 37 | 678 | 294 | 155 |
+| [Rooms](Decisions-by-System#rooms) | 77 | 168 | 87 | 1 | 0 | 37 | 680 | 294 | 156 |
 | [Combat](Decisions-by-System#combat) | 40 | 122 | 53 | 0 | 0 | 33 | 340 | 144 | 92 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 33 | 54 | 28 | 0 | 0 | 32 | 469 | 182 | 115 |
-| [Doors and traps](Decisions-by-System#doors-and-traps) | 14 | 38 | 13 | 0 | 0 | 17 | 242 | 110 | 54 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 33 | 54 | 28 | 0 | 0 | 32 | 469 | 182 | 116 |
+| [Doors and traps](Decisions-by-System#doors-and-traps) | 14 | 38 | 13 | 0 | 0 | 17 | 242 | 111 | 54 |
 | [Heroes](Decisions-by-System#heroes) | 10 | 25 | 11 | 0 | 0 | 7 | 58 | 35 | 9 |
-| [Computer keeper](Decisions-by-System#computer-keeper) | 12 | 38 | 17 | 0 | 0 | 3 | 169 | 105 | 29 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 28 | 77 | 41 | 0 | 0 | 16 | 371 | 130 | 76 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 11 | 441 | 90 | 94 |
+| [Computer keeper](Decisions-by-System#computer-keeper) | 12 | 38 | 17 | 0 | 0 | 3 | 169 | 106 | 29 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 28 | 77 | 41 | 0 | 0 | 16 | 371 | 130 | 77 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 11 | 444 | 93 | 94 |
 | [HUD and front end](Decisions-by-System#hud-and-front-end) | 35 | 29 | 15 | 0 | 1 | 52 | 1031 | 181 | 163 |
 | [Audio](Decisions-by-System#audio) | 17 | 8 | 7 | 0 | 0 | 8 | 390 | 94 | 95 |
 | [Data formats](Decisions-by-System#data-formats) | 17 | 23 | 9 | 0 | 0 | 11 | 222 | 41 | 28 |
 | [Art and assets](Decisions-by-System#art-and-assets) | 32 | 55 | 18 | 0 | 0 | 27 | 492 | 134 | 100 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 11 | 415 | 76 | 92 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 11 | 418 | 79 | 92 |
 | [Godot presentation](Decisions-by-System#godot-presentation) | 12 | 12 | 4 | 0 | 0 | 9 | 86 | 20 | 23 |
-| [Tooling and process](Decisions-by-System#tooling-and-process) | 33 | 61 | 31 | 0 | 0 | 18 | 317 | 37 | 32 |
+| [Tooling and process](Decisions-by-System#tooling-and-process) | 33 | 61 | 31 | 0 | 0 | 18 | 317 | 38 | 32 |
 | [Legal](Decisions-by-System#legal) | 1 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
