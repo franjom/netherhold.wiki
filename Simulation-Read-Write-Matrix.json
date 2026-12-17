@@ -1,6 +1,6 @@
 {
-  "files": 545,
-  "methods": 3558,
+  "files": 547,
+  "methods": 3578,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 936,
+        "methods": 949,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -531,7 +531,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1357,
+        "methods": 1376,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -638,6 +638,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -773,7 +774,7 @@
         "RescuePrioritySystem.Execute"
       ],
       "core": {
-        "methods": 47,
+        "methods": 50,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -826,7 +827,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 47,
+        "methods": 50,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -859,7 +860,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 604,
+        "methods": 606,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -1114,6 +1115,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -1225,7 +1227,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 930,
+        "methods": 1010,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -1263,8 +1265,24 @@
           "CreatureState.ReaperHidden",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -1306,6 +1324,8 @@
           "PlayerState.Status",
           "PlayerState.StatusTick",
           "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "StructureBlocks.Cache.Blocks",
           "StructureBlocks.Cache.Database",
           "StructureBlocks.Cache.KeyWrites",
@@ -1381,6 +1401,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "PlayerLevelStatistics.CreaturesConverted",
           "PlayerLevelStatistics.DungeonHeartsDestroyed",
           "PlayerLevelStatistics.MoneySpent",
@@ -1431,6 +1456,7 @@
           "WorldSteering._cryptSnapshot",
           "WorldSteering._database",
           "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
           "WorldSteering._wholeBuilds"
         ],
         "systemOwnedWrites": []
@@ -1522,7 +1548,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 375,
+        "methods": 377,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1620,6 +1646,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -1713,7 +1740,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 375,
+        "methods": 377,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1746,7 +1773,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 373,
+        "methods": 375,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1860,6 +1887,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -1955,7 +1983,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 373,
+        "methods": 375,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1988,7 +2016,7 @@
         "BlueprintSystem.Execute"
       ],
       "core": {
-        "methods": 143,
+        "methods": 145,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -2118,7 +2146,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 143,
+        "methods": 145,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -2151,7 +2179,7 @@
         "AutoFurnitureSystem.Execute"
       ],
       "core": {
-        "methods": 561,
+        "methods": 569,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -2475,7 +2503,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1122,
+        "methods": 1137,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -2673,6 +2701,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -2834,7 +2863,7 @@
         "TempleSacrificeSystem.Execute"
       ],
       "core": {
-        "methods": 33,
+        "methods": 36,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -2883,7 +2912,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 33,
+        "methods": 36,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -2916,7 +2945,7 @@
         "GraveyardSystem.Execute"
       ],
       "core": {
-        "methods": 34,
+        "methods": 37,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -2966,7 +2995,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 34,
+        "methods": 37,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -2999,7 +3028,7 @@
         "CasinoLeverSystem.Execute"
       ],
       "core": {
-        "methods": 52,
+        "methods": 55,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -3061,7 +3090,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 52,
+        "methods": 55,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -3094,7 +3123,7 @@
         "PrisonSwitchSystem.Execute"
       ],
       "core": {
-        "methods": 105,
+        "methods": 107,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -3160,7 +3189,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 105,
+        "methods": 107,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -3357,7 +3386,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 289,
+        "methods": 291,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -3473,7 +3502,7 @@
         "KeeperSpellSystem.Execute"
       ],
       "core": {
-        "methods": 339,
+        "methods": 341,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -3603,7 +3632,6 @@
           "PlayerState.PlayerId",
           "PlayerState.Status",
           "RoomInstance.Definition",
-          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -3650,7 +3678,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 472,
+        "methods": 474,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -3756,7 +3784,7 @@
         "CreateImpCastSystem.Execute"
       ],
       "core": {
-        "methods": 156,
+        "methods": 158,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -3820,7 +3848,6 @@
           "PlayerState.Availabilities",
           "PlayerState.PlayerId",
           "RoomInstance.Definition",
-          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -3851,7 +3878,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 293,
+        "methods": 295,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -4331,7 +4358,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1215,
+        "methods": 1216,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -4499,6 +4526,7 @@
           "TileState.PitFightSeenTick",
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -4736,7 +4764,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1111,
+        "methods": 1131,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -4850,6 +4878,8 @@
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PhysicalVelocityX",
+          "CreatureState.PhysicalVelocityY",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
@@ -5059,6 +5089,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -5260,7 +5291,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1409,
+        "methods": 1429,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5301,8 +5332,6 @@
           "CreatureState.NameIndex",
           "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
-          "CreatureState.PhysicalVelocityX",
-          "CreatureState.PhysicalVelocityY",
           "CreatureState.PitTransportAfter",
           "CreatureState.PitTransportFloorHeight",
           "CreatureState.PitTransportPhase",
@@ -5475,7 +5504,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 224,
+        "methods": 226,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5662,7 +5691,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 224,
+        "methods": 226,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -5698,7 +5727,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 416,
+        "methods": 418,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -5948,7 +5977,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 525,
+        "methods": 527,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -6043,7 +6072,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 884,
+        "methods": 894,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -6285,6 +6314,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -6427,6 +6457,7 @@
           "ReinforcementActionState.Active",
           "ReinforcementActionState.Target",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -6488,7 +6519,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1270,
+        "methods": 1279,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -6728,7 +6759,6 @@
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.SlapCount",
-          "RoomInstance.InteriorTileIndices",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
@@ -7119,7 +7149,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 851,
+        "methods": 931,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -7263,6 +7293,7 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState.WhipActionStartedTick",
           "CreatureState.WhipActionTargetTag",
@@ -7271,11 +7302,26 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
           "KillTally._0",
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
@@ -7364,6 +7410,8 @@
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
           "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
           "SteeringBody.PathFlags",
@@ -7406,6 +7454,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -7516,6 +7565,11 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -7597,6 +7651,7 @@
           "WorldSteering._cryptSnapshot",
           "WorldSteering._database",
           "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
           "WorldSteering._wholeBuilds"
         ],
         "systemOwnedWrites": []
@@ -7614,7 +7669,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 435,
+        "methods": 440,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -7810,8 +7865,10 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.AutoPlaced",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
+          "ObjectState.OwnerPlayerId",
           "ObjectState.PosX",
           "ObjectState.PosY",
           "ObjectState.TileLink",
@@ -7871,7 +7928,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 536,
+        "methods": 540,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -7971,7 +8028,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 511,
+        "methods": 513,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -8251,7 +8308,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 613,
+        "methods": 615,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -8351,7 +8408,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 547,
+        "methods": 549,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -8620,7 +8677,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1108,
+        "methods": 1117,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -8822,6 +8879,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -8997,7 +9055,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 492,
+        "methods": 494,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -9286,7 +9344,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1057,
+        "methods": 1066,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -9478,6 +9536,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -9646,7 +9705,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 679,
+        "methods": 681,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -9985,7 +10044,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1232,
+        "methods": 1241,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -10189,6 +10248,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -10354,7 +10414,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 605,
+        "methods": 631,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -10482,6 +10542,7 @@
           "CreatureState.TileLink",
           "CreatureState.TimerTicks",
           "CreatureState.TortureActionStartedTick",
+          "CreatureState.TortureRoll",
           "CreatureState.TrainingActionHitDone",
           "CreatureState.TrainingActionId",
           "CreatureState.TrainingActionStartedTick",
@@ -10550,6 +10611,7 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "RoomInstance.WallSlots",
           "SimulationContext.DropRecoveryCompletedThisTick",
           "SimulationContext.DyingStatesUpdatedThisTick",
           "SteeringBody.IgnoreBlocker",
@@ -10653,6 +10715,7 @@
           "NavMesh._py",
           "NavMesh._triCount",
           "NavMesh._v",
+          "ObjectState.AutoPlaced",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -10722,7 +10785,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1096,
+        "methods": 1128,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10863,6 +10926,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -11243,7 +11307,7 @@
         "FinaleSystem.EndTurn"
       ],
       "core": {
-        "methods": 291,
+        "methods": 293,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -11418,7 +11482,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 411,
+        "methods": 413,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -11521,7 +11585,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 331,
+        "methods": 333,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -11743,7 +11807,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 451,
+        "methods": 453,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -11854,7 +11918,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 315,
+        "methods": 317,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -12078,7 +12142,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 437,
+        "methods": 439,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -12189,7 +12253,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 340,
+        "methods": 342,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -12399,7 +12463,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 462,
+        "methods": 464,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -12509,7 +12573,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 323,
+        "methods": 325,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -12760,8 +12824,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 755,
-        "delegateCalls": 24,
+        "methods": 954,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -12779,7 +12843,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.BloodGroupIndex",
@@ -12823,8 +12888,49 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -12857,6 +12963,14 @@
           "PlayerState.StatusTick",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -12878,6 +12992,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -12913,7 +13028,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -12936,8 +13066,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -12955,6 +13090,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -12964,11 +13104,15 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
           "RoomInstance.InteriorTileIndices",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -12997,13 +13141,24 @@
           "WorldState.Messages",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -13020,7 +13175,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 632,
+        "methods": 634,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -13364,7 +13519,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1148,
+        "methods": 1156,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -13548,6 +13703,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -13714,7 +13870,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 1161,
+        "methods": 1163,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -14190,7 +14346,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1599,
+        "methods": 1607,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -14346,6 +14502,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -14565,7 +14722,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 614,
+        "methods": 616,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -14892,7 +15049,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1200,
+        "methods": 1209,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -15102,6 +15259,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -15272,7 +15430,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 851,
+        "methods": 860,
         "delegateCalls": 12,
         "cells": [
           "W",
@@ -15494,6 +15652,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -15610,6 +15769,7 @@
           "ReinforcementActionState.Active",
           "ReinforcementActionState.Target",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -15661,7 +15821,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1222,
+        "methods": 1230,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -15884,7 +16044,6 @@
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
-          "RoomInstance.InteriorTileIndices",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TrapState.PlayerId",
@@ -16178,7 +16337,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 345,
+        "methods": 347,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16450,8 +16609,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 731,
-        "delegateCalls": 25,
+        "methods": 930,
+        "delegateCalls": 27,
         "cells": [
           "W",
           "W",
@@ -16469,7 +16628,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.BloodGroupIndex",
@@ -16495,8 +16655,49 @@
           "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -16526,6 +16727,14 @@
           "PlayerState.StatusTick",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -16547,6 +16756,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -16582,7 +16792,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -16604,8 +16829,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -16623,6 +16853,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -16632,10 +16867,14 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -16663,12 +16902,23 @@
           "WorldState.GameMode",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -16682,7 +16932,7 @@
         "TrainingActionSystem.Execute"
       ],
       "core": {
-        "methods": 143,
+        "methods": 145,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -16799,7 +17049,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 143,
+        "methods": 145,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -16832,7 +17082,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 572,
+        "methods": 574,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -17219,7 +17469,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1021,
+        "methods": 1098,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -17257,8 +17507,24 @@
           "CreatureState.ReaperHidden",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -17312,6 +17578,8 @@
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "StructureBlocks.Cache.Blocks",
           "StructureBlocks.Cache.Database",
           "StructureBlocks.Cache.KeyWrites",
@@ -17337,6 +17605,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -17425,6 +17694,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -17475,6 +17749,7 @@
           "WorldSteering._cryptSnapshot",
           "WorldSteering._database",
           "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
           "WorldSteering._wholeBuilds"
         ],
         "systemOwnedWrites": []
@@ -17489,7 +17764,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 345,
+        "methods": 347,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -17761,8 +18036,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 731,
-        "delegateCalls": 25,
+        "methods": 930,
+        "delegateCalls": 27,
         "cells": [
           "W",
           "W",
@@ -17780,7 +18055,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.BloodGroupIndex",
@@ -17806,8 +18082,49 @@
           "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -17837,6 +18154,14 @@
           "PlayerState.StatusTick",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -17858,6 +18183,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -17893,7 +18219,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -17915,8 +18256,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -17934,6 +18280,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -17943,10 +18294,14 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -17974,12 +18329,23 @@
           "WorldState.GameMode",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -17993,7 +18359,7 @@
         "BoulderSystem.Execute"
       ],
       "core": {
-        "methods": 449,
+        "methods": 451,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -18317,7 +18683,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1029,
+        "methods": 1042,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -18412,6 +18778,7 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
@@ -18489,6 +18856,8 @@
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "StructureBlocks.Cache.Blocks",
           "StructureBlocks.Cache.Database",
           "StructureBlocks.Cache.KeyWrites",
@@ -18516,6 +18885,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -18681,7 +19051,7 @@
         "ObjectMovementSystem.Execute"
       ],
       "core": {
-        "methods": 282,
+        "methods": 284,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -18848,7 +19218,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 405,
+        "methods": 407,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18948,7 +19318,7 @@
         "HatcherySystem.Execute"
       ],
       "core": {
-        "methods": 152,
+        "methods": 154,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -19050,7 +19420,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 289,
+        "methods": 291,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19157,7 +19527,7 @@
         "TrapSystem.Execute"
       ],
       "core": {
-        "methods": 413,
+        "methods": 415,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -19451,7 +19821,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 528,
+        "methods": 530,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -19550,7 +19920,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 345,
+        "methods": 347,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -19822,8 +20192,8 @@
         ]
       },
       "throughHubs": {
-        "methods": 731,
-        "delegateCalls": 25,
+        "methods": 930,
+        "delegateCalls": 27,
         "cells": [
           "W",
           "W",
@@ -19841,7 +20211,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.BloodGroupIndex",
@@ -19867,8 +20238,49 @@
           "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -19898,6 +20310,14 @@
           "PlayerState.StatusTick",
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -19919,6 +20339,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -19954,7 +20375,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -19976,8 +20412,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -19995,6 +20436,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -20004,10 +20450,14 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -20035,12 +20485,23 @@
           "WorldState.GameMode",
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -20171,7 +20632,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 310,
+        "methods": 312,
         "delegateCalls": 3,
         "cells": [
           "W",
@@ -20312,8 +20773,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 723,
-        "delegateCalls": 24,
+        "methods": 922,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -20331,7 +20792,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureSlotPool._free",
@@ -20464,6 +20926,7 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState.WhipActionStartedTick",
           "CreatureState.WhipActionTargetTag",
@@ -20472,14 +20935,54 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
           "KillTally._0",
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.BeingDragged",
           "ObjectState.Cell",
@@ -20541,6 +21044,9 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
           "SteeringBody.PathFlags",
@@ -20556,6 +21062,11 @@
           "SteeringBody.Subpath",
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -20578,6 +21089,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -20625,6 +21137,21 @@
           "WorldState._nextObjectId",
           "WorldState._nextTileLinkOrder",
           "WorldState._objects",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
           "Xoshiro256StarStar._s2",
@@ -20659,12 +21186,16 @@
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReturnRoom",
           "CreatureState.ReturnToJob",
-          "CreatureState.UtilityNewState",
           "CreatureState._inHand",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -20683,6 +21214,11 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -20697,6 +21233,7 @@
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.CreaturePoolDrawn",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
@@ -20717,6 +21254,9 @@
           "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -20752,6 +21292,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
@@ -20760,9 +21301,19 @@
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
+          "WorldState._navStamps",
           "WorldState._players",
           "WorldState._tiles",
-          "WorldState._traps"
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -20776,7 +21327,7 @@
         "DeadBodySystem.Execute"
       ],
       "core": {
-        "methods": 115,
+        "methods": 117,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -20861,7 +21412,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 115,
+        "methods": 117,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -20942,7 +21493,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 209,
+        "methods": 211,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -21264,8 +21815,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 721,
-        "delegateCalls": 24,
+        "methods": 920,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -21283,7 +21834,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.ActionAnimationFlags",
@@ -21355,11 +21907,52 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState.WhipActionStartedTick",
           "CreatureState.WhipActionTargetTag",
           "CreatureState.WhipAnimationDone",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -21399,6 +21992,14 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -21420,6 +22021,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -21455,7 +22057,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -21480,8 +22097,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -21499,6 +22121,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -21508,6 +22135,7 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
@@ -21524,6 +22152,9 @@
           "RoomInstance.OwnerPlayerId",
           "RoomInstance.TileIndices",
           "RoomInstance._tileIndices",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -21553,13 +22184,24 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
@@ -21573,7 +22215,7 @@
         "HeartDestructionSystem.Execute"
       ],
       "core": {
-        "methods": 413,
+        "methods": 542,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -21582,7 +22224,7 @@
           "W",
           "W",
           "",
-          "",
+          "W",
           "R",
           "W",
           "W",
@@ -21593,14 +22235,25 @@
         ],
         "hubs": [],
         "writes": [
+          "CreatureState.ActionAnimationFlags",
+          "CreatureState.ActionAnimationPhase",
+          "CreatureState.ActionAnimationPreviousPhase",
+          "CreatureState.ActionAnimationRate",
+          "CreatureState.ActionArtSlot",
+          "CreatureState.ActionCount",
+          "CreatureState.ActionHandlerDone",
+          "CreatureState.ActionUntilTick",
           "CreatureState.AttackAbnormalTargets",
           "CreatureState.AttackRangeSquared",
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
+          "CreatureState.CombatPitAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CorpseSuppressed",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.CryptRestActionTick",
           "CreatureState.Dk2StateId",
           "CreatureState.DroppedOnARoom",
           "CreatureState.DroppedTick",
@@ -21615,33 +22268,73 @@
           "CreatureState.Health",
           "CreatureState.HeldPlaceStamp",
           "CreatureState.HookCountdown",
+          "CreatureState.IdleAction",
           "CreatureState.LandingDropperPlayerId",
           "CreatureState.LandingPending",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.OwnerPlayerId",
           "CreatureState.PickupTick",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PitTransportFloorHeight",
           "CreatureState.PosZ",
+          "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
           "CreatureState.PreviousHeading",
+          "CreatureState.ReaperChickenActionStart",
+          "CreatureState.ReaperChickenActionTargetId",
           "CreatureState.ReaperStateAgeTicks",
+          "CreatureState.ReinforcementAction",
           "CreatureState.RouteOptions",
           "CreatureState.SecretDoorTask",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
+          "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
+          "CreatureState.TeleportAction",
+          "CreatureState.TeleportActionUntilTick",
           "CreatureState.TileLink",
+          "CreatureState.TortureActionStartedTick",
+          "CreatureState.TrainingActionHitDone",
+          "CreatureState.TrainingActionId",
+          "CreatureState.TrainingActionStartedTick",
+          "CreatureState.TrainingSpellSlot",
+          "CreatureState.TrainingTargetObjectId",
+          "CreatureState.Tunnel",
+          "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "CreatureState.WorkSlot",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
+          "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -21687,6 +22380,8 @@
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
           "SimulationContext.LandingDueThisTick",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
           "SteeringBody.PathFlags",
@@ -21722,6 +22417,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -21736,6 +22432,7 @@
           "TileState.WorkshopLavaSpillTimer",
           "TileState.WorkshopSmokeTimer",
           "TileState.WorkshopSteamTimer",
+          "TunnelRecord.Digging",
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState.ObjectMade",
@@ -21751,17 +22448,31 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
           "CreatureState.Body",
           "CreatureState.CreatureTypeId",
+          "CreatureState.CurrentJob",
+          "CreatureState.DieInstantly",
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
           "CreatureState.LinkWorld",
           "CreatureState.PitTransportPhase",
+          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReturnRoom",
           "CreatureState.ReturnToJob",
-          "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._triCount",
+          "NavMesh._v",
           "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -21776,8 +22487,13 @@
           "PlayerState.HeartRuined",
           "PlayerState.KilledByPlayerId",
           "PlayerState.PlayerId",
+          "PlayerState.PossessedCreatureId",
           "PlayerState.Status",
+          "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
+          "ReinforcementActionState.Active",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -21807,21 +22523,26 @@
           "WorldState.Width",
           "WorldState._creatures",
           "WorldState._players",
-          "WorldState._tiles"
+          "WorldState._tiles",
+          "WorldSteering.Profiler",
+          "WorldSteering._database",
+          "WorldSteering._router",
+          "WorldSteering._waypoints",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 413,
-        "delegateCalls": 6,
+        "methods": 649,
+        "delegateCalls": 8,
         "cells": [
           "W",
           "W",
           "W",
           "W",
           "W",
-          "",
-          "",
+          "R",
+          "W",
           "R",
           "W",
           "W",
@@ -21830,9 +22551,78 @@
           "",
           "W"
         ],
-        "hubs": [],
-        "writes": [],
-        "reads": [],
+        "hubs": [
+          "WorldSteering.Refresh"
+        ],
+        "writes": [
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
+          "RoomIndex.s_wanted",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
+        ],
+        "reads": [
+          "DoorRegistry._doors",
+          "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
+          "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
+          "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
+          "WorldState.StructureCache",
+          "WorldState._doors",
+          "WorldState._navStamps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._routingGrid",
+          "WorldSteering._wholeBuilds"
+        ],
         "systemOwnedWrites": []
       }
     },
@@ -22175,7 +22965,7 @@
         "CallToArmsSystem.Execute"
       ],
       "core": {
-        "methods": 351,
+        "methods": 353,
         "delegateCalls": 3,
         "cells": [
           "R",
@@ -22409,7 +23199,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 467,
+        "methods": 469,
         "delegateCalls": 5,
         "cells": [
           "R",
@@ -22513,7 +23303,7 @@
         "ChickenSystem.Execute"
       ],
       "core": {
-        "methods": 269,
+        "methods": 271,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -22710,7 +23500,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 379,
+        "methods": 381,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -22811,7 +23601,7 @@
         "FogOfWarSystem.Execute"
       ],
       "core": {
-        "methods": 94,
+        "methods": 96,
         "delegateCalls": 0,
         "cells": [
           "W",
@@ -22893,7 +23683,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 233,
+        "methods": 235,
         "delegateCalls": 2,
         "cells": [
           "W",
@@ -23100,7 +23890,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 479,
+        "methods": 608,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -23109,9 +23899,9 @@
           "W",
           "W",
           "W",
-          "",
+          "W",
           "R",
-          "",
+          "W",
           "W",
           "W",
           "W",
@@ -23122,14 +23912,25 @@
         "writes": [
           "AutoFurnitureRules.s_roomTiles",
           "AutoFurnitureRules.s_slots",
+          "CreatureState.ActionAnimationFlags",
+          "CreatureState.ActionAnimationPhase",
+          "CreatureState.ActionAnimationPreviousPhase",
+          "CreatureState.ActionAnimationRate",
+          "CreatureState.ActionArtSlot",
+          "CreatureState.ActionCount",
+          "CreatureState.ActionHandlerDone",
+          "CreatureState.ActionUntilTick",
           "CreatureState.AttackAbnormalTargets",
           "CreatureState.AttackRangeSquared",
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
           "CreatureState.CollapseDue",
+          "CreatureState.CombatPitAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.CryptRestActionTick",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
           "CreatureState.EngagedRanged",
@@ -23144,18 +23945,59 @@
           "CreatureState.HealthSourcePlayerId",
           "CreatureState.HeldPlaceStamp",
           "CreatureState.HookCountdown",
+          "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.Level",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
+          "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.ReaperChickenActionStart",
+          "CreatureState.ReaperChickenActionTargetId",
           "CreatureState.ReaperStateAgeTicks",
+          "CreatureState.ReinforcementAction",
+          "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
+          "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
+          "CreatureState.TeleportAction",
+          "CreatureState.TeleportActionUntilTick",
+          "CreatureState.TortureActionStartedTick",
+          "CreatureState.TrainingActionHitDone",
+          "CreatureState.TrainingActionId",
+          "CreatureState.TrainingActionStartedTick",
+          "CreatureState.TrainingSpellSlot",
+          "CreatureState.TrainingTargetObjectId",
+          "CreatureState.Tunnel",
+          "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
           "DoorState.Health",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
+          "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -23191,6 +24033,23 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "SteeringBody.PathBufferCount",
+          "SteeringBody.PathFinished",
+          "SteeringBody.PathFlags",
+          "SteeringBody.PathLastProgress",
+          "SteeringBody.PathStuckBuffer",
+          "SteeringBody.PathSubpathDist",
+          "SteeringBody.PathTailDist",
+          "SteeringBody.PathTargetPos",
+          "SteeringBody.PathTotalCount",
+          "SteeringBody.PathTotalDist",
+          "SteeringBody.Pos",
+          "SteeringBody.Segment",
+          "SteeringBody.Subpath",
+          "SteeringBody.SubpathIndex",
+          "SteeringBody.Vel",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
@@ -23213,6 +24072,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -23228,6 +24088,7 @@
           "TileState.WorkshopSmokeTimer",
           "TileState.WorkshopSteamTimer",
           "TrapState.Health",
+          "TunnelRecord.Digging",
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState.ObjectMade",
@@ -23243,8 +24104,11 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
+          "CreatureState.Body",
           "CreatureState.CreatureTypeId",
           "CreatureState.CurrentJob",
+          "CreatureState.DieInstantly",
           "CreatureState.DroppedTask",
           "CreatureState.DroppedToDoJob",
           "CreatureState.Heading",
@@ -23254,9 +24118,9 @@
           "CreatureState.OwnerPlayerId",
           "CreatureState.Possessed",
           "CreatureState.PossessionColourChanged",
+          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReturnRoom",
           "CreatureState.ReturnToJob",
-          "CreatureState.UtilityNewState",
           "CreatureState.WorkFasterTicks",
           "CreatureState.WorkSlot",
           "CreatureState._carriedByCreatureId",
@@ -23265,6 +24129,17 @@
           "CreatureState._posY",
           "DoorRegistry._doors",
           "DoorState.TileLink",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._triCount",
+          "NavMesh._v",
           "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -23275,9 +24150,14 @@
           "OwnedAreaBounds.Maximum",
           "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
+          "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PlayerState.Status",
+          "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
+          "ReinforcementActionState.Active",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -23308,13 +24188,18 @@
           "WorldState._doors",
           "WorldState._players",
           "WorldState._tiles",
-          "WorldState._traps"
+          "WorldState._traps",
+          "WorldSteering.Profiler",
+          "WorldSteering._database",
+          "WorldSteering._router",
+          "WorldSteering._waypoints",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 818,
-        "delegateCalls": 24,
+        "methods": 1017,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -23332,18 +24217,11 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureSlotPool._free",
-          "CreatureState.ActionAnimationFlags",
-          "CreatureState.ActionAnimationPhase",
-          "CreatureState.ActionAnimationPreviousPhase",
-          "CreatureState.ActionAnimationRate",
-          "CreatureState.ActionArtSlot",
-          "CreatureState.ActionCount",
-          "CreatureState.ActionHandlerDone",
-          "CreatureState.ActionUntilTick",
           "CreatureState.AttackCreatureHits",
           "CreatureState.BloodGroupIndex",
           "CreatureState.BodyLifetimeTurnsSkipped",
@@ -23353,13 +24231,10 @@
           "CreatureState.CameThroughPortal",
           "CreatureState.CarriedCreatureId",
           "CreatureState.CarriedObjectId",
-          "CreatureState.ClaimAction",
           "CreatureState.ClaimActionTile",
-          "CreatureState.CombatPitAction",
           "CreatureState.CorpseSequence",
           "CreatureState.CorpseSuppressed",
           "CreatureState.Creeping",
-          "CreatureState.CryptRestActionTick",
           "CreatureState.DeathUncounted",
           "CreatureState.DestroysRooms",
           "CreatureState.DieInstantly",
@@ -23378,13 +24253,11 @@
           "CreatureState.HypnosisOwnerPlayerId",
           "CreatureState.Hypnotised",
           "CreatureState.HypnotisedCreatureId",
-          "CreatureState.IdleAction",
           "CreatureState.InfluencedByPossessed",
           "CreatureState.IsMercenary",
           "CreatureState.IsTool",
           "CreatureState.LastPosX",
           "CreatureState.LastPosY",
-          "CreatureState.LateChooserOwnsArt",
           "CreatureState.LeaderId",
           "CreatureState.LinkWorld",
           "CreatureState.NameIndex",
@@ -23401,46 +24274,24 @@
           "CreatureState.PortalEntranceTile",
           "CreatureState.PositionInParty",
           "CreatureState.Possessed",
-          "CreatureState.PossessedExcavation",
-          "CreatureState.PossessedMelee",
           "CreatureState.PossessionFlightForm",
-          "CreatureState.PossessionPrayerAction",
           "CreatureState.PossessionPraying",
-          "CreatureState.ReaperChickenActionStart",
-          "CreatureState.ReaperChickenActionTargetId",
           "CreatureState.ReaperHidden",
-          "CreatureState.ReinforcementAction",
-          "CreatureState.RouteOptions",
           "CreatureState.SleepTicks",
           "CreatureState.SneakingAs",
           "CreatureState.SniperMode",
           "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
-          "CreatureState.SwingInProgress",
-          "CreatureState.SwingTargetId",
-          "CreatureState.SwingTargetKind",
           "CreatureState.TargetObjectId",
           "CreatureState.TargetTileIndex",
           "CreatureState.TargetWork",
-          "CreatureState.TeleportAction",
-          "CreatureState.TeleportActionUntilTick",
           "CreatureState.TileLink",
           "CreatureState.TimerTicks",
-          "CreatureState.TortureActionStartedTick",
-          "CreatureState.TrainingActionHitDone",
-          "CreatureState.TrainingActionId",
-          "CreatureState.TrainingActionStartedTick",
-          "CreatureState.TrainingSpellSlot",
-          "CreatureState.TrainingTargetObjectId",
           "CreatureState.TriggerId",
           "CreatureState.TriggerRepeat",
-          "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
           "CreatureState.WanderRadius",
-          "CreatureState.WhipActionStartedTick",
-          "CreatureState.WhipActionTargetTag",
-          "CreatureState.WhipAnimationDone",
           "CreatureState._carriedByCreatureId",
           "CreatureState._posX",
           "CreatureState._posY",
@@ -23449,6 +24300,30 @@
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.BeingDragged",
           "ObjectState.PosZ",
           "ObjectState._carriedByCreatureId",
@@ -23476,21 +24351,12 @@
           "PlayerState.Statistics",
           "PlayerState.Status",
           "PlayerState.StatusTick",
-          "SteeringBody.PathBufferCount",
-          "SteeringBody.PathFinished",
-          "SteeringBody.PathFlags",
-          "SteeringBody.PathLastProgress",
-          "SteeringBody.PathStuckBuffer",
-          "SteeringBody.PathSubpathDist",
-          "SteeringBody.PathTailDist",
-          "SteeringBody.PathTargetPos",
-          "SteeringBody.PathTotalCount",
-          "SteeringBody.PathTotalDist",
-          "SteeringBody.Pos",
-          "SteeringBody.Segment",
-          "SteeringBody.Subpath",
-          "SteeringBody.SubpathIndex",
-          "SteeringBody.Vel",
+          "RoomIndex.s_wanted",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.Flags",
           "TriggerRun.Assumed",
@@ -23510,14 +24376,28 @@
           "TriggerState._records",
           "TriggerState._timers",
           "TriggerState._worldOptions",
-          "TunnelRecord.Digging",
           "WorldState.CreatureSlotReleasing",
           "WorldState.GameEnded",
           "WorldState.HeroSlotArray",
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -23525,7 +24405,6 @@
           "ActionPointState.Id",
           "ActionPointState.StartX",
           "ActionPointState.StartY",
-          "ClaimActionState.OwnsClip",
           "CreatureAnger.Company",
           "CreatureAnger.Hunger",
           "CreatureAnger.Lair",
@@ -23535,13 +24414,16 @@
           "CreatureState.Anger",
           "CreatureState.ArrivalHeightActive",
           "CreatureState.BaseTypeId",
-          "CreatureState.Body",
           "CreatureState.FrozenTicks",
           "CreatureState.LandingPending",
-          "CreatureState.PrisonOwnerPlayerId",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -23566,14 +24448,14 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.CreaturePoolDrawn",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
           "PlayerState.SlapCount",
-          "PossessedExcavationState.OwnsClip",
-          "PossessedMeleeState.OwnsClip",
-          "ReinforcementActionState.Active",
-          "RoomInstance.InteriorTileIndices",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapState.PlayerId",
           "TrapState.TrapId",
           "TrapState.UnderConstruction",
@@ -23600,10 +24482,17 @@
           "WorldState.ActivePlayerOrderSlots",
           "WorldState.CreatureSlots",
           "WorldState.GameMode",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
-          "WorldState._heroParties"
+          "WorldState._heroParties",
+          "WorldState._navStamps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._routingGrid",
+          "WorldSteering._wholeBuilds"
         ],
         "systemOwnedWrites": []
       }
@@ -23617,7 +24506,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 291,
+        "methods": 293,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23710,6 +24599,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -23787,7 +24677,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 291,
+        "methods": 293,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23820,7 +24710,7 @@
         "RoomTickSystem.Execute"
       ],
       "core": {
-        "methods": 31,
+        "methods": 34,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -23867,7 +24757,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 31,
+        "methods": 34,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -24022,7 +24912,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 255,
+        "methods": 257,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -24223,7 +25113,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 378,
+        "methods": 380,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -24335,7 +25225,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 135,
+        "methods": 137,
         "delegateCalls": 1,
         "cells": [
           "R",
@@ -24404,7 +25294,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 135,
+        "methods": 137,
         "delegateCalls": 1,
         "cells": [
           "R",
@@ -24578,7 +25468,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 254,
+        "methods": 256,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -24697,7 +25587,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 254,
+        "methods": 256,
         "delegateCalls": 4,
         "cells": [
           "W",
@@ -24848,7 +25738,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 86,
+        "methods": 89,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -24922,7 +25812,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 86,
+        "methods": 89,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -24959,7 +25849,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 109,
+        "methods": 110,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -25017,7 +25907,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 109,
+        "methods": 110,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -25054,7 +25944,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 124,
+        "methods": 125,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -25126,7 +26016,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 124,
+        "methods": 125,
         "delegateCalls": 0,
         "cells": [
           "R",
@@ -25152,6 +26042,85 @@
     },
     {
       "number": 83,
+      "phase": "RoomTicks",
+      "name": "PrisonDoorStep",
+      "kind": "room-step",
+      "parent": 73,
+      "entries": [
+        "IRoomTickStep.BeginTurn",
+        "PrisonDoorStep.Applies",
+        "PrisonDoorStep.Tick",
+        "IRoomTickStep.EndTurn"
+      ],
+      "core": {
+        "methods": 62,
+        "delegateCalls": 0,
+        "cells": [
+          "R",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [
+          "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
+          "events"
+        ],
+        "reads": [
+          "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
+          "RoomInstance.OwnerPlayerId",
+          "RoomInstance.TileIndices",
+          "SimulationContext.Tick",
+          "TileState.Flags",
+          "TileState.OwnerPlayerId",
+          "TileState.PrisonDoor",
+          "TileState.SlabOrder",
+          "TileState.TerrainId",
+          "WorldState.Height",
+          "WorldState.Width",
+          "WorldState._tiles"
+        ],
+        "systemOwnedWrites": []
+      },
+      "throughHubs": {
+        "methods": 62,
+        "delegateCalls": 0,
+        "cells": [
+          "R",
+          "",
+          "",
+          "W",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "R",
+          "",
+          "",
+          "W"
+        ],
+        "hubs": [],
+        "writes": [],
+        "reads": [],
+        "systemOwnedWrites": []
+      }
+    },
+    {
+      "number": 84,
       "phase": "RoomTicks",
       "name": "RoomBorderFlameSystem",
       "kind": "room-step",
@@ -25230,7 +26199,7 @@
       }
     },
     {
-      "number": 84,
+      "number": 85,
       "phase": "RoomTicks",
       "name": "RoomHealthSystem",
       "kind": "room-step",
@@ -25242,7 +26211,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 343,
+        "methods": 483,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -25251,9 +26220,9 @@
           "W",
           "W",
           "",
-          "",
+          "W",
           "R",
-          "",
+          "W",
           "W",
           "W",
           "W",
@@ -25262,13 +26231,24 @@
         ],
         "hubs": [],
         "writes": [
+          "CreatureState.ActionAnimationFlags",
+          "CreatureState.ActionAnimationPhase",
+          "CreatureState.ActionAnimationPreviousPhase",
+          "CreatureState.ActionAnimationRate",
+          "CreatureState.ActionArtSlot",
+          "CreatureState.ActionCount",
+          "CreatureState.ActionHandlerDone",
+          "CreatureState.ActionUntilTick",
           "CreatureState.AttackAbnormalTargets",
           "CreatureState.AttackRangeSquared",
           "CreatureState.AttackType",
           "CreatureState.AttackingId",
           "CreatureState.AttackingKind",
+          "CreatureState.ClaimAction",
+          "CreatureState.CombatPitAction",
           "CreatureState.CombatPitFighter",
           "CreatureState.CreationVelocityZ",
+          "CreatureState.CryptRestActionTick",
           "CreatureState.Dk2StateId",
           "CreatureState.EngagedMelee",
           "CreatureState.EngagedRanged",
@@ -25279,16 +26259,57 @@
           "CreatureState.GraveyardSlot",
           "CreatureState.HeldPlaceStamp",
           "CreatureState.HookCountdown",
+          "CreatureState.IdleAction",
           "CreatureState.LastPosZ",
+          "CreatureState.LateChooserOwnsArt",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PosZ",
+          "CreatureState.PossessedExcavation",
+          "CreatureState.PossessedMelee",
+          "CreatureState.PossessionPrayerAction",
+          "CreatureState.ReaperChickenActionStart",
+          "CreatureState.ReaperChickenActionTargetId",
           "CreatureState.ReaperStateAgeTicks",
+          "CreatureState.ReinforcementAction",
+          "CreatureState.RouteOptions",
           "CreatureState.StateBeforeUtilityState",
           "CreatureState.StateEnteredTick",
+          "CreatureState.SwingInProgress",
+          "CreatureState.SwingTargetId",
+          "CreatureState.SwingTargetKind",
+          "CreatureState.TeleportAction",
+          "CreatureState.TeleportActionUntilTick",
+          "CreatureState.TortureActionStartedTick",
+          "CreatureState.TrainingActionHitDone",
+          "CreatureState.TrainingActionId",
+          "CreatureState.TrainingActionStartedTick",
+          "CreatureState.TrainingSpellSlot",
+          "CreatureState.TrainingTargetObjectId",
+          "CreatureState.Tunnel",
+          "CreatureState.UtilityNewState",
+          "CreatureState.WhipActionStartedTick",
+          "CreatureState.WhipActionTargetTag",
+          "CreatureState.WhipAnimationDone",
           "Dk2Lcg.Seed",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
+          "NavMesh._locateCache",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -25323,6 +26344,23 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "SteeringBody.PathBufferCount",
+          "SteeringBody.PathFinished",
+          "SteeringBody.PathFlags",
+          "SteeringBody.PathLastProgress",
+          "SteeringBody.PathStuckBuffer",
+          "SteeringBody.PathSubpathDist",
+          "SteeringBody.PathTailDist",
+          "SteeringBody.PathTargetPos",
+          "SteeringBody.PathTotalCount",
+          "SteeringBody.PathTotalDist",
+          "SteeringBody.Pos",
+          "SteeringBody.Segment",
+          "SteeringBody.Subpath",
+          "SteeringBody.SubpathIndex",
+          "SteeringBody.Vel",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
           "TileState.CasinoPartyStartTick",
@@ -25343,6 +26381,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -25357,6 +26396,7 @@
           "TileState.WorkshopLavaSpillTimer",
           "TileState.WorkshopSmokeTimer",
           "TileState.WorkshopSteamTimer",
+          "TunnelRecord.Digging",
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState.ObjectMade",
@@ -25371,17 +26411,34 @@
           "events"
         ],
         "reads": [
+          "ClaimActionState.OwnsClip",
+          "CreatureState.Body",
+          "CreatureState.CreatureTypeId",
+          "CreatureState.CurrentJob",
+          "CreatureState.DieInstantly",
+          "CreatureState.Health",
           "CreatureState.HeldPlace",
           "CreatureState.HeldPlaceSerial",
           "CreatureState.Id",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReturnRoom",
           "CreatureState.ReturnToJob",
-          "CreatureState.UtilityNewState",
           "CreatureState._carriedByCreatureId",
           "CreatureState._inHand",
           "CreatureState._posX",
           "CreatureState._posY",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._triCount",
+          "NavMesh._v",
           "ObjectState.BeingDragged",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -25392,9 +26449,14 @@
           "OwnedAreaBounds.Maximum",
           "OwnedAreaBounds.Minimum",
           "PlayerState.PlayerId",
+          "PlayerState.PossessedCreatureId",
           "PlayerState.Statistics",
           "PlayerState.Status",
+          "PossessedExcavationState.OwnsClip",
+          "PossessedMeleeState.OwnsClip",
+          "ReinforcementActionState.Active",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -25421,7 +26483,12 @@
           "WorldState._creatures",
           "WorldState._creaturesByOwnership",
           "WorldState._players",
-          "WorldState._tiles"
+          "WorldState._tiles",
+          "WorldSteering.Profiler",
+          "WorldSteering._database",
+          "WorldSteering._router",
+          "WorldSteering._waypoints",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": [
           "RoomHealthSystem._anyGain",
@@ -25429,32 +26496,102 @@
         ]
       },
       "throughHubs": {
-        "methods": 343,
-        "delegateCalls": 6,
+        "methods": 590,
+        "delegateCalls": 8,
         "cells": [
           "W",
           "R",
           "W",
           "W",
           "W",
-          "",
-          "",
           "R",
-          "",
+          "W",
+          "R",
+          "W",
           "W",
           "W",
           "W",
           "",
           "W"
         ],
-        "hubs": [],
-        "writes": [],
-        "reads": [],
+        "hubs": [
+          "WorldSteering.Refresh"
+        ],
+        "writes": [
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
+          "RoomIndex.s_wanted",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
+        ],
+        "reads": [
+          "DoorRegistry._doors",
+          "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
+          "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
+          "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
+          "PlayerState.HeartRuined",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
+          "WorldState.StructureCache",
+          "WorldState._doors",
+          "WorldState._navStamps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._routingGrid",
+          "WorldSteering._wholeBuilds"
+        ],
         "systemOwnedWrites": []
       }
     },
     {
-      "number": 85,
+      "number": 86,
       "phase": "PlayerFrame",
       "name": "PlayerTriggerSystem",
       "kind": "system",
@@ -25486,8 +26623,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 723,
-        "delegateCalls": 24,
+        "methods": 922,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -25505,7 +26642,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureSlotPool._free",
@@ -25638,6 +26776,7 @@
           "CreatureState.Tunnel",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState.WhipActionStartedTick",
           "CreatureState.WhipActionTargetTag",
@@ -25646,14 +26785,54 @@
           "CreatureState._posX",
           "CreatureState._posY",
           "Dk2Lcg.Seed",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
           "KillTally._0",
           "KillTally._1",
           "KillTally._2",
           "KillTally._3",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NativeThingSlotPool._count",
           "NativeThingSlotPool._cursor",
           "NativeThingSlotPool._occupied",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.BeingDragged",
           "ObjectState.Cell",
@@ -25715,6 +26894,9 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "SteeringBody.PathBufferCount",
           "SteeringBody.PathFinished",
           "SteeringBody.PathFlags",
@@ -25730,6 +26912,11 @@
           "SteeringBody.Subpath",
           "SteeringBody.SubpathIndex",
           "SteeringBody.Vel",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -25752,6 +26939,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -25799,6 +26987,21 @@
           "WorldState._nextObjectId",
           "WorldState._nextTileLinkOrder",
           "WorldState._objects",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys",
           "Xoshiro256StarStar._s0",
           "Xoshiro256StarStar._s1",
           "Xoshiro256StarStar._s2",
@@ -25832,12 +27035,16 @@
           "CreatureState.PrisonOwnerPlayerId",
           "CreatureState.ReturnRoom",
           "CreatureState.ReturnToJob",
-          "CreatureState.UtilityNewState",
           "CreatureState._inHand",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -25856,6 +27063,11 @@
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
           "HeroSlot.CreatureId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.CreatureId",
           "ObjectState.Id",
           "ObjectState.ObjectTypeId",
@@ -25870,6 +27082,7 @@
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.CreaturePoolDrawn",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
@@ -25890,6 +27103,9 @@
           "SimRandom._algorithm",
           "SimulationContext.IdleActionsPolledThisTick",
           "SimulationContext.Tick",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -25925,6 +27141,7 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.ThingSlots",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
@@ -25933,15 +27150,25 @@
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
+          "WorldState._navStamps",
           "WorldState._players",
           "WorldState._tiles",
-          "WorldState._traps"
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
     },
     {
-      "number": 86,
+      "number": 87,
       "phase": "PlayerFrame",
       "name": "ManaRemovalSystem",
       "kind": "system",
@@ -26135,8 +27362,8 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 726,
-        "delegateCalls": 24,
+        "methods": 925,
+        "delegateCalls": 26,
         "cells": [
           "W",
           "W",
@@ -26154,7 +27381,8 @@
           "W"
         ],
         "hubs": [
-          "TriggerExecutor"
+          "TriggerExecutor",
+          "WorldSteering.Refresh"
         ],
         "writes": [
           "CreatureState.ActionAnimationFlags",
@@ -26227,11 +27455,52 @@
           "CreatureState.TriggerRepeat",
           "CreatureState.TurncoatPlayerId",
           "CreatureState.TurncoatTicks",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
           "CreatureState.WhipActionStartedTick",
           "CreatureState.WhipActionTargetTag",
           "CreatureState.WhipAnimationDone",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
+          "NavMesh.MaxX",
+          "NavMesh.MaxY",
+          "NavMesh.MinX",
+          "NavMesh.MinY",
+          "NavMesh._constraint",
+          "NavMesh._fan",
+          "NavMesh._fill",
+          "NavMesh._fillGeneration",
+          "NavMesh._filled",
+          "NavMesh._flood",
+          "NavMesh._floodGeneration",
+          "NavMesh._floodStamp",
+          "NavMesh._locateCache",
+          "NavMesh._n",
+          "NavMesh._nav",
+          "NavMesh._pointCount",
+          "NavMesh._pointDead",
+          "NavMesh._pointFree",
+          "NavMesh._pointTri",
+          "NavMesh._px",
+          "NavMesh._py",
+          "NavMesh._sidePoints",
+          "NavMesh._triCount",
+          "NavMesh._triFree",
+          "NavMesh._v",
           "ObjectState.AutoPlaced",
           "ObjectState.Cell",
           "ObjectState.ChickenCanEscape",
@@ -26271,6 +27540,14 @@
           "RoomIndex.Cache._keyWrites",
           "RoomIndex.Cache._tiles",
           "RoomIndex.s_visited",
+          "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
+          "StructureBlocks.Cache.Blocks",
+          "StructureBlocks.Cache.Database",
+          "StructureBlocks.Cache.KeyWrites",
+          "StructureBlocks.Cache.Scratch",
+          "StructureBlocks.Cache.Seeds",
           "TileHighlightState._slots",
           "TileState.BurnTicksRemaining",
           "TileState.CasinoParty",
@@ -26292,6 +27569,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -26327,7 +27605,22 @@
           "WorldState.NextRoomListPosition",
           "WorldState.NextSlabOrder",
           "WorldState._graveyards",
-          "WorldState._nextCreatureId"
+          "WorldState._nextCreatureId",
+          "WorldSteering.Rebuilds",
+          "WorldSteering._builtLocate",
+          "WorldSteering._bytes",
+          "WorldSteering._doorSnapshot",
+          "WorldSteering._mesh",
+          "WorldSteering._navStampSnapshot",
+          "WorldSteering._platformCentres",
+          "WorldSteering._router",
+          "WorldSteering._routingBytes",
+          "WorldSteering._routingScratch",
+          "WorldSteering._ruinedSnapshot",
+          "WorldSteering._scratch",
+          "WorldSteering._structures",
+          "WorldSteering._tileKeyWrites",
+          "WorldSteering._tileKeys"
         ],
         "reads": [
           "ActionPointState.EndX",
@@ -26352,8 +27645,13 @@
           "CreatureState.ReturnToJob",
           "DoorRegistry._doors",
           "DoorState.DoorId",
+          "DoorState.LockMode",
+          "DoorState.Open",
           "DoorState.PlayerId",
+          "DoorState.SeenWhileOpen",
           "DoorState.UnderConstruction",
+          "DoorState.X",
+          "DoorState.Y",
           "GraveyardState.AnchorTileIndex",
           "GraveyardState.OwnerPlayerId",
           "HeroPartyMemberState.CreatureId",
@@ -26371,6 +27669,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -26380,6 +27683,7 @@
           "PlayerLevelStatistics.MoneySpent",
           "PlayerLevelStatistics.ThingsResearched",
           "PlayerState.GoldMined",
+          "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.ItemsManufactured",
           "PlayerState.KilledByPlayerId",
@@ -26396,6 +27700,9 @@
           "RoomInstance.OwnerPlayerId",
           "RoomInstance.TileIndices",
           "RoomInstance._tileIndices",
+          "StructureBlocks.HeartCentres",
+          "StructureBlocks._portalCentres",
+          "TileState.SecretDoor",
           "TrapRegistry._traps",
           "TrapState.PlayerId",
           "TrapState.TrapId",
@@ -26425,19 +27732,30 @@
           "WorldState.RoomConstructionRandom",
           "WorldState.RoomSweepCache",
           "WorldState.RoomTilesChanged",
+          "WorldState.StructureCache",
           "WorldState.TileHighlights",
           "WorldState.Triggers",
           "WorldState._actionPoints",
           "WorldState._creatureIdentityRandom",
           "WorldState._doors",
           "WorldState._heroParties",
-          "WorldState._traps"
+          "WorldState._navStamps",
+          "WorldState._traps",
+          "WorldSteering.PlatformRoutingGrid._owner",
+          "WorldSteering.Profiler",
+          "WorldSteering._cryptScratch",
+          "WorldSteering._cryptSnapshot",
+          "WorldSteering._database",
+          "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
+          "WorldSteering._wholeBuilds",
+          "WorldSteering._world"
         ],
         "systemOwnedWrites": []
       }
     },
     {
-      "number": 87,
+      "number": 88,
       "phase": "PlayerFrame",
       "name": "RatSpawnSystem",
       "kind": "system",
@@ -26445,7 +27763,7 @@
         "RatSpawnSystem.Execute"
       ],
       "core": {
-        "methods": 92,
+        "methods": 94,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -26526,7 +27844,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 92,
+        "methods": 94,
         "delegateCalls": 1,
         "cells": [
           "W",
@@ -26551,7 +27869,7 @@
       }
     },
     {
-      "number": 88,
+      "number": 89,
       "phase": "PlayerFrame",
       "name": "ManaSystem",
       "kind": "system",
@@ -26738,7 +28056,7 @@
       }
     },
     {
-      "number": 89,
+      "number": 90,
       "phase": "PlayerFrame",
       "name": "ImpSupplySystem",
       "kind": "system",
@@ -26849,7 +28167,7 @@
       }
     },
     {
-      "number": 90,
+      "number": 91,
       "phase": "PlayerFrame",
       "name": "HandActionSystem",
       "kind": "system",
@@ -27002,7 +28320,7 @@
       }
     },
     {
-      "number": 91,
+      "number": 92,
       "phase": "PlayerFrame",
       "name": "RoomBuildWaveSystem",
       "kind": "system",
@@ -27010,7 +28328,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 749,
+        "methods": 757,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -27214,6 +28532,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -27391,7 +28710,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1159,
+        "methods": 1174,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27677,7 +28996,7 @@
       }
     },
     {
-      "number": 92,
+      "number": 93,
       "phase": "PlayerFrame",
       "name": "RoomSellWaveSystem",
       "kind": "system",
@@ -27685,7 +29004,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 380,
+        "methods": 382,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -27783,6 +29102,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -27871,7 +29191,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 380,
+        "methods": 382,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -27896,7 +29216,7 @@
       }
     },
     {
-      "number": 93,
+      "number": 94,
       "phase": "PlayerFrame",
       "name": "ResearchSystem",
       "kind": "system",
@@ -27961,7 +29281,7 @@
       }
     },
     {
-      "number": 94,
+      "number": 95,
       "phase": "PlayerFrame",
       "name": "ManufactureDecaySystem",
       "kind": "system",
@@ -28024,7 +29344,7 @@
       }
     },
     {
-      "number": 95,
+      "number": 96,
       "phase": "Needs",
       "name": "ObjectReactionSystem",
       "kind": "system",
@@ -28090,7 +29410,7 @@
       }
     },
     {
-      "number": 96,
+      "number": 97,
       "phase": "Needs",
       "name": "CreatureHealthSystem",
       "kind": "system",
@@ -28098,7 +29418,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 413,
+        "methods": 415,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -28391,7 +29711,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 893,
+        "methods": 971,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -28432,8 +29752,24 @@
           "CreatureState.SpeedMode",
           "CreatureState.StatusFlowerUntilTurn",
           "CreatureState.TriggerRepeat",
+          "CreatureState.UtilityNewState",
           "CreatureState.WanderRadius",
+          "FunnelBuffers.Left",
+          "FunnelBuffers.Right",
+          "GateRecord.A",
+          "GateRecord.B",
+          "GateRecord.Crossing",
+          "GateRecord.Selector",
           "HeroPartyState.SpawnCount",
+          "MeshRouter._generation",
+          "MeshRouter._heap",
+          "MeshRouter._heapCount",
+          "MeshRouter._key",
+          "MeshRouter._pathA",
+          "MeshRouter._pathB",
+          "MeshRouter._pred",
+          "MeshRouter._route",
+          "MeshRouter._stamp",
           "NavMesh.MaxX",
           "NavMesh.MaxY",
           "NavMesh.MinX",
@@ -28489,6 +29825,8 @@
           "PlayerState.TerrainManaGainCapBonus",
           "PlayerState.TerrainManaGainPerSecond",
           "RoomIndex.s_wanted",
+          "SteeringBody.IgnoreBlocker",
+          "SteeringBody.IsBlocker",
           "StructureBlocks.Cache.Blocks",
           "StructureBlocks.Cache.Database",
           "StructureBlocks.Cache.KeyWrites",
@@ -28515,6 +29853,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -28607,6 +29946,11 @@
           "HeroPartyState.Members",
           "HeroPartyState.PartyId",
           "HeroPartyState.TriggerId",
+          "MeshRouter._corridorA",
+          "MeshRouter._corridorB",
+          "MeshRouter._funnel",
+          "MeshRouter._mesh",
+          "MeshRouter._records",
           "ObjectState.ResearchKind",
           "ObjectState.ResearchTypeId",
           "OwnedAreaBounds.Maximum",
@@ -28664,13 +30008,14 @@
           "WorldSteering._cryptSnapshot",
           "WorldSteering._database",
           "WorldSteering._routingGrid",
+          "WorldSteering._waypoints",
           "WorldSteering._wholeBuilds"
         ],
         "systemOwnedWrites": []
       }
     },
     {
-      "number": 97,
+      "number": 98,
       "phase": "Needs",
       "name": "PrisonSystem",
       "kind": "system",
@@ -28678,7 +30023,7 @@
         "PrisonSystem.Execute"
       ],
       "core": {
-        "methods": 487,
+        "methods": 489,
         "delegateCalls": 5,
         "cells": [
           "W",
@@ -28981,7 +30326,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 982,
+        "methods": 985,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -29121,6 +30466,7 @@
           "TileState.PitFightSeenTick",
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -29270,7 +30616,7 @@
       }
     },
     {
-      "number": 98,
+      "number": 99,
       "phase": "Needs",
       "name": "RescueSystem",
       "kind": "system",
@@ -29278,7 +30624,7 @@
         "RescueSystem.Execute"
       ],
       "core": {
-        "methods": 355,
+        "methods": 357,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -29497,7 +30843,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 465,
+        "methods": 467,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -29592,7 +30938,7 @@
       }
     },
     {
-      "number": 99,
+      "number": 100,
       "phase": "Needs",
       "name": "PrisonerEatSystem",
       "kind": "system",
@@ -29600,7 +30946,7 @@
         "PrisonerEatSystem.Execute"
       ],
       "core": {
-        "methods": 310,
+        "methods": 312,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -29814,7 +31160,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 429,
+        "methods": 431,
         "delegateCalls": 6,
         "cells": [
           "R",
@@ -29909,7 +31255,7 @@
       }
     },
     {
-      "number": 100,
+      "number": 101,
       "phase": "Needs",
       "name": "PrisonerWanderSystem",
       "kind": "system",
@@ -29917,7 +31263,7 @@
         "PrisonerWanderSystem.Execute"
       ],
       "core": {
-        "methods": 259,
+        "methods": 261,
         "delegateCalls": 2,
         "cells": [
           "R",
@@ -30108,7 +31454,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 382,
+        "methods": 384,
         "delegateCalls": 4,
         "cells": [
           "R",
@@ -30208,7 +31554,7 @@
       }
     },
     {
-      "number": 101,
+      "number": 102,
       "phase": "Verdict",
       "name": "DungeonHeartSystem(frames: false)",
       "kind": "system",
@@ -30216,7 +31562,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 591,
+        "methods": 601,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -30426,6 +31772,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -30523,6 +31870,7 @@
           "PossessedMeleeState.OwnsClip",
           "ReinforcementActionState.Active",
           "RoomInstance.Definition",
+          "RoomInstance.InteriorTileIndices",
           "RoomInstance.MaxX",
           "RoomInstance.MaxY",
           "RoomInstance.MinX",
@@ -30563,7 +31911,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 982,
+        "methods": 991,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -30779,7 +32127,6 @@
           "PlayerState.HeartRuined",
           "PlayerState.IntroducedCreatureTypes",
           "PlayerState.SlapCount",
-          "RoomInstance.InteriorTileIndices",
           "StructureBlocks.HeartCentres",
           "StructureBlocks._portalCentres",
           "TileState.SecretDoor",
@@ -30825,7 +32172,7 @@
       }
     },
     {
-      "number": 102,
+      "number": 103,
       "phase": "Verdict",
       "name": "NeutralAmbientEffectSystem",
       "kind": "system",
@@ -30898,7 +32245,7 @@
       }
     },
     {
-      "number": 103,
+      "number": 104,
       "phase": "Verdict",
       "name": "TremorSystem",
       "kind": "system",
@@ -30906,7 +32253,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 502,
+        "methods": 504,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -31078,6 +32425,7 @@
           "TileState.PitPreviousStandingCount",
           "TileState.PrisonDoor",
           "TileState.PrisonDoorAnimationTick",
+          "TileState.PrisonDoorCloseCount",
           "TileState.RoomHealthLost",
           "TileState.RoomKickedTick",
           "TileState.RoomListPosition",
@@ -31212,7 +32560,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 606,
+        "methods": 608,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -31302,7 +32650,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 727,
+      "methods": 926,
       "rows": [
         1,
         3,
@@ -31328,17 +32676,17 @@
         58,
         61,
         71,
-        85,
         86,
-        91,
-        96,
+        87,
+        92,
         97,
-        101
+        98,
+        102
       ]
     },
     {
       "name": "WorldSteering.Refresh",
-      "methods": 180,
+      "methods": 183,
       "rows": [
         1,
         3,
@@ -31361,29 +32709,40 @@
         36,
         37,
         38,
+        39,
         40,
         41,
         43,
         44,
+        48,
         50,
+        51,
         52,
         53,
         54,
         55,
+        56,
         57,
+        58,
         60,
+        61,
+        62,
         67,
         68,
         69,
+        71,
         75,
-        91,
-        96,
+        85,
+        86,
+        87,
+        92,
         97,
         98,
         99,
         100,
         101,
-        103
+        102,
+        104
       ]
     }
   ],
@@ -31610,9 +32969,9 @@
         22,
         44,
         71,
-        91,
-        101,
-        103
+        92,
+        102,
+        104
       ]
     },
     {
@@ -31625,9 +32984,9 @@
         22,
         44,
         71,
-        91,
-        101,
-        103
+        92,
+        102,
+        104
       ]
     },
     {
@@ -31738,19 +33097,19 @@
         76,
         78,
         80,
-        84,
         85,
         86,
         87,
-        91,
+        88,
         92,
-        96,
+        93,
         97,
         98,
         99,
         100,
         101,
-        103
+        102,
+        104
       ]
     },
     {
@@ -31778,29 +33137,40 @@
         36,
         37,
         38,
+        39,
         40,
         41,
         43,
         44,
+        48,
         50,
+        51,
         52,
         53,
         54,
         55,
+        56,
         57,
+        58,
         60,
+        61,
+        62,
         67,
         68,
         69,
+        71,
         75,
-        91,
-        96,
+        85,
+        86,
+        87,
+        92,
         97,
         98,
         99,
         100,
         101,
-        103
+        102,
+        104
       ]
     },
     {
@@ -32092,25 +33462,25 @@
     {
       "field": "RoomBorderFlameSystem._births",
       "writers": [
-        83
+        84
       ]
     },
     {
       "field": "RoomBorderFlameSystem._next",
       "writers": [
-        83
+        84
       ]
     },
     {
       "field": "RoomHealthSystem._anyGain",
       "writers": [
-        84
+        85
       ]
     },
     {
       "field": "RoomHealthSystem._checked",
       "writers": [
-        84
+        85
       ]
     },
     {
@@ -32118,7 +33488,7 @@
       "writers": [
         54,
         73,
-        101
+        102
       ]
     },
     {
@@ -32126,7 +33496,7 @@
       "writers": [
         54,
         73,
-        101
+        102
       ]
     },
     {
