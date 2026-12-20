@@ -1,6 +1,6 @@
 {
   "files": 547,
-  "methods": 3578,
+  "methods": 3577,
   "columns": [
     "Tiles",
     "Creatures",
@@ -27,7 +27,7 @@
         "HandSystem.Execute"
       ],
       "core": {
-        "methods": 949,
+        "methods": 950,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -531,7 +531,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1376,
+        "methods": 1377,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -860,7 +860,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 606,
+        "methods": 607,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -1227,7 +1227,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1010,
+        "methods": 1011,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -2503,7 +2503,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1137,
+        "methods": 1138,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -4082,6 +4082,7 @@
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
@@ -4358,7 +4359,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1216,
+        "methods": 1217,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -4410,7 +4411,6 @@
           "CreatureState.LinkWorld",
           "CreatureState.NameIndex",
           "CreatureState.NativeSlotTag",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -4878,6 +4878,7 @@
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
           "CreatureState.PitStateEnteredTick",
@@ -5291,7 +5292,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1429,
+        "methods": 1430,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -5330,7 +5331,6 @@
           "CreatureState.IsTool",
           "CreatureState.LeaderId",
           "CreatureState.NameIndex",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PitTransportAfter",
           "CreatureState.PitTransportFloorHeight",
@@ -6519,7 +6519,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1279,
+        "methods": 1280,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -7096,6 +7096,7 @@
           "CreatureState.HookCountdown",
           "CreatureState.LastPosZ",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.ReaperStateAgeTicks",
           "CreatureState.StateBeforeUtilityState",
@@ -7149,7 +7150,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 932,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -7246,7 +7247,6 @@
           "CreatureState.NameIndex",
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -9125,6 +9125,7 @@
           "CreatureState.Mood",
           "CreatureState.NativeSlotTag",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.PossessedExcavation",
           "CreatureState.PossessedMelee",
@@ -9249,7 +9250,6 @@
           "CreatureState.InvisibleTicks",
           "CreatureState.LandingPending",
           "CreatureState.Level",
-          "CreatureState.PartyId",
           "CreatureState.PickupTick",
           "CreatureState.PositionInParty",
           "CreatureState.Possessed",
@@ -9407,7 +9407,6 @@
           "CreatureState.Level",
           "CreatureState.NameIndex",
           "CreatureState.NextPossessionInfluenceTick",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -10044,7 +10043,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1241,
+        "methods": 1242,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -10507,6 +10506,7 @@
           "CreatureState.OldFightTileX",
           "CreatureState.OldFightTileY",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PitTransportAfter",
           "CreatureState.PitTransportFloorHeight",
@@ -10785,7 +10785,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1128,
+        "methods": 1129,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10828,7 +10828,6 @@
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.NameIndex",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -12651,6 +12650,7 @@
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
@@ -12824,7 +12824,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 954,
+        "methods": 955,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -12870,7 +12870,6 @@
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.NameIndex",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -13519,7 +13518,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1156,
+        "methods": 1155,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -14346,7 +14345,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1607,
+        "methods": 1606,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -15049,7 +15048,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1209,
+        "methods": 1210,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -15821,7 +15820,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1230,
+        "methods": 1231,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -16337,7 +16336,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 347,
+        "methods": 349,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -16609,7 +16608,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 930,
+        "methods": 931,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -17082,7 +17081,7 @@
         "ShotSystem.Execute"
       ],
       "core": {
-        "methods": 574,
+        "methods": 576,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -17469,7 +17468,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1098,
+        "methods": 1099,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -17764,7 +17763,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 347,
+        "methods": 349,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -18036,7 +18035,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 930,
+        "methods": 931,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -18683,7 +18682,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1042,
+        "methods": 1043,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -19920,7 +19919,7 @@
         "CollapseSystem.Execute"
       ],
       "core": {
-        "methods": 347,
+        "methods": 349,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -20192,7 +20191,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 930,
+        "methods": 931,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -20773,7 +20772,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 922,
+        "methods": 923,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -21688,6 +21687,7 @@
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessionFlightForm",
@@ -21815,7 +21815,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 920,
+        "methods": 921,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -21873,7 +21873,6 @@
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.NameIndex",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -22276,6 +22275,7 @@
           "CreatureState.LastPosZ",
           "CreatureState.LateChooserOwnsArt",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PickupTick",
           "CreatureState.PitStateEnteredTick",
           "CreatureState.PitTransportFloorHeight",
@@ -24198,7 +24198,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1017,
+        "methods": 1018,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -26623,7 +26623,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 922,
+        "methods": 923,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27240,6 +27240,7 @@
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessionFlightForm",
@@ -27362,7 +27363,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 925,
+        "methods": 926,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27421,7 +27422,6 @@
           "CreatureState.LeaderId",
           "CreatureState.Level",
           "CreatureState.NameIndex",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -27928,6 +27928,7 @@
           "CreatureState.ManaRemovalStamp",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessionFlightForm",
@@ -28710,7 +28711,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1174,
+        "methods": 1175,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -29418,7 +29419,7 @@
         "CreatureHealthSystem.Execute"
       ],
       "core": {
-        "methods": 415,
+        "methods": 417,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -29711,7 +29712,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 971,
+        "methods": 972,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -30111,6 +30112,7 @@
           "CreatureState.NativeSlotTag",
           "CreatureState.NextPossessionInfluenceTick",
           "CreatureState.OwnerPlayerId",
+          "CreatureState.PartyId",
           "CreatureState.PosZ",
           "CreatureState.Possessed",
           "CreatureState.PossessedExcavation",
@@ -30326,7 +30328,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 985,
+        "methods": 986,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -30367,7 +30369,6 @@
           "CreatureState.IsTool",
           "CreatureState.LeaderId",
           "CreatureState.Level",
-          "CreatureState.PartyId",
           "CreatureState.PartySpeedRaw",
           "CreatureState.PhysicalVelocityX",
           "CreatureState.PhysicalVelocityY",
@@ -31911,7 +31912,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 991,
+        "methods": 992,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -32650,7 +32651,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 926,
+      "methods": 927,
       "rows": [
         1,
         3,
