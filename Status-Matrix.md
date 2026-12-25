@@ -8,23 +8,23 @@ An ADR's status says it was decided, not that it was built: `accepted` stays whe
 
 | System | Notes | ADRs in force | Cited in code | Superseded | Proposed | Open questions | Function records | Built | Partial |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Simulation core](Decisions-by-System#simulation-core) | 51 | 98 | 48 | 0 | 0 | 8 | 469 | 100 | 104 |
-| [Navigation](Decisions-by-System#navigation) | 35 | 67 | 33 | 1 | 0 | 13 | 195 | 86 | 43 |
-| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 50 | 126 | 73 | 3 | 1 | 16 | 271 | 101 | 92 |
-| [Creatures](Decisions-by-System#creatures) | 112 | 276 | 156 | 0 | 0 | 62 | 695 | 267 | 231 |
-| [Rooms](Decisions-by-System#rooms) | 80 | 170 | 89 | 1 | 0 | 40 | 697 | 232 | 230 |
-| [Combat](Decisions-by-System#combat) | 43 | 123 | 53 | 0 | 0 | 36 | 354 | 99 | 143 |
-| [Keeper spells](Decisions-by-System#keeper-spells) | 33 | 54 | 28 | 0 | 0 | 32 | 469 | 146 | 155 |
-| [Doors and traps](Decisions-by-System#doors-and-traps) | 14 | 38 | 13 | 0 | 0 | 17 | 242 | 82 | 87 |
-| [Heroes](Decisions-by-System#heroes) | 10 | 25 | 11 | 0 | 0 | 6 | 59 | 30 | 16 |
-| [Computer keeper](Decisions-by-System#computer-keeper) | 13 | 39 | 18 | 0 | 0 | 3 | 186 | 94 | 51 |
-| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 31 | 77 | 40 | 0 | 0 | 16 | 385 | 108 | 107 |
-| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 11 | 444 | 86 | 103 |
-| [HUD and front end](Decisions-by-System#hud-and-front-end) | 36 | 29 | 16 | 0 | 1 | 52 | 1052 | 190 | 181 |
-| [Audio](Decisions-by-System#audio) | 20 | 8 | 7 | 0 | 0 | 8 | 403 | 68 | 123 |
-| [Data formats](Decisions-by-System#data-formats) | 17 | 23 | 9 | 0 | 0 | 11 | 222 | 38 | 31 |
-| [Art and assets](Decisions-by-System#art-and-assets) | 32 | 55 | 18 | 0 | 0 | 28 | 492 | 123 | 112 |
-| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 11 | 418 | 78 | 93 |
-| [Godot presentation](Decisions-by-System#godot-presentation) | 12 | 12 | 4 | 0 | 0 | 9 | 86 | 19 | 24 |
-| [Tooling and process](Decisions-by-System#tooling-and-process) | 36 | 64 | 32 | 0 | 0 | 18 | 330 | 33 | 41 |
+| [Simulation core](Decisions-by-System#simulation-core) | 51 | 98 | 48 | 0 | 0 | 9 | 469 | 80 | 124 |
+| [Navigation](Decisions-by-System#navigation) | 35 | 67 | 33 | 1 | 0 | 13 | 195 | 72 | 57 |
+| [Imps and tile work](Decisions-by-System#imps-and-tile-work) | 50 | 126 | 73 | 3 | 1 | 15 | 271 | 74 | 119 |
+| [Creatures](Decisions-by-System#creatures) | 112 | 276 | 156 | 0 | 0 | 61 | 695 | 193 | 305 |
+| [Rooms](Decisions-by-System#rooms) | 80 | 170 | 89 | 1 | 0 | 41 | 697 | 170 | 292 |
+| [Combat](Decisions-by-System#combat) | 43 | 123 | 53 | 0 | 0 | 36 | 354 | 87 | 155 |
+| [Keeper spells](Decisions-by-System#keeper-spells) | 33 | 54 | 28 | 0 | 0 | 33 | 469 | 111 | 190 |
+| [Doors and traps](Decisions-by-System#doors-and-traps) | 14 | 38 | 13 | 0 | 0 | 16 | 242 | 68 | 101 |
+| [Heroes](Decisions-by-System#heroes) | 10 | 25 | 11 | 0 | 0 | 6 | 59 | 24 | 22 |
+| [Computer keeper](Decisions-by-System#computer-keeper) | 13 | 39 | 18 | 0 | 0 | 3 | 186 | 79 | 66 |
+| [Campaign and triggers](Decisions-by-System#campaign-and-triggers) | 31 | 77 | 40 | 0 | 0 | 17 | 385 | 97 | 118 |
+| [Camera and lighting](Decisions-by-System#camera-and-lighting) | 22 | 26 | 10 | 0 | 0 | 11 | 444 | 76 | 113 |
+| [HUD and front end](Decisions-by-System#hud-and-front-end) | 36 | 29 | 16 | 0 | 1 | 54 | 1052 | 177 | 194 |
+| [Audio](Decisions-by-System#audio) | 20 | 8 | 7 | 0 | 0 | 8 | 403 | 57 | 134 |
+| [Data formats](Decisions-by-System#data-formats) | 17 | 23 | 9 | 0 | 0 | 11 | 222 | 36 | 33 |
+| [Art and assets](Decisions-by-System#art-and-assets) | 32 | 55 | 18 | 0 | 0 | 29 | 492 | 112 | 123 |
+| [Unity presentation](Decisions-by-System#unity-presentation) | 17 | 45 | 17 | 2 | 0 | 11 | 418 | 74 | 97 |
+| [Godot presentation](Decisions-by-System#godot-presentation) | 12 | 12 | 4 | 0 | 0 | 9 | 86 | 13 | 30 |
+| [Tooling and process](Decisions-by-System#tooling-and-process) | 36 | 64 | 32 | 0 | 0 | 17 | 330 | 31 | 43 |
 | [Legal](Decisions-by-System#legal) | 1 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
