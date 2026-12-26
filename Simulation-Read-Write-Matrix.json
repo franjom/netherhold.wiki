@@ -1,6 +1,6 @@
 {
-  "files": 549,
-  "methods": 3587,
+  "files": 550,
+  "methods": 3590,
   "columns": [
     "Tiles",
     "Creatures",
@@ -525,7 +525,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1361,
+        "methods": 1363,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -624,6 +624,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -854,7 +855,7 @@
         "SpecialSystem.Execute"
       ],
       "core": {
-        "methods": 607,
+        "methods": 609,
         "delegateCalls": 11,
         "cells": [
           "W",
@@ -1101,6 +1102,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -1221,7 +1223,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1011,
+        "methods": 1013,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -1542,7 +1544,7 @@
         "RoomSellSystem.Execute"
       ],
       "core": {
-        "methods": 377,
+        "methods": 379,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1633,6 +1635,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
           "TileState.PitAmbientShortTicks",
@@ -1734,7 +1737,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 377,
+        "methods": 379,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1767,7 +1770,7 @@
         "RoomBuildSystem.Execute"
       ],
       "core": {
-        "methods": 375,
+        "methods": 377,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -1873,6 +1876,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -1977,7 +1981,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 375,
+        "methods": 377,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -2489,7 +2493,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1123,
+        "methods": 1125,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -2683,6 +2687,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -4349,7 +4354,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1217,
+        "methods": 1219,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -4509,6 +4514,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -4754,7 +4760,7 @@
         "CreatureUpdateSystem.Execute"
       ],
       "core": {
-        "methods": 1126,
+        "methods": 1128,
         "delegateCalls": 14,
         "cells": [
           "W",
@@ -5074,6 +5080,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -5284,7 +5291,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1425,
+        "methods": 1427,
         "delegateCalls": 30,
         "cells": [
           "W",
@@ -6064,7 +6071,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 894,
+        "methods": 896,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -6298,6 +6305,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -6511,7 +6519,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1280,
+        "methods": 1282,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -7142,7 +7150,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 932,
+        "methods": 934,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -7438,6 +7446,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -8669,7 +8678,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1117,
+        "methods": 1119,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -8864,6 +8873,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -9336,7 +9346,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1066,
+        "methods": 1068,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -9519,6 +9529,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -10031,7 +10042,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1232,
+        "methods": 1234,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -10230,6 +10241,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -10775,7 +10787,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1116,
+        "methods": 1118,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -10907,6 +10919,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -12814,7 +12827,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 958,
+        "methods": 960,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -12973,6 +12986,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -13508,7 +13522,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1155,
+        "methods": 1157,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -13686,6 +13700,7 @@
           "TileState.Flags",
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
+          "TileState.HeartPortalGemCreated",
           "TileState.PitAmbientLongTicks",
           "TileState.PitAmbientShortTicks",
           "TileState.PitFightSeenTick",
@@ -14334,7 +14349,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1597,
+        "methods": 1599,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -14483,6 +14498,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -15039,7 +15055,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1210,
+        "methods": 1212,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -15241,6 +15257,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -15420,7 +15437,7 @@
         "ICreatureUpdateStep.EndTurn"
       ],
       "core": {
-        "methods": 951,
+        "methods": 953,
         "delegateCalls": 13,
         "cells": [
           "W",
@@ -15653,6 +15670,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -15840,7 +15858,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1291,
+        "methods": 1293,
         "delegateCalls": 29,
         "cells": [
           "W",
@@ -16537,7 +16555,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 949,
+        "methods": 951,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -16675,6 +16693,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -17207,7 +17226,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 933,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -17346,6 +17365,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -18067,7 +18087,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1099,
+        "methods": 1101,
         "delegateCalls": 28,
         "cells": [
           "W",
@@ -18195,6 +18215,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -18634,7 +18655,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 933,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -18773,6 +18794,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -19281,7 +19303,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 1043,
+        "methods": 1045,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -19475,6 +19497,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -20791,7 +20814,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 931,
+        "methods": 933,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -20930,6 +20953,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -21372,7 +21396,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 923,
+        "methods": 925,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -21680,6 +21704,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -22415,7 +22440,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 921,
+        "methods": 923,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -22612,6 +22637,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -22814,7 +22840,7 @@
         "HeartDestructionSystem.Execute"
       ],
       "core": {
-        "methods": 542,
+        "methods": 545,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -23009,6 +23035,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -23133,7 +23160,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 649,
+        "methods": 652,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -24490,7 +24517,7 @@
         "TileWorkSystem.Execute"
       ],
       "core": {
-        "methods": 608,
+        "methods": 610,
         "delegateCalls": 9,
         "cells": [
           "W",
@@ -24664,6 +24691,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -24798,7 +24826,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1018,
+        "methods": 1020,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -25106,7 +25134,7 @@
         "BridgeBurnSystem.Execute"
       ],
       "core": {
-        "methods": 293,
+        "methods": 295,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -25192,6 +25220,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
           "TileState.PitAmbientShortTicks",
@@ -25277,7 +25306,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 293,
+        "methods": 295,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -26811,7 +26840,7 @@
         "IRoomTickStep.EndTurn"
       ],
       "core": {
-        "methods": 483,
+        "methods": 485,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -26973,6 +27002,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -27096,7 +27126,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 590,
+        "methods": 592,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -27223,7 +27253,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 923,
+        "methods": 925,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -27531,6 +27561,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -27963,7 +27994,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 926,
+        "methods": 928,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -28161,6 +28192,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -28930,7 +28962,7 @@
         "RoomBuildWaveSystem.Execute"
       ],
       "core": {
-        "methods": 737,
+        "methods": 739,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -29120,6 +29152,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -29305,7 +29338,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 1160,
+        "methods": 1162,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -29603,7 +29636,7 @@
         "RoomSellWaveSystem.Execute"
       ],
       "core": {
-        "methods": 382,
+        "methods": 384,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -29694,6 +29727,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
           "TileState.PitAmbientShortTicks",
@@ -29790,7 +29824,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 382,
+        "methods": 384,
         "delegateCalls": 7,
         "cells": [
           "W",
@@ -30310,7 +30344,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 970,
+        "methods": 972,
         "delegateCalls": 27,
         "cells": [
           "W",
@@ -30444,6 +30478,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -30926,7 +30961,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 986,
+        "methods": 988,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -31058,6 +31093,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -32161,7 +32197,7 @@
         "DungeonHeartSystem.Execute"
       ],
       "core": {
-        "methods": 601,
+        "methods": 603,
         "delegateCalls": 10,
         "cells": [
           "W",
@@ -32363,6 +32399,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -32510,7 +32547,7 @@
         ]
       },
       "throughHubs": {
-        "methods": 992,
+        "methods": 994,
         "delegateCalls": 26,
         "cells": [
           "W",
@@ -32852,7 +32889,7 @@
         "TremorSystem.Execute"
       ],
       "core": {
-        "methods": 504,
+        "methods": 506,
         "delegateCalls": 6,
         "cells": [
           "W",
@@ -33016,6 +33053,7 @@
           "TileState.HatcheryLastGeneratedTick",
           "TileState.HatcheryStartupIntervalTicks",
           "TileState.Health",
+          "TileState.HeartPortalGemCreated",
           "TileState.KeptManaGain",
           "TileState.OwnerPlayerId",
           "TileState.PitAmbientLongTicks",
@@ -33159,7 +33197,7 @@
         "systemOwnedWrites": []
       },
       "throughHubs": {
-        "methods": 608,
+        "methods": 610,
         "delegateCalls": 8,
         "cells": [
           "W",
@@ -33249,7 +33287,7 @@
   "hubs": [
     {
       "name": "TriggerExecutor",
-      "methods": 927,
+      "methods": 929,
       "rows": [
         1,
         3,
